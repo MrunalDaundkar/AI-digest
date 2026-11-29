@@ -1,0 +1,276 @@
+{
+ "date": "2026-11-29",
+ "generated": "2026-11-29T01:45+00:00",
+ "technical": [
+  {
+   "title": "Researchers improve initialization-free structure-from-motion using learned metric depth",
+   "url": "https://huggingface.co/papers/2611.31516",
+   "source": "HF Daily Papers",
+   "summary": "Researchers show that existing initialization-free bundle adjustment pipelines struggle with 3D reconstruction and demonstrate that incorporating learned metric depth substantially improves performance.",
+   "why": "This directly impacts 3D computer vision and reconstruction tasks by resolving optimization gaps.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "New JudiAct guardrail introduces multi-action decisions for multimodal safety",
+   "url": "https://huggingface.co/papers/2611.28849",
+   "source": "HF Daily Papers",
+   "summary": "JudiAct uses a corpus of 20,126 training audits and the JudiBench benchmark to handle unsafe visual contexts via four distinct actions: allow, warn, review, and refuse.",
+   "why": "It provides advanced multimodal safety guardrails beyond binary refusal labels.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Tencent open-sources DFly2 speculative decoding for sparse-attention LLMs",
+   "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
+   "source": "MarkTechPost",
+   "summary": "Tencent released DFly2, a speculative decoding drafter that reuses the target model's sparse KV cache to lift 64K serving throughput by up to 81%.",
+   "why": "It provides practical throughput optimizations for large language model inference engineering.",
+   "depth": "skim",
+   "hours": 46,
+   "covered": 1
+  },
+  {
+   "title": "Researchers study LLMs as context engineers using a new benchmark",
+   "url": "https://huggingface.co/papers/2611.30494",
+   "source": "HF Daily Papers",
+   "summary": "A new benchmark investigates when and how large language models can automatically engineer effective instruction contexts from offline trial data without intensive training.",
+   "why": "It offers insights into automating prompt optimization and steering LLMs efficiently.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Ant Group open-sources LingSante-3.1-flash medical MoE model",
+   "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+   "source": "MarkTechPost",
+   "summary": "Ant Group released LingSante-3.1-flash, an MIT-licensed 560B MoE medical model with 25B active parameters and a 1M-token context that ranks first on InclusionMed.",
+   "why": "It introduces a powerful open-weight architecture for specialized medical domains.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "Sakana AI releases Namazu Small reasoning model",
+   "url": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
+   "source": "MarkTechPost",
+   "summary": "Sakana AI released Namazu Small, a 30B reasoning model built on NVIDIA Nemotron 3 Nano that averages 60.1 across 25 benchmarks.",
+   "why": "It demonstrates efficient reasoning capabilities outperforming larger models.",
+   "depth": "skim",
+   "hours": 52,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI cost controls, RSI measurement, and looped transformers discussed",
+   "url": "https://tldr.tech/ai/2026-11-27",
+   "source": "TLDR AI",
+   "summary": "No descriptive text is provided in the source for this item.",
+   "why": "Not applicable due to lack of content.",
+   "depth": "skim",
+   "hours": 50,
+   "covered": 1
+  },
+  {
+   "title": "Llama.cpp benchmark dashboard introduced for AMD Ryzen and Radeon",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "source": "Hugging Face Blog",
+   "summary": "No descriptive text is provided in the source for this item.",
+   "why": "Not applicable due to lack of content.",
+   "depth": "skim",
+   "hours": 62,
+   "covered": 1
+  },
+  {
+   "title": "Trainium3 applied to video generation with LTX-2.5",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "source": "Hugging Face Blog",
+   "summary": "No descriptive text is provided in the source for this item.",
+   "why": "Not applicable due to lack of content.",
+   "depth": "skim",
+   "hours": 50,
+   "covered": 1
+  },
+  {
+   "title": "Building on Nemotron 3.5 Parse with open data and fine-tuning",
+   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+   "source": "Hugging Face Blog",
+   "summary": "No descriptive text is provided in the source for this item.",
+   "why": "Not applicable due to lack of content.",
+   "depth": "skim",
+   "hours": 69,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "German firm Q.ANT builds light-wave chips to cut AI energy use",
+   "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+   "source": "Wired AI",
+   "summary": "German company Q.ANT is developing a new breed of chip that uses waves of light to perform tough calculations and cut the energy required to run AI models.",
+   "why": "Optical computing hardware innovations offer potential breakthroughs for efficient computer vision and deep learning inference.",
+   "depth": "read",
+   "hours": 43,
+   "covered": 1
+  },
+  {
+   "title": "Hedge fund managers state data centers remain attractive despite recession risks",
+   "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+   "source": "CNBC Tech",
+   "summary": "A hedge fund manager stated that while the AI boom could trigger a recession, data centers continue to be an attractive investment opportunity.",
+   "why": "Data center investments directly shape the physical infrastructure scaling your computer vision and AI workloads.",
+   "depth": "skim",
+   "hours": 68,
+   "covered": 1
+  },
+  {
+   "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+   "source": "The Verge AI",
+   "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around",
+   "why": "",
+   "depth": "",
+   "hours": 36,
+   "covered": 1
+  },
+  {
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "The Verge AI",
+   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui",
+   "why": "",
+   "depth": "",
+   "hours": 7,
+   "covered": 1
+  },
+  {
+   "title": "AI data center construction boom strains U.S. labor markets",
+   "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+   "source": "CNBC Tech",
+   "summary": "CNBC reported from Abilene, Texas, on how the rapid boom in AI data center construction is creating both positive and negative impacts on the local economy.",
+   "why": "Physical infrastructure scaling directly impacts hardware deployment timelines for massive AI systems.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Latin America resources could support AI energy demand given infrastructure investment",
+   "url": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
+   "source": "CNBC Tech",
+   "summary": "Latin America's copper, oil, gas, and rare earths could benefit from rising AI energy demand if infrastructure and fiscal policy successfully attract investment.",
+   "why": "Global supply chains for hardware and energy dictate the hardware scaling economics for heavy AI compute.",
+   "depth": "skim",
+   "hours": 65,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI files countersuit accusing Apple of unlawful vendor pressure",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "TechCrunch AI",
+   "summary": "Following Apple's lawsuit against OpenAI this summer, OpenAI has responded by filing a countersuit accusing Apple of unlawfully pressuring vendors.",
+   "why": "Major industry litigation shifts partnership dynamics and platform distributions for major AI ecosystems.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Sakana AI CEO emphasizes industrial competitiveness over national security alone",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "source": "TechCrunch AI",
+   "summary": "Sakana AI's CEO stated that the company's homegrown models are designed to strengthen Japan's industrial competitiveness rather than focus solely on national security.",
+   "why": "Regional AI market localization impacts global deployment strategies and alternative model ecosystems.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "42 state attorneys general block Character.AI from selling chats",
+   "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+   "source": "The Verge AI",
+   "summary": "A coalition of 42 state attorneys general is attempting to prevent Character.AI from auctioning the private chat histories of over 21 million U.S. accounts during Chapter 11 bankruptcy proceedings.",
+   "why": "Regulatory scrutiny over user data handling sets legal precedents for generative AI dataset management.",
+   "depth": "skim",
+   "hours": 64,
+   "covered": 1
+  },
+  {
+   "title": "UK financial watchdog criticizes Meta for refusing Muse testing",
+   "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+   "source": "Wired AI",
+   "summary": "The UK Financial Conduct Authority warned against agent attacks after Meta declined a request to collaborate on joint testing ahead of rolling out its personal agent in the UK.",
+   "why": "Regulatory friction with financial watchdogs impacts the deployment velocity of autonomous agent technologies.",
+   "depth": "skim",
+   "hours": 63,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Apple releases Depth Pro 2 for sharp and temporally consistent depth estimation",
+   "url": "https://huggingface.co/apple/DepthPro2",
+   "source": "Hugging Face",
+   "summary": "Depth Pro 2 estimates metric depth for every pixel from a single photo, video, or live camera feed at full resolution. It produces sharp object edges and temporally steady frames, backed by an integrated focal length estimator.",
+   "why": "Precise, temporally consistent monocular depth estimation is crucial for computer vision and autonomous systems.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "apple/DepthPro2"
+  },
+  {
+   "title": "Ternary Bonsai 2.5 27B model launched for agentic tool use",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Ternary Bonsai 2.5 27B is an agentic model maintaining a hybrid-attention architecture and ternary weight format at 1.76 bits per weight. It achieves FP16-level agentic tool calling performance across benchmarks at one-ninth the size.",
+   "why": "Highly compressed agent models enable efficient tool-driven workflows on constrained hardware.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  {
+   "title": "Inkling 2 Mini general-purpose multimodal model released for developers",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "source": "Hugging Face",
+   "summary": "Inkling 2 Mini is a general-purpose multimodal model accepting text and image inputs to generate text outputs. Designed for developers, it supports English, other languages, and multiple coding languages for agentic systems, tool use, chatbots, and RAG applications.",
+   "why": "It provides a new open-weight multimodal option for building agentic and coding assistants.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "thinkingmachines/Inkling-2-Mini"
+  },
+  {
+   "title": "Inworld Voice Isolator ships models for noisy speech and live audio",
+   "url": "https://huggingface.co/inworld/voice-isolator",
+   "source": "Hugging Face",
+   "summary": "Inworld Voice Isolator ships two models sharing an architecture to provide 48 kHz voice isolation for noisy recordings and live audio streams, while preserving speaker identity and enabling background noise extraction.",
+   "why": "It offers robust audio cleaning for speech datasets and real-time voice pipelines.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "inworld/voice-isolator"
+  },
+  {
+   "title": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "source": "Hugging Face",
+   "summary": "No model card text available.",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Lightricks/LTX-2.5"
+  },
+  {
+   "title": "LlamaIndex releases OCRia-nano-1 for CPU-based document parsing",
+   "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+   "source": "Hugging Face",
+   "summary": "OCRia-nano-1 is an 8.1M-parameter document parsing pipeline from LlamaIndex that pairs an OCR stack with LayoutNet. Distilled from a larger VLM, it runs on CPU and achieves high accuracy and speed within LiteParse.",
+   "why": "Lightweight CPU-based document parsers improve local document processing efficiency.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "llamaindex/OCRia-nano-1"
+  }
+ ]
+}

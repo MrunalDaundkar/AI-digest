@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01T05:18+00:00",
+ "technical": [
+  {
+   "title": "PAN 2 World Model Combines Conceptual and Perceptual Reasoning",
+   "url": "https://huggingface.co/papers/2611.38268",
+   "source": "HF Daily Papers",
+   "summary": "Researchers built PAN 2, an open-source world model that combines a pretrained large language model with perceptual modeling to simulate physical consequences, helping agents reason about action outcomes.",
+   "why": "It offers an open-source framework for physical intelligence and world simulation relevant to autonomous systems.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "EmbodiedExploreGym Evaluates MLLM Task Planning in 3D Environments",
+   "url": "https://huggingface.co/papers/2611.36464",
+   "source": "HF Daily Papers",
+   "summary": "EmbodiedExploreGym is a configurable 3D interactive environment built on UnrealZoo that provides first-person observations and a tool interface to evaluate multimodal large language models on embodied tasks.",
+   "why": "It provides a standardized evaluation bench for spatial computation and task planning in embodied AI.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "NVIDIA Trains Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+   "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+   "source": "NVIDIA Developer",
+   "summary": "NVIDIA outlines training procedures for the Nemotron 3.5 Super VL model on browser workflows using NeMo Gym and NeMo RL to study behavior changes in computer-use agents.",
+   "why": "It gives insight into training vision-language models for specialized browser and computer-use agent tasks.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 18,
+   "covered": 1
+  },
+  {
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google AI Blog",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "why": "",
+   "depth": "",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 7,
+   "covered": 1
+  },
+  {
+   "title": "Amazon SageMaker AI Integrates FLOPs Tracking for EU AI Act Compliance",
+   "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+   "source": "AWS Machine Learning",
+   "summary": "A new guide demonstrates how to set up FLOPs tracking during LLM fine-tuning on Amazon SageMaker AI using the Fine-Tuning FLOPs Meter toolkit to determine compliance and generate audit-ready documentation.",
+   "why": "It provides practical compliance tooling for engineers fine-tuning large models under EU regulations.",
+   "depth": "skim",
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google AI Blog",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "why": "",
+   "depth": "",
+   "hours": 14,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Physical AI startup Enact Intelligence raises 30 million dollars",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "source": "MIT Technology Review AI",
+   "summary": "Zurich-based Enact Intelligence closed a $30 million pre-seed round backed by notable AI figures to develop touch sensing for robots.",
+   "why": "Investments in tactile sensing directly advance physical AI and robotic manipulation capabilities.",
+   "depth": "read",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia strengthens AI chip export controls amid scrutiny",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+   "source": "CNBC Tech",
+   "summary": "Nvidia is expanding security safeguards for AI chips as growing scrutiny focuses on Chinese access to advanced hardware.",
+   "why": "Hardware export controls directly dictate availability of compute infrastructure for computer vision and autonomous driving research.",
+   "depth": "skim",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia creates new compliance roles for AI export controls",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "source": "The Verge AI",
+   "summary": "Nvidia CEO Jensen Huang announced plans to enhance compliance, training, and operations processes, creating three new executive roles to stop banned countries from accessing advanced chips.",
+   "why": "Export compliance executive structures impact supply chains for high-end AI accelerators.",
+   "depth": "read",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "China restricts exports of humanoid robots and tech",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "source": "CNBC Tech",
+   "summary": "China's new export controls focus on the most powerful robots and underlying technology to restrict domestic tech from going overseas.",
+   "why": "Robotics export limits directly influence physical AI and autonomous systems development globally.",
+   "depth": "skim",
+   "hours": 2,
+   "covered": 1
+  },
+  {
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "source": "The Verge AI",
+   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a gr",
+   "why": "",
+   "depth": "",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "source": "Wired AI",
+   "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+   "why": "",
+   "depth": "",
+   "hours": 22,
+   "covered": 1
+  },
+  {
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "source": "MIT Technology Review AI",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a math",
+   "why": "",
+   "depth": "",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "source": "MIT Technology Review AI",
+   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to ",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "China tightens outbound investment rules for capital and technology",
+   "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "source": "CNBC Tech",
+   "summary": "China enforces tougher outbound investment rules, giving Beijing broader oversight of capital, technology, and talent leaving the country.",
+   "why": "It impacts global hardware and talent supply chains relevant to autonomous driving.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1
+  },
+  {
+   "title": "Apple partners with news publishers to improve Siri",
+   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+   "source": "TechCrunch AI",
+   "summary": "Apple is forging partnerships with major media brands and local outlets as other AI companies face lawsuits over news content.",
+   "why": "It highlights legal and licensing strategies being adopted by major tech players for AI data.",
+   "depth": "skim",
+   "hours": 14,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "NVIDIA Introduces Nemotron-Labs-VisualCreation Agentic Framework",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+   "source": "Hugging Face",
+   "summary": "Nemotron-Labs-VisualCreation is an agentic framework that connects learned visual tokens and explicit programs via a Pixel as Code interface to generate editable visual artifacts and raster images.",
+   "why": "It bridges generative vision and structured code generation for complex visual tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "nvidia/Nemotron-Labs-Image-30B-A3B"
+  },
+  {
+   "title": "Prism ML Introduces Ternary Bonsai 2.5 27B Agentic Model",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Ternary Bonsai 2.5 27B is an agentic release maintaining a 1.76 bits-per-weight format and 5.93 GB size, targeting long-horizon, tool-driven work while achieving FP16-level tool-calling performance.",
+   "why": "It delivers high-performance agentic tool calling at a fraction of standard model sizes.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  {
+   "title": "LlamaIndex Releases OCRia-nano-1 Document Parsing Model Pipeline",
+   "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+   "source": "Hugging Face",
+   "summary": "OCRia-nano-1 is an 8.1M-parameter CPU-focused document parsing pipeline distilled from a 4B VLM, pairing an OCR stack with LayoutNet to achieve fast and accurate parsing inside LiteParse.",
+   "why": "It offers a high-speed, lightweight alternative for document parsing and OCR on CPU hardware.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "llamaindex/OCRia-nano-1"
+  },
+  {
+   "title": "Sand-AI Introduces MAGI-2 Preview Unified Audio-Video Generation Model",
+   "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+   "source": "Hugging Face",
+   "summary": "MAGI-2 Preview is a 114B-parameter unified audio-video generation model activating 6B parameters per token, capable of producing synchronized sound and video from text or image prompts.",
+   "why": "It demonstrates efficient scaling for joint multimodal video and audio generation.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "sand-ai/MAGI-2-preview"
+  },
+  {
+   "title": "Baidu Introduces Unlimited-SVG Multimodal Image-to-SVG Model",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Unlimited-SVG is a multimodal model built on DeepSeek-OCR that compresses high-resolution images to redraw them as structured, editable SVGs using 0.5B activated parameters.",
+   "why": "It efficiently overcomes long-context bottlenecks when converting complex visual inputs into vector graphics.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "Thinkingmachines Releases Inkling 2 Mini General-Purpose Multimodal Model",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "source": "Hugging Face",
+   "summary": "Inkling 2 Mini is an open-weight general-purpose multimodal model that accepts text and image inputs and generates text outputs for developers building applications like chatbots and coding assistants.",
+   "why": "It provides a versatile open-weight multimodal base model for custom AI application development.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "thinkingmachines/Inkling-2-Mini"
+  }
+ ]
+}

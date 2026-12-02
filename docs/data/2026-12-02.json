@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02T00:42+00:00",
+ "technical": [
+  {
+   "title": "Subterra Benchmark Released for GNSS-Denied Tunnel Navigation",
+   "url": "https://arxiv.org/abs/2611.38817",
+   "source": "arXiv cs.RO",
+   "summary": "Subterra is an open-source benchmark for autonomous tunnel navigation, utilizing real LiDAR data from the GEODE dataset reconstructed into a MuJoCo environment with a Gymnasium-compatible POMDP to address GNSS-denied and geometrically degenerate challenges.",
+   "why": "This provides a standardized validation suite for developing robust robotic state estimation in GPS-denied environments.",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "MarrBench Evaluates Multimodal Agents on Classic Vision Tasks",
+   "url": "https://arxiv.org/abs/2611.38006",
+   "source": "arXiv cs.CV",
+   "summary": "MarrBench tests generalist multimodal agents on 54 classic vision tasks across eight families by requiring them to write programs that process images via their vision encoders and generate result maps.",
+   "why": "It tests true visual perception capabilities rather than relying on auxiliary tools or textual Q&A.",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "NL2Repo-Pro Benchmarks Multilingual Production-Scale Library Development",
+   "url": "https://huggingface.co/papers/2611.38050",
+   "source": "HF Daily Papers",
+   "summary": "NL2Repo-Pro evaluates coding agents on 150 production-scale library tasks with a median of 74,000 lines of code across five programming languages, addressing the limitations of whole-task verdicts and test pass rates.",
+   "why": "It sets a rigorous evaluation standard for complex, multi-file software engineering agents.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Granite Docling V2 Compact Vision-Language Models Released",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face Blog",
+   "summary": "Granite Docling V2 introduces compact vision-language models specialized for end-to-end document conversion tasks.",
+   "why": "It provides efficient edge-ready models for document parsing and multimodal document processing pipelines.",
+   "depth": "skim",
+   "hours": 34,
+   "covered": 1
+  },
+  {
+   "title": "RevGuard Introduced for Transactional LLM Document Editing",
+   "url": "https://huggingface.co/papers/2611.40161",
+   "source": "HF Daily Papers",
+   "summary": "RevGuard compiles LLM instructions into immutable, version-bound edit contracts and commits only exact previewed states using an LLM compiler, an independent LLM verifier, and deterministic projection.",
+   "why": "It offers a reliable framework for preventing unsafe write operations when AI agents modify shared codebases.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "SuffiCE Solves Credit Assignment in Context Compaction RL",
+   "url": "https://huggingface.co/papers/2611.41420",
+   "source": "HF Daily Papers",
+   "summary": "SuffiCE uses deferred sum to provide dense supervision for context compaction in agentic reinforcement learning, helping LLM agents overcome context window limits and avoid cold-start problems caused by sparse rewards.",
+   "why": "It improves reinforcement learning efficiency for long-horizon agent tasks involving context compaction.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "DR Tulu 2 Open Deep Research Agent Released",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "Hugging Face Blog",
+   "summary": "DR Tulu 2 is an open deep research agent trained across diverse simulated environments.",
+   "why": "It provides an open baseline for research into autonomous multi-step information gathering agents.",
+   "depth": "skim",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "SERA Framework Enables Reliable Medical Image Segmentation",
+   "url": "https://arxiv.org/abs/2611.38016",
+   "source": "arXiv cs.CV",
+   "summary": "SERA is an agentic framework designed to detect and localize errors in 3D organ segmentations by following a structured review process that examines anatomical continuity and tissue contrast.",
+   "why": "It automates quality control for deep learning-based medical imaging workflows.",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "NVIDIA Groq 3 LPX Reduces Decision-Model Latency for Agent Security",
+   "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+   "source": "NVIDIA Developer",
+   "summary": "NVIDIA Groq 3 LPX helps reduce decision-model latency for agent security as agentic AI scales across business functions and software engineering.",
+   "why": "It highlights hardware optimizations needed for real-time security checking in agentic deployments.",
+   "depth": "skim",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "NVIDIA Space Computing Platform Expands Orbit Geospatial Agents",
+   "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+   "source": "NVIDIA Developer",
+   "summary": "The full-stack NVIDIA Space Computing Platform expands AI computing capacity beyond Earth to accelerate satellite-to-insight workflows for environmental protection.",
+   "why": "It demonstrates edge computing use cases for computer vision and geospatial agent workloads in orbit.",
+   "depth": "skim",
+   "hours": 5,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Cerebras stock soars 17% on Nvidia inference partnership",
+   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+   "source": "CNBC Tech",
+   "summary": "Cerebras stock soared 17% after announcing a partnership Tuesday to combine hardware with Nvidia through Nvidia's Dynamo software system.",
+   "why": "Hardware partnerships drive immediate market valuation impacts.",
+   "depth": "read",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Enterprise networks face security challenges from AI agents",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "source": "MIT Technology Review AI",
+   "summary": "AI agents execute complex multi-tool workflows across internal files and CRMs, creating challenges in tracking permissions and data access.",
+   "why": "Autonomous agent deployment introduces novel security and auditing risks.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "AI agents generate 450% more network traffic than humans",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "source": "MIT Technology Review AI",
+   "summary": "Enterprise networks face severe strain as agentic AI tasks generate an estimated 450% more network traffic than identical tasks done by human workers.",
+   "why": "Infrastructure demands scale dramatically with autonomous agent adoption.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "Aries Global lands $500 million in nondilutive funding",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "source": "TechCrunch AI",
+   "summary": "AI rollup startup Aries Global landed $500 million in nondilutive funding from General Catalyst to pursue much larger deals by buying and overhauling software companies with AI.",
+   "why": "Venture capital aggressively funds AI acquisition and market consolidation strategies.",
+   "depth": "skim",
+   "hours": 17,
+   "covered": 1
+  },
+  {
+   "title": "Crunchbase predicts 15 companies to watch for 2027 IPO",
+   "url": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+   "source": "Crunchbase News",
+   "summary": "OpenAI submitted a confidential draft registration statement for an initial public offering, with expectations to be ready to go public next year following Anthropic.",
+   "why": "Major AI lab public offerings signal market maturity and liquidity events.",
+   "depth": "skim",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "Madrona report shows enterprise AI spending expectations rising",
+   "url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+   "source": "Crunchbase News",
+   "summary": "When venture firm Madrona surveyed 150 senior executives, 74% expected to spend more on AI, though 83% put fewer than half of pilots into everyday use.",
+   "why": "Enterprise budget allocation contrasts with actual deployment friction.",
+   "depth": "read",
+   "hours": 37,
+   "covered": 1
+  },
+  {
+   "title": "Workloads shift from binary computing to probabilistic networks",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "source": "MIT Technology Review AI",
+   "summary": "Classical binary computing is deterministic, but modern workloads like agentic AI, advanced robotics, and molecular simulations are continuous and probabilistic.",
+   "why": "Architectural shifts underpin next-generation autonomous systems.",
+   "depth": "skim",
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "SpaceX and Nvidia plan chip configuration for Starmind constellation",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch AI",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "why": "Hardware deployment scales rapidly for orbital AI infrastructure.",
+   "depth": "skim",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "SpaceX plans to buy over 13,000 Bloom fuel cells",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "source": "TechCrunch AI",
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+   "why": "Energy constraints directly impact massive AI data center scaling.",
+   "depth": "skim",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "China enforces tougher outbound investment rules",
+   "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "source": "CNBC Tech",
+   "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology, and talent leaving the country.",
+   "why": "Regulatory shifts alter global AI talent and capital mobility.",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Prism ML launches Ternary Bonsai 2.5 27B agentic model",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Ternary Bonsai 2.5 27B is an agentic release maintaining the Qwen3.8-27B hybrid-attention architecture and ternary weight format at 1.76 bits per weight. It targets long-horizon, tool-driven work, matching FP16 agentic tool-calling performance at a fraction of the size.",
+   "why": "It offers high-performance agentic tool-calling capabilities in an ultra-compact memory footprint.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  {
+   "title": "IBM Granite releases Docling V2 2B vision-language layout parser",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "source": "Hugging Face",
+   "summary": "Granite Docling V2 2B is a compact vision-language model converting page images into DocLang markup. It records element types, reading order, layout structures, tables, formulas, and text descriptions for export to Markdown, HTML, or JSON.",
+   "why": "It is valuable for computer vision engineers tackling complex document layout analysis and data extraction.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ibm-granite/granite-docling-v2-2b"
+  },
+  {
+   "title": "Mistral AI releases Mistral Multimodal Embed dual encoder",
+   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+   "source": "Hugging Face",
+   "summary": "Mistral Multimodal Embed is a 1.24B-parameter open-weight dual encoder mapping images, videos, and multilingual text into a shared vector space. It processes images at native resolution and aspect ratio to support cross-modal retrieval and classification.",
+   "why": "It offers computer vision engineers a powerful native-resolution tool for joint text-image-video embedding tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/Mistral-Multimodal-Embed-1B"
+  },
+  {
+   "title": "Thinkingmachines releases Inkling 2 Mini general-purpose multimodal model",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "source": "Hugging Face",
+   "summary": "Inkling 2 Mini is an open-weights multimodal model accepting text and image inputs to generate text outputs. It supports multiple languages and coding languages for developers building AI-powered applications, chatbots, and tool-use systems.",
+   "why": "It provides engineers with a new open-weights multimodal model for building agentic and conversational applications.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "thinkingmachines/Inkling-2-Mini"
+  },
+  {
+   "title": "Baidu introduces Unlimited SVG multimodal model for structural image vectorization",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Unlimited-SVG is a multimodal model built on DeepSeek-OCR that redraws any image as a structured, editable SVG using 0.5B activated parameters. It solves long-context bottlenecks typically encountered when generating complex SVG files.",
+   "why": "It provides computer vision engineers an efficient tool to convert raster images directly into editable vector formats.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "Kandinskylab launches Kandinsky ImageSR 2.0 for native-resolution upscaling",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "source": "Hugging Face",
+   "summary": "Kandinsky ImageSR 2.0 is a Diffusers bundle for native-resolution enhancement and upscaling. The BF16 transformer includes precomputed zero-text conditioning and visual modulation across 26 timesteps, with native ComfyUI integration support.",
+   "why": "It provides a robust diffusion-based solution for image enhancement and super-resolution workflows.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "kandinskylab/Kandinsky-ImageSR-2.0"
+  }
+ ]
+}

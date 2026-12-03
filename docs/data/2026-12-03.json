@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T01:17+00:00",
+ "technical": [
+  {
+   "title": "DriveRender introduces geometry-grounded generative rendering for autonomous driving scenes.",
+   "url": "https://huggingface.co/papers/2611.40556",
+   "source": "HF Daily Papers",
+   "summary": "DriveRender addresses challenges in novel-view synthesis by leveraging explicit geometric conditioning from point-cloud projections for efficient and continuous driving scene rendering.",
+   "why": "It offers improved realistic simulation for autonomous driving pipelines over traditional per-scene parameter estimation methods.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "iCub-LeRobot integrates humanoid robotics with VR teleoperation for dataset generation.",
+   "url": "https://arxiv.org/abs/2612.00389",
+   "source": "arXiv cs.RO",
+   "summary": "This open-source framework bridges the iCub humanoid with the LeRobot ecosystem, utilizing a low-cost VR teleoperation interface to generate contact-inclusive, action-contingent datasets in simulation and real-world environments.",
+   "why": "It facilitates scalable VLA dataset collection for advanced embodied AI research.",
+   "depth": "read",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "AuditMap introduces self-auditing spatial video agents with persistent maps.",
+   "url": "https://arxiv.org/abs/2612.00260",
+   "source": "arXiv cs.CV",
+   "summary": "AuditMap checks 3D measurement tool arguments against grounding visual inputs, requests re-observations when checks fail, and retains verified evidence in a persistent map to prevent error propagation.",
+   "why": "It directly addresses spatial reasoning and error accumulation issues in vision-language model agents.",
+   "depth": "read",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "Amazon releases Ergo, a 1.1T open-weight mixture-of-experts model for coding.",
+   "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+   "source": "MarkTechPost",
+   "summary": "Ergo features 1.1T total parameters, 55B active parameters, a 1M-token context window, and scores 74.2% on DeepSWE while running via vLLM, SGLang, or Bedrock.",
+   "why": "It provides engineers with a massive new open-weight option for agentic software development workflows.",
+   "depth": "skim",
+   "hours": 19,
+   "covered": 1
+  },
+  {
+   "title": "RadContour turns frozen multimodal language models into 3D medical segmenters.",
+   "url": "https://huggingface.co/papers/2611.36109",
+   "source": "HF Daily Papers",
+   "summary": "RadContour is a training-free pipeline that converts a frozen multimodal large language model into a text-prompted 3D segmenter for CT, MRI, and PET volumes by drawing outlines on individual slices.",
+   "why": "It showcases how existing multimodal models can handle scarce 3D medical imaging data without retraining.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "TerminalWorld Multimodal highlights the visual nature of terminal user interfaces.",
+   "url": "https://arxiv.org/abs/2612.00173",
+   "source": "arXiv cs.CV",
+   "summary": "This work argues that terminals are visually rich environments supporting complex 2D displays and animations for applications like 3D modeling, scientific research, and real-time interaction.",
+   "why": "It expands the evaluation scope for multimodal agents interacting with command-line tools beyond pure text.",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "PuzzleMixEscape benchmark evaluates multimodal language models in interactive 3D environments.",
+   "url": "https://arxiv.org/abs/2612.00725",
+   "source": "arXiv cs.RO",
+   "summary": "PuzzleMixEscape is an interactive 3D escape-room benchmark featuring 94 levels designed to test multimodal large language models on exploration, reasoning, and multi-stage task execution.",
+   "why": "It helps researchers disentangle perception failures from reasoning and action bottlenecks in embodied MLLMs.",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "MolmoWeb 2 advances open visual web agents using reinforcement learning.",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "Hugging Face Blog",
+   "summary": "The release focuses on advancing open visual web agents through the application of reinforcement learning techniques.",
+   "why": "It represents progress in open-weight visual agent architectures for web navigation.",
+   "depth": "skim",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "ULTRA unifies transformers for 3D CT vision-language pretraining using 2D X-rays.",
+   "url": "https://arxiv.org/abs/2612.00288",
+   "source": "arXiv cs.CV",
+   "summary": "The Unified Lifted Transformer encodes both 2D X-ray images and 3D CT volumes via a training-free lifting operator that cycles 2D attention over orthogonal planes.",
+   "why": "It overcomes data scarcity in 3D medical vision-language modeling by leveraging abundant X-ray datasets.",
+   "depth": "read",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "Neuro-symbolic robotics taxonomy maps neural and symbolic process integration.",
+   "url": "https://arxiv.org/abs/2612.00082",
+   "source": "arXiv cs.RO",
+   "summary": "This paper examines neuro-symbolic robotics by systematically mapping system strengths and limitations onto a novel taxonomy based on sensorimotor experience and reasoning.",
+   "why": "It provides a foundational perspective for building robust, fully autonomous reasoning robots.",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Google Launches Gemini 4 Live With Speed Boost",
+   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "source": "The Verge AI",
+   "summary": "Google is launching Gemini 4 Live, responding three times faster than previous generations, and rolling out a proactive video option for developers to analyze live camera feeds.",
+   "why": "Real-time multimodal processing speeds define the state of the art for edge and cloud vision applications.",
+   "depth": "read",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "SpaceX Plans To Launch $19 Billion Of Chips Annually",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch AI",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation, planning to launch $19 billion of chips into space every year.",
+   "why": "This massive deployment highlights extreme hardware scaling for future orbital AI and data infrastructure.",
+   "depth": "read",
+   "hours": 28,
+   "covered": 1
+  },
+  {
+   "title": "SpaceX Buys 13,000 Fuel Cells For Starmind Data Center",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "source": "TechCrunch AI",
+   "summary": "SpaceX plans to buy more than 13,000 Bloom fuel cells to power the Starmind data center, though major air pollution regulations could stymie these plans.",
+   "why": "Power constraints and regulatory hurdles are critical bottlenecks for scaling massive AI and data center infrastructure.",
+   "depth": "read",
+   "hours": 29,
+   "covered": 1
+  },
+  {
+   "title": "AWS Makes Anthropic Claude Available On-Premises",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "source": "TechCrunch AI",
+   "summary": "Anthropic is putting Claude into customer data centers for the first time by becoming an option in AWS's fully managed AI Factories infrastructure.",
+   "why": "On-premises LLM deployment options directly impact enterprise data privacy and architecture choices.",
+   "depth": "read",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Google Reveals Gemini 4 Live And Translate Update",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "source": "Ars Technica AI",
+   "summary": "Google's voice models are finally getting the Gemini 4 treatment, featuring a major speed boost and live translation capabilities.",
+   "why": "Faster speech and translation models influence conversational autonomous systems and voice agents.",
+   "depth": "skim",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Workloads Shift From Binary Computing To Cognitive Networks",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "source": "MIT Technology Review AI",
+   "summary": "While classical binary computing handles deterministic workloads, today's workloads like agentic AI, advanced robotics, and molecular simulations are continuous, approximate, and probabilistic.",
+   "why": "Shifting workload requirements dictate hardware and software architectural designs for next-generation AI systems.",
+   "depth": "skim",
+   "hours": 34,
+   "covered": 1
+  },
+  {
+   "title": "Congress Continues Investigation Into Nvidia And Jensen Huang",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "source": "CNBC Tech",
+   "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang as general counsel Tim Teter answers questions from House members regarding illegal chip sales.",
+   "why": "Regulatory scrutiny on major AI hardware suppliers can alter market dynamics and chip distribution strategies.",
+   "depth": "skim",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "Snowflake Pops 10% On Q3 Revenue Beat",
+   "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+   "source": "CNBC Tech",
+   "summary": "Snowflake popped 10% following a Q3 revenue beat and strong forecast as the company expands in artificial intelligence and brings its software to the Oracle cloud.",
+   "why": "Cloud infrastructure expansion directly dictates deployment environments for enterprise AI applications.",
+   "depth": "skim",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Instagram Bans Unlabeled Realistic AI Content From Recommendations",
+   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+   "source": "The Verge AI",
+   "summary": "Meta is expanding AI labeling requirements to include photorealistic images on Instagram and Facebook, making unlabeled realistic AI content ineligible for recommendations.",
+   "why": "Platform moderation rules dictate how synthetic and generative media are distributed to consumers.",
+   "depth": "skim",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "New Benchmark Exposes Surprising Weaknesses In Advanced Models",
+   "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+   "source": "Wired AI",
+   "summary": "A new benchmark exposes surprising weaknesses in the abilities of today's most advanced models to improve themselves.",
+   "why": "Understanding model limitations prevents overestimation of autonomous self-improvement capabilities.",
+   "depth": "skim",
+   "hours": 6,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Granite Docling V2 2B Vision-Language Model Converts Pages to DocLang",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "source": "Hugging Face",
+   "summary": "Granite Docling V2 2B is a compact vision-language model that converts document page images into DocLang markup, preserving element types, positions, reading orders, complex tables, formulas, and picture descriptions for Markdown or JSON export.",
+   "why": "It offers structured layout and document understanding capabilities for vision and NLP pipelines.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ibm-granite/granite-docling-v2-2b"
+  },
+  {
+   "title": "Ternary Bonsai 2.5 27B Brings Agentic Tool Calling to Quantized Weights",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Ternary Bonsai 2.5 27B is an agentic model maintaining the Qwen3.8-27B hybrid-attention architecture and ternary weight format at 1.76 bits per weight, achieving competitive tool-calling performance at one-ninth the size of an FP16 baseline.",
+   "why": "It drastically reduces resource requirements for long-horizon, tool-driven agent workflows.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  {
+   "title": "Kandinsky ImageSR 2.0 Released for Native-Resolution Enhancement and Upscaling",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "source": "Hugging Face",
+   "summary": "Kandinsky ImageSR 2.0 is a Diffusers bundle providing native-resolution enhancement and x2/x4 upscaling via a BF16 transformer that utilizes precomputed zero-text conditioning and visual modulation across 26 timesteps.",
+   "why": "It provides engineers with a flexible tool for high-quality image upscaling and enhancement.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "kandinskylab/Kandinsky-ImageSR-2.0"
+  },
+  {
+   "title": "Ming-Image-0.2-Design Released with Improved Composition and Character Decomposition",
+   "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+   "source": "Hugging Face",
+   "summary": "Ming-Image-0.2-Design is an upgraded open-source model that enhances complex composition, lighting, and text rendering while refining layer decomposition down to character parts for precise e-commerce, UI, and spatial rendering workflows.",
+   "why": "It provides advanced generative capabilities tailored for detailed visual design and layout generation tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "inclusionAI/Ming-Image-0.2-Design"
+  },
+  {
+   "title": "Unlimited-SVG Multimodal Model Redraws Any Image as Structured SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Unlimited-SVG is a multimodal model built on DeepSeek-OCR that redraws any image as a structured, editable SVG using just 0.5B activated parameters, bypassing the extreme token length bottlenecks typically associated with SVG generation.",
+   "why": "It offers an efficient way to turn complex visual inputs into structured, editable vector graphics.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "source": "Hugging Face",
+   "summary": "No model card text available.",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Lightricks/LTX-2.5"
+  }
+ ]
+}

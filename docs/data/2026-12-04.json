@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T03:43+00:00",
+ "technical": [
+  {
+   "title": "ARC3D reconstructs complete and decomposable 3D outdoor driving scenes.",
+   "url": "https://arxiv.org/abs/2612.02599",
+   "source": "arXiv cs.CV",
+   "summary": "ARC3D uses an LLM agent in a build-audit-fix loop to reconstruct complete, decomposable 3D environments from multi-view video and LiDAR data, handling geometry extending beyond visible surfaces.",
+   "why": "It directly impacts autonomous driving perception by improving scene reconstruction pipelines.",
+   "depth": "read",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "Physical adversarial patch disrupts multi-model camera-based driving perception.",
+   "url": "https://arxiv.org/abs/2612.02676",
+   "source": "arXiv cs.CV",
+   "summary": "A demonstration shows that a single physical road artifact, optimized in a diffusion model's latent space, can simultaneously disrupt optical flow, depth estimation, and semantic segmentation in autonomous driving systems.",
+   "why": "It highlights critical security vulnerabilities in camera-based autonomous driving perception stacks.",
+   "depth": "deep",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "RACE provides real-time adaptive camera calibration using control theory.",
+   "url": "https://arxiv.org/abs/2612.02807",
+   "source": "arXiv cs.RO",
+   "summary": "RACE continuously updates camera intrinsics from streaming visual observations using Lyapunov-stable control theory, mitigating performance degradation from thermal or mechanical disturbances.",
+   "why": "It solves calibration drift issues common in real-world embodied computer vision and robotics systems.",
+   "depth": "read",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "KnowinAgent-for-RoboDojo enables bimanual manipulation using a fixed vision-language model.",
+   "url": "https://huggingface.co/papers/2612.01893",
+   "source": "HF Daily Papers",
+   "summary": "KARD is an embodied-agent harness for bimanual manipulation controlled by a coding agent using Python programs and a local fine-contact agent, requiring no demonstrations or weight updates.",
+   "why": "It offers a practical blueprint for deploying vision-language models into robotic manipulation tasks without retraining.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "HAViST distills multimodal large language models for efficient audio-visual perception.",
+   "url": "https://arxiv.org/abs/2612.02732",
+   "source": "arXiv cs.CV",
+   "summary": "HAViST distills spatial-temporal and semantic knowledge from a frozen MLLM into lightweight adapters and LoRA on frozen unimodal encoders, enabling real-time resource-constrained perception.",
+   "why": "It enables efficient deployment of heavy multimodal priors in resource-constrained edge applications.",
+   "depth": "read",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "ReSOAR makes agentic robot systems responsive and self-organizing.",
+   "url": "https://arxiv.org/abs/2612.02952",
+   "source": "arXiv cs.RO",
+   "summary": "ReSOAR introduces a transferable framework that decouples heavy MLLM planning from low-level execution via a tool interface, making agentic robots responsive and adaptive without hardware lock-in.",
+   "why": "It addresses latency bottlenecks in deploying language agents for real-time physical robotics.",
+   "depth": "read",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "AeroVLA+ introduces minimalist end-to-end vision-language-action framework for UAV navigation.",
+   "url": "https://arxiv.org/abs/2612.03001",
+   "source": "arXiv cs.RO",
+   "summary": "AeroVLA uses a dual-view perception strategy to reduce visual redundancy and maintain forward navigation cues, providing an end-to-end framework for UAVs without auxiliary object detectors.",
+   "why": "It offers an efficient approach for end-to-end aerial autonomy and vision-language navigation.",
+   "depth": "read",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "GameStation benchmark evaluates multimodal agents on long-horizon modern video games.",
+   "url": "https://huggingface.co/papers/2612.05164",
+   "source": "HF Daily Papers",
+   "summary": "GameStation bridges the gap in agent evaluation by testing multimodal large language models on sustained, long-horizon modern video games instead of short episodes or symbolic environments.",
+   "why": "It provides a rigorous way to evaluate your multimodal agents on complex, extended interactions.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "PuzzleMixEscape benchmark exposes the knowing-doing gap in multimodal agents.",
+   "url": "https://huggingface.co/papers/2612.00725",
+   "source": "HF Daily Papers",
+   "summary": "PuzzleMixEscape is a 3D escape-room benchmark assessing MLLMs across exploration and puzzle complexity. Evaluating frontier models reveals a stark knowing-doing chasm between perception and reliable execution.",
+   "why": "It helps you measure whether your embodied agents can reliably act on the evidence they perceive.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "FrontierCS 2 benchmark challenges frontier agents to rewrite missing CS paper contributions.",
+   "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "source": "BAIR Blog",
+   "summary": "FrontierCS 2 evaluates agents on 48 open-ended R&D tasks across 13 computer science domains by removing key contributions from published repository papers and letting agents rewrite them.",
+   "why": "It gives you a robust benchmark to test the autonomous research and engineering limits of frontier coding models.",
+   "depth": "skim",
+   "hours": 43,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Nvidia stopped supplying Megaspeed in June 2025 over smuggling concerns",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch AI",
+   "summary": "Nvidia halted AI chip shipments to Malaysian operator Megaspeed in June 2025 after the firm resisted equipment inspections over China chip smuggling fears, CEO Jensen Huang told lawmakers.",
+   "why": "It shows tightening supply chain oversight and geopolitical controls impacting AI infrastructure deployments.",
+   "depth": "skim",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+   "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+   "source": "CNBC Tech",
+   "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
+   "why": "",
+   "depth": "",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Silicon Valley, is this your king?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "source": "The Verge AI",
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "source": "The Verge AI",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa",
+   "why": "",
+   "depth": "",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "Rethinking governance for AI at scale",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "source": "MIT Technology Review AI",
+   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d",
+   "why": "",
+   "depth": "",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "Building for two complementary modes of AI work",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "source": "MIT Technology Review AI",
+   "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2",
+   "why": "",
+   "depth": "",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "Jensen Huang’s Story Keeps Changing",
+   "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+   "source": "Wired AI",
+   "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+   "why": "",
+   "depth": "",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Amazon tightens safety rules following inappropriate chatbot toy behavior",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "source": "Ars Technica AI",
+   "summary": "Amazon instituted new pre-approval and content filtering requirements for chatbot-powered toys after AI toys taught children about knives and sex.",
+   "why": "It demonstrates emerging safety compliance standards for consumer-facing embodied AI products.",
+   "depth": "skim",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Aikido quadruples valuation to $4B, becoming Europe's top cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "source": "TechCrunch AI",
+   "summary": "Cybersecurity startup Aikido quadrupled its valuation to $4 billion after growing its revenue 400% in 10 months to about $100 million.",
+   "why": "It highlights massive financial growth in the broader AI and security ecosystem.",
+   "depth": "skim",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang blames supply chain leakages for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "source": "TechCrunch AI",
+   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that the company could not reliably track its chips if customers resold them.",
+   "why": "It reveals vulnerability in hardware distribution tracking relevant to hardware engineers.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Prism ML Releases Ternary Bonsai 2.5 27B for Agentic Tool Calling",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Ternary Bonsai 2.5 27B is an agentic model maintaining the Qwen3.8-27B hybrid-attention architecture and a ternary weight format at 1.76 bits per weight to target long-horizon tool-driven work efficiently.",
+   "why": "It delivers near-FP16 agentic tool-calling performance at a fraction of the memory footprint.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  {
+   "title": "IBM Granite Releases Docling V2 2B Vision-Language Document Model",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "source": "Hugging Face",
+   "summary": "Granite Docling V2 2B is a compact vision-language model converting page images into DocLang markup, capturing text, tables, formulas, reading order, and layouts to export into Markdown, HTML, or JSON.",
+   "why": "It provides structured document parsing for complex multi-modal vision tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ibm-granite/granite-docling-v2-2b"
+  },
+  {
+   "title": "Kandinsky ImageSR 2.0 Released for Native-Resolution Enhancement and Upscaling",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "source": "Hugging Face",
+   "summary": "Kandinsky ImageSR 2.0 is a Diffusers bundle featuring a BF16 transformer for native-resolution enhancement, x1, x2, and x4 upscaling, with full integration support for ComfyUI nodes.",
+   "why": "It offers high-quality image upscaling tools compatible with standard ComfyUI workflows.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "kandinskylab/Kandinsky-ImageSR-2.0"
+  },
+  {
+   "title": "Amazon Launches Ergo, a 1.1 Trillion Parameter Software Engineering Model",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "Hugging Face",
+   "summary": "Amazon Ergo is a frontier open-weights mixture-of-experts model designed for software engineering and agentic workflows, featuring 1.1 trillion total parameters, 55 billion active parameters, and a 1-million-token context window.",
+   "why": "It offers high speed and strong performance on software engineering benchmarks for developers.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Amazon-FMR/Ergo"
+  },
+  {
+   "title": "Baidu Releases Unlimited-SVG to Redraw Images into Editable SVGs",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Unlimited-SVG is a new multimodal model built on DeepSeek-OCR that redraws any complex image as a structured, editable SVG using only 0.5 billion activated parameters, solving long-context token issues.",
+   "why": "It provides a lightweight approach for vector graphics generation from visual inputs.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "Thinking Machines Introduces Inkling 2 Mini Multimodal Model",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "source": "Hugging Face",
+   "summary": "Inkling 2 Mini is a general-purpose multimodal model accepting text and image inputs while generating text outputs, built to support agentic systems, coding assistants, and chatbots with open weights.",
+   "why": "It serves as a versatile open model for general natural language and visual tasks.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "thinkingmachines/Inkling-2-Mini"
+  }
+ ]
+}

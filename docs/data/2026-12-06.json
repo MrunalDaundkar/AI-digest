@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-06T04:49+00:00",
+ "technical": [
+  {
+   "title": "ARC3D reconstructs complete outdoor 3D driving scenes using an LLM agent",
+   "url": "https://huggingface.co/papers/2612.02599",
+   "source": "HF Daily Papers",
+   "summary": "Researchers propose ARC3D, an LLM agent that reconstructs outdoor driving scenes from multi-view video and LiDAR into complete and decomposable 3D environment models using a build-audit-fix loop.",
+   "why": "This improves how autonomous driving systems model complex 3D surroundings from sensor data.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Lost on Campus benchmark evaluates embodied spatial reasoning for vision-language models",
+   "url": "https://huggingface.co/papers/2611.33145",
+   "source": "HF Daily Papers",
+   "summary": "Lost on Campus evaluates embodied spatial reasoning of Vision-Language Models in large-scale real-world outdoor 3D environments reconstructed by 3D Gaussian Splatting through a unified reasoning-action framework.",
+   "why": "It offers a realistic benchmark for testing vision-language models in outdoor autonomous navigation tasks.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Copanion introduces principles for trustworthy autonomous AI research agents",
+   "url": "https://huggingface.co/papers/2612.04936",
+   "source": "HF Daily Papers",
+   "summary": "To address stagnation and hallucinations in autonomous research, researchers propose Copanion, an AI agent guided by Self-Improvement, Auditability, and Human Agency principles combining exploration with human intervention.",
+   "why": "It directly impacts engineers building autonomous systems for scientific and AI development tasks.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "FrontierCS 2 benchmark challenges agents to outperform original paper contributions",
+   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+   "source": "BAIR Blog",
+   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research tasks where AI agents must rewrite deleted key contributions from computer science papers and beat the authors' original code.",
+   "why": "It provides a rigorous evaluation framework for advanced software engineering and research agents.",
+   "depth": "read",
+   "hours": 68,
+   "covered": 1
+  },
+  {
+   "title": "Alibaba releases open-weight Qwen4-35B-A3B Mixture-of-Experts model with 1M context",
+   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+   "source": "MarkTechPost",
+   "summary": "Alibaba's Qwen team launched Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model featuring 3B active parameters, native 1M-token context, and multimodal inputs.",
+   "why": "Provides computer vision and LLM engineers with a strong open-weight multimodal model featuring long context.",
+   "depth": "read",
+   "hours": 42,
+   "covered": 1
+  },
+  {
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 61,
+   "covered": 1
+  },
+  {
+   "title": "FantasticML benchmark targets trustworthy progress verification in empirical machine learning",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "source": "BAIR Blog",
+   "summary": "To bridge the gap in verifying empirical machine learning progress compared to other fields, FantasticML introduces an expert-verified benchmark of 48 tasks at the active frontier of ML research.",
+   "why": "It highlights the challenges of automating empirical machine learning research without reliable verification.",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "Measuring GPU compute efficiency using Model and Hardware FLOPs Utilization",
+   "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+   "source": "NVIDIA Developer",
+   "summary": "The briefing briefly highlights MFU and HFU as key metrics for measuring machine learning training efficiency at scale during LLM training.",
+   "why": "Understanding GPU efficiency metrics is essential for optimizing large-scale AI infrastructure training costs.",
+   "depth": "skim",
+   "hours": 37,
+   "covered": 1
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 37,
+   "covered": 1
+  },
+  {
+   "title": "Google AI releases MedGemma 2 open medical model with tool calling",
+   "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "source": "MarkTechPost",
+   "summary": "Google released MedGemma 2, an open-weight medical AI built on Gemma 4, featuring a 26B MoE variant and an E4B version capable of offline execution on consumer devices.",
+   "why": "Demonstrates advances in domain-specific open models capable of running efficiently on edge hardware.",
+   "depth": "read",
+   "hours": 45,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Odyssey CEO discusses building world models to control robots",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge AI",
+   "summary": "Odyssey CEO Oliver Cameron discussed building world models to control robots and mechanical devices in the real world, drawing on his years of self-driving car experience.",
+   "why": "World models are foundational for robotic control and autonomous driving perception systems.",
+   "depth": "read",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "TSMC increases Arizona chipmaking buildout investment to $265 billion",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "source": "CNBC Tech",
+   "summary": "TSMC added $100 billion to its Arizona chipmaking buildout, bringing the total investment to $265 billion. President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at the groundbreaking.",
+   "why": "Hardware supply chains and domestic fabrication capacity directly impact the deployment of autonomous driving and vision hardware.",
+   "depth": "skim",
+   "hours": 31,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI and Anthropic find mathematical weaknesses in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge AI",
+   "summary": "OpenAI and Anthropic released a joint statement revealing they separately identified mathematical flaws baked into current internet cryptography systems and immediately disclosed them to the US government.",
+   "why": "Core infrastructure vulnerabilities affect security protocols across all networked AI systems and autonomous fleets.",
+   "depth": "read",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Eleven AI companies raised over half of November's $50 billion funding",
+   "url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+   "source": "Crunchbase News",
+   "summary": "Global venture funding reached $50 billion in November, with more than half going to 11 AI-related companies that each raised at least $500 million after prior funding earlier in the year.",
+   "why": "Venture capital trends dictate which AI companies have the massive capital required for compute-heavy vision and model training.",
+   "depth": "skim",
+   "hours": 65,
+   "covered": 1
+  },
+  {
+   "title": "TSMC pours another $100 billion into new Arizona factory",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch AI",
+   "summary": "Driven by high demand for chips, TSMC is pouring another $100 billion into its new Arizona chip factory, raising its total investment to $265 billion.",
+   "why": "Increased fabrication capacity affects the availability and cost of specialized AI accelerators.",
+   "depth": "skim",
+   "hours": 31,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI revenue weakness causes neocloud and chip stock plunge",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "source": "CNBC Tech",
+   "summary": "OpenAI is falling behind internal revenue targets for its fourth quarter, weighing on a potential 2027 IPO and causing neoclouds and chip stocks to plunge.",
+   "why": "OpenAI's financial performance signals broader market sentiment for foundational AI infrastructure demand.",
+   "depth": "skim",
+   "hours": 31,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia banned Megaspeed in June 2025 over chip smuggling concerns",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch AI",
+   "summary": "Nvidia CEO Jensen Huang told lawmakers that Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips after the company resisted equipment inspections over China chip smuggling concerns.",
+   "why": "Geopolitical restrictions and export controls directly impact global AI infrastructure deployment and chip availability.",
+   "depth": "read",
+   "hours": 60,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia delays 10-Q report and investigates former sales chief",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "source": "CNBC Tech",
+   "summary": "Nvidia announced in a filing that it cannot submit its quarterly earnings statement on time with the SEC while it investigates an ex-sales chief regarding a relationship with a customer.",
+   "why": "Market leader stability and regulatory filings offer visibility into broader AI industry health and component supply chains.",
+   "depth": "skim",
+   "hours": 29,
+   "covered": 1
+  },
+  {
+   "title": "Ultra-large funding rounds led by AI megadeals dominate the week",
+   "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+   "source": "Crunchbase News",
+   "summary": "The week featured a busy lineup of ultra-large funding rounds, primarily led by a pair of $3 billion AI megadeals for startups.",
+   "why": "Massive capital injections into AI startups shape the competitive landscape for vision and perception research.",
+   "depth": "skim",
+   "hours": 34,
+   "covered": 1
+  },
+  {
+   "title": "Vague statements fuel panic over internet encryption security",
+   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "source": "Wired AI",
+   "summary": "A week of confusing statements, misleading speculation, and unhelpful silence from tech voices led to unfounded rumors that internet encryption is broken.",
+   "why": "Misinformation regarding core digital infrastructure impacts compliance and security strategies for engineering teams.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "IBM Granite introduces Granite Docling V2 2B for document layout analysis",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "source": "Hugging Face",
+   "summary": "Granite Docling V2 2B is a compact vision-language model that converts page images into DocLang markup, detailing element types, positions, tables, formulas, and text reading orders.",
+   "why": "It is a specialized vision-language tool for precise document structure extraction and layout parsing.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ibm-granite/granite-docling-v2-2b"
+  },
+  {
+   "title": "Amazon releases Ergo, a 1.1 trillion parameter frontier open-weights model",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "Hugging Face",
+   "summary": "Amazon Ergo is a frontier open-weights mixture-of-experts model designed for complex, long-running software engineering and agentic workflows, featuring 55 billion active parameters and a 1M-token context window.",
+   "why": "It sets a new open-weights baseline for complex software engineering agent workflows.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "Amazon-FMR/Ergo"
+  },
+  {
+   "title": "Baidu introduces Unlimited-SVG for redrawing images into structured SVG format",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Unlimited-SVG is a multimodal model built on DeepSeek-OCR that redraws any complex image as a structured, editable SVG using just 0.5B activated parameters.",
+   "why": "It provides an efficient multimodal approach for converting visual data into structured vector graphics.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "Prism ML launches Ternary Bonsai 2.5 27B agentic ternary model",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Ternary Bonsai 2.5 27B is an agentic ternary model maintaining a hybrid-attention architecture at 1.76 bits per weight and 5.93 GB, delivering near FP16 tool-calling performance at a fraction of the size.",
+   "why": "It offers high-performance tool calling in a tiny footprint suited for edge and local agent deployment.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  {
+   "title": "OpenBMB releases MiniCPM5-15B-A2.5B sparse MoE for on-device agents",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "source": "Hugging Face",
+   "summary": "MiniCPM5-15B-A2.5B is a sparse Mixture-of-Experts model designed for local on-device inference on phones and PCs, supporting agent harnesses while keeping private data local.",
+   "why": "It enables efficient local agent execution and coding assistance directly on edge hardware.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "openbmb/MiniCPM5-15B-A2.5B"
+  },
+  {
+   "title": "Qwen4-35B-A3B model weights and configuration files released on Hugging Face",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "This repository provides model weights and configuration files for the post-trained Qwen4-35B-A3B model, compatible with Hugging Face Transformers, vLLM, and SGLang.",
+   "why": "It gives you access to a new open architecture for efficient deployment.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  }
+ ]
+}

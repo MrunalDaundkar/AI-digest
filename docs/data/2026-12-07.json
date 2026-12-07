@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07T17:52+00:00",
+ "technical": [
+  {
+   "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+   "url": "https://huggingface.co/papers/2612.07837",
+   "source": "HF Daily Papers",
+   "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+   "url": "https://huggingface.co/papers/2612.06478",
+   "source": "HF Daily Papers",
+   "summary": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for str",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 2
+  },
+  {
+   "title": "CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.06583",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.06583v1 Announce Type: new Abstract: Anomaly detection is essential for safe autonomous driving, yet existing benchmarks provide limited support for evaluating rare, diverse, and temporally evolving edge cases",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "FAR-1: a robotics-native omni-model",
+   "url": "https://arxiv.org/abs/2612.06623",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.06623v1 Announce Type: new Abstract: We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, ima",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association",
+   "url": "https://arxiv.org/abs/2612.06674",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.06674v1 Announce Type: new Abstract: Dense and reliable depth is essential for 3D scene understanding in intelligent vehicles and provides geometric conditioning for novel-view synthesis (NVS) from limited obs",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+   "url": "https://huggingface.co/papers/2612.06945",
+   "source": "HF Daily Papers",
+   "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts befor",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
+   "url": "https://arxiv.org/abs/2612.06469",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.06469v1 Announce Type: new Abstract: Long-term robot autonomy requires spatial memory that persists over time and adapts as the environment changes. Most robotic systems build this memory on dense 3D geometric",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+   "url": "https://arxiv.org/abs/2612.06860",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.06860v1 Announce Type: new Abstract: Open-ended applications involve tasks and scenarios that cannot be exhaustively specified in advance. Robots must therefore autonomously formulate and jointly execute new m",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+   "url": "https://arxiv.org/abs/2612.07080",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.07080v1 Announce Type: new Abstract: The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: codin",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "source": "AWS Machine Learning",
+   "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post wa",
+   "why": "",
+   "depth": "",
+   "hours": 2,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+   "source": "CNBC Tech",
+   "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1
+  },
+  {
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "source": "CNBC Tech",
+   "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+   "why": "",
+   "depth": "",
+   "hours": 68,
+   "covered": 1
+  },
+  {
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "source": "TechCrunch AI",
+   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "source": "TechCrunch AI",
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "why": "",
+   "depth": "",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+   "source": "CNBC Tech",
+   "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch AI",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "why": "",
+   "depth": "",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+   "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+   "source": "Crunchbase News",
+   "summary": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent.",
+   "why": "",
+   "depth": "",
+   "hours": 71,
+   "covered": 1
+  },
+  {
+   "title": "Welcome to the age of AI paranoia",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "source": "The Verge AI",
+   "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when th",
+   "why": "",
+   "depth": "",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Technology Review AI",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+   "why": "",
+   "depth": "",
+   "hours": 7,
+   "covered": 1
+  },
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge AI",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
+   "why": "",
+   "depth": "",
+   "hours": 23,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "# Read our How to Run Qwen4-35B-A3B Guide! Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference. Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. Unsloth Desktop automates this, enabling 3-bit G",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "title": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "Hugging Face",
+   "summary": "Amazon Ergo Launch Blog | Try on Amazon Bedrock | MXFP4 | MXFP8 | BF16 | License Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-runni",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Amazon-FMR/Ergo"
+  },
+  {
+   "title": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Unlimited SVG Works Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything. ## Release - [2026/12/01] 🤝 Thanks to AK and Hugging Face for creating a demo for us. It is now available at Hugging Face",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "source": "Hugging Face",
+   "summary": "# Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally Atomic Dynamic GGUFs of Qwen 4 35B with the refusals taken out, from 23 GB to 60 GB. Download Safetensors: BF16 · NVFP4 · FP8 In our test the original Qwen re",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "source": "Hugging Face",
+   "summary": "# Qwen4-35B-A3B · GSQ-RCO GGUFs **Non-uniform GGUF quantizations** of a 35B-parameter, 256-expert hybrid-attention MoE, produced with **GSQ** and **RCO**. --- ## Overview This repository provides GGUF quantizations of **",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  }
+ ]
+}

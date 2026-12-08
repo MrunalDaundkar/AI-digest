@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T05:54+00:00",
+ "technical": [
+  {
+   "title": "ParaOmniAgent introduces native omnimodal video understanding with parallel sub-agent delegation.",
+   "url": "https://huggingface.co/papers/2612.10424",
+   "source": "HF Daily Papers",
+   "summary": "ParaOmniAgent is a native omnimodal agent that actively interrogates audio-visual streams and uses parallel sub-agent delegation to resolve trade-offs between temporal coverage and sampling density in long-form video understanding.",
+   "why": "It offers advanced techniques for processing complex video data relevant to computer vision engineers.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "RoboSimReady benchmark evaluates coding agents on constructing simulation environments from real observations.",
+   "url": "https://huggingface.co/papers/2612.00957",
+   "source": "HF Daily Papers",
+   "summary": "RoboSimReady is a benchmark spanning three tracks in two simulation engines that evaluates whether coding agents can turn real room videos, object references, or robot demonstrations into physically valid simulation assets.",
+   "why": "This benchmark directly addresses simulation-ready real-to-sim pipelines critical for robotics and autonomous systems research.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Nanolize rewrites software repositories into compact implementations to cut coding agent token costs.",
+   "url": "https://huggingface.co/papers/2612.10354",
+   "source": "HF Daily Papers",
+   "summary": "Nanolize rewrites software repositories across diverse languages into behavior-preserving implementations, separating rewriting from verification to reduce structural clutter and lower downstream token costs for coding agents.",
+   "why": "It provides a practical approach to mitigating rising token costs and software bloat for AI coding assistants.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Multi-tiered caching achieves sub-millisecond latency for conversational document and image search agents.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "source": "AWS Machine Learning",
+   "summary": "A multi-tiered cache built on Amazon Bedrock AgentCore and Amazon ElastiCache processes documents once and serves follow-up questions from cache at sub-millisecond latency, avoiding repeated vision model invocations.",
+   "why": "It offers concrete infrastructure strategies to optimize inference latency and costs for multimodal document agents.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "FantasticML benchmark addresses the lack of trustworthy verification in empirical machine learning.",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "source": "BAIR Blog",
+   "summary": "FantasticML supplies expert verification via 48 tasks at the active frontier of machine learning research to help measure progress in empirical ML where verifiable evaluation has lagged behind theoretical fields.",
+   "why": "It addresses a critical bottleneck in evaluating advanced machine learning research and automated AI scientists.",
+   "depth": "read",
+   "hours": 69,
+   "covered": 1
+  },
+  {
+   "title": "Sakana AI introduces HilbNets as a unified geometric deep learning framework.",
+   "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+   "source": "MarkTechPost",
+   "summary": "Sakana AI and partner universities introduced HilbNets, a geometric deep learning framework where points carry entire functions, generalizing GCNs, sheaf networks, and gauge networks with convergence proofs.",
+   "why": "It expands the mathematical toolkit available for geometric deep learning and spatial feature representation.",
+   "depth": "read",
+   "hours": 63,
+   "covered": 1
+  },
+  {
+   "title": "AWS Quick details its agentic OS using a deterministic coordinator and durable event-logs.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "source": "AWS Machine Learning",
+   "summary": "AWS Quick runs its agents on an agentic OS featuring a deterministic coordinator over isolated workers and durable, append-only event-log sessions designed to keep long-running agents alive and crash-tolerant.",
+   "why": "It provides valuable architectural patterns for engineering reliable, long-running multi-agent systems.",
+   "depth": "skim",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "Amazon Bedrock AgentCore Gateway unifies multi-service authentication behind a single MCP endpoint.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "source": "AWS Machine Learning",
+   "summary": "Amazon Bedrock AgentCore Gateway provides three outbound authentication strategies to unify backend service credentials behind a single Model Context Protocol endpoint, removing credential handling from agent code.",
+   "why": "It simplifies backend integration and security management when building multi-service AI agents.",
+   "depth": "skim",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "Amazon releases Chronos-3, a 1.5B parameter time series model steered by text.",
+   "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+   "source": "MarkTechPost",
+   "summary": "Amazon introduced Chronos-3, an Apache 2.0 time series foundation model family ranging from 25M to 1.5B parameters that performs zero-shot forecasting with a 32K context and plain-text steering notes.",
+   "why": "It introduces new open-source options for combining time series forecasting with natural language conditioning.",
+   "depth": "skim",
+   "hours": 50,
+   "covered": 1
+  },
+  {
+   "title": "Google and Kaggle launch a new AI Evaluation Intensive program.",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "Google AI Blog",
+   "summary": "Abstract intersecting boxes describing the launch of Google and Kaggle's new AI Evaluation Intensive.",
+   "why": "It highlights evaluation initiatives in the broader AI industry landscape.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+   "source": "CNBC Tech",
+   "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source": "TechCrunch AI",
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "why": "",
+   "depth": "",
+   "hours": 7,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "source": "TechCrunch AI",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "why": "",
+   "depth": "",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+   "source": "CNBC Tech",
+   "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+   "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+   "source": "CNBC Tech",
+   "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "source": "TechCrunch AI",
+   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "source": "MIT Technology Review AI",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be",
+   "why": "",
+   "depth": "",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge AI",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and",
+   "why": "",
+   "depth": "",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Welcome to the age of AI paranoia",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "source": "The Verge AI",
+   "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when th",
+   "why": "",
+   "depth": "",
+   "hours": 17,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Technology Review AI",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+   "why": "",
+   "depth": "",
+   "hours": 19,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Unsloth Releases Dynamic GGUFs and Engram Offloading for Qwen4-35B",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth Dynamic v3.1 GGUFs achieve superior local inference accuracy for Qwen4-35B-A3B. Qwen4's Engram offloads to SSD to reduce RAM and VRAM usage, allowing 3-bit GGUF execution on 18GB RAM.",
+   "why": "It drastically lowers hardware barriers for running large models locally.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "title": "Amazon Launches Ergo 1.1 Trillion Parameter Software Engineering MoE Model",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "Hugging Face",
+   "summary": "Amazon Ergo is a frontier open-weights mixture-of-experts model designed for software engineering and agentic workflows, featuring 55 billion active parameters and a 1 million token context window.",
+   "why": "High performance on complex agentic and software engineering benchmarks expands automation capabilities.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "Amazon-FMR/Ergo"
+  },
+  {
+   "title": "OpenBMB Releases MiniCPM5-15B-A2.5B Sparse MoE for On-Device Agents",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "source": "Hugging Face",
+   "summary": "MiniCPM5-15B-A2.5B is a sparse Mixture-of-Experts model designed for local on-device inference on phones and PCs, offering coding and work-agent capabilities while maintaining data privacy.",
+   "why": "Efficient on-device agents enable local execution of complex coding and workflow tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "openbmb/MiniCPM5-15B-A2.5B"
+  },
+  {
+   "title": "Updated Qwen4-35B-A3B Model Weights and Improved MTP Module Released",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "This repository provides model weights and configuration files for Qwen4-35B-A3B. It features an updated Multi-Token Prediction module to boost generation speed while keeping main model weights unchanged.",
+   "why": "Faster inference speeds help improve efficiency when deploying large language models.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "Baidu Introduces Unlimited-SVG Multimodal Model for Redrawing Images as SVGs",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Unlimited-SVG is a multimodal model built on DeepSeek-OCR that redraws any complex image as a structured, editable SVG using only 0.5 billion activated parameters.",
+   "why": "It offers an efficient alternative for handling long-context vector graphics generation tasks.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "ISTA-DASLab Releases Non-Uniform GSQ-RCO Quantizations for Qwen4-35B",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "source": "Hugging Face",
+   "summary": "This repository provides non-uniform GGUF quantizations of Qwen4-35B-A3B produced using GSQ and RCO, assigning separate quantization types to individual tensors via a gradient-based search.",
+   "why": "Non-uniform quantization techniques optimize precision allocation under strict memory budgets.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  }
+ ]
+}

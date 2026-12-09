@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T19:39+00:00",
+ "technical": [
+  {
+   "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+   "url": "https://huggingface.co/papers/2612.13358",
+   "source": "HF Daily Papers",
+   "summary": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model.",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents",
+   "url": "https://arxiv.org/abs/2612.11787",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.11787v1 Announce Type: new Abstract: Self-driving laboratories are transforming chemistry and materials synthesis, yet mechanical testing, which tells whether a candidate material is worth pursuing, still wait",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+   "url": "https://huggingface.co/papers/2612.12957",
+   "source": "HF Daily Papers",
+   "summary": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attemp",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+   "url": "https://huggingface.co/papers/2612.11416",
+   "source": "HF Daily Papers",
+   "summary": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We intro",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection",
+   "url": "https://arxiv.org/abs/2612.12120",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.12120v1 Announce Type: new Abstract: Finding a specific object in a heavily cluttered scene can be difficult, even for humans. However, humans succeed at this challenging task, while the top vision-language mo",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data",
+   "url": "https://arxiv.org/abs/2612.11780",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.11780v1 Announce Type: new Abstract: A robot can carry an object to its destination even as the surface under its fingers warms past the task limit. To turn such executions into useful training demonstrations,",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2612.11964",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.11964v1 Announce Type: new Abstract: Quantitative physical understanding refers to a model's ability to perceive and reason about measurable properties of the physical world, such as object dimensions, spatial",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 20,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Nvidia chip sellers favor U.S. data centers amid China rules",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+   "source": "CNBC Tech",
+   "summary": "The AI infrastructure industry is adjusting to new U.S. rules regarding remote access to advanced computing, leading sellers to favor domestic data center deals.",
+   "why": "Geopolitical export controls directly dictate where and how high-end AI hardware can be deployed.",
+   "depth": "read",
+   "hours": 32,
+   "covered": 1
+  },
+  {
+   "title": "Samsung acquires Modexus Solutions for $14.5 billion to expand cooling",
+   "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "source": "CNBC Tech",
+   "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions, though its shares fell following the deal.",
+   "why": "Data center infrastructure scaling directly impacts the physical deployment limits of large-scale AI hardware.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "Venture capital funding for foundational AI and robotics more than doubled",
+   "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+   "source": "Crunchbase News",
+   "summary": "Foundational AI, robotics, and aerospace sectors saw venture investment more than double in 2026, with foundational AI funding more than tripling according to Crunchbase data.",
+   "why": "Funding trends reveal where capital and engineering talent are concentrating across the broader AI ecosystem.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "DOJ links Megaspeed to alleged illegal Nvidia chip smuggling",
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "source": "The Verge AI",
+   "summary": "The U.S. Department of Justice alleges a Chinese tech executive worked for Megaspeed to divert Nvidia AI chips to China, expanding an indictment involving Super Micro cofounder Yih-Shyan Liaw.",
+   "why": "Enforcement actions around chip smuggling highlight strict oversight on advanced AI hardware logistics.",
+   "depth": "read",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "Google globally rolls out Gemini AI agent for workplace tasks",
+   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "source": "The Verge AI",
+   "summary": "Google is globally releasing the Gemini agent for Google Workspace and Slack, while enabling users to build specialized custom 'Minis' agents for teams.",
+   "why": "Workspace assistant deployments signal the broader enterprise shift toward integrated agentic workflows.",
+   "depth": "skim",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "Investors bet hundreds of millions on Arizona AI data centers",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "source": "TechCrunch AI",
+   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are investing hundreds of millions in Arizona to establish a new AI infrastructure hub amid nationwide power and community constraints.",
+   "why": "Geographic shifts in data center hubs affect infrastructure availability and energy costs for large-scale training.",
+   "depth": "skim",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "Marvell CEO defends Lumentum acquisition despite stock sell-off",
+   "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+   "source": "CNBC Tech",
+   "summary": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum, emphasizing its earnings potential despite a negative stock sell-off reaction.",
+   "why": "Chipmaker consolidation shapes the hardware supply chain critical to high-performance AI compute.",
+   "depth": "skim",
+   "hours": 19,
+   "covered": 1
+  },
+  {
+   "title": "Hercules raises $41 million to bring custom AI software to businesses",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "source": "TechCrunch AI",
+   "summary": "Hercules, founded by the creator of Fig and backed by General Catalyst and a16z, raised $41 million to help companies replace standard software with AI-generated custom applications.",
+   "why": "New development tooling changes how internal business software and custom workflows are engineered.",
+   "depth": "skim",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "AgentPhone raises $4.5 million to give AI agents phone numbers",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "source": "TechCrunch AI",
+   "summary": "Y Combinator-backed startup AgentPhone raised $4.5 million to allow AI agents to sign up for phone numbers and communicate across messaging platforms.",
+   "why": "Autonomous agents gaining independent communication channels expands their operational capabilities.",
+   "depth": "skim",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Car prices expected to rise as AI data centers consume chips",
+   "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "source": "Ars Technica AI",
+   "summary": "Car buyers face rising prices as a severe memory chip shortage driven by surging AI data center demand impacts automotive manufacturers.",
+   "why": "Supply chain competition for memory chips creates cross-industry constraints affecting hardware availability.",
+   "depth": "skim",
+   "hours": 26,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Amazon Ergo open-weights model targets software engineering workflows",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "Hugging Face",
+   "summary": "Amazon Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window. Designed for software engineering and agentic workflows, it achieves strong benchmark scores and high generation speeds.",
+   "why": "It is a massive frontier model specifically optimized for complex coding and agent tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "Amazon-FMR/Ergo"
+  },
+  {
+   "title": "MiniCPM5-15B-A2.5B sparse mixture-of-experts model targets on-device agents",
+   "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "source": "Hugging Face",
+   "summary": "MiniCPM5-15B-A2.5B is a sparse Mixture-of-Experts model designed for on-device agents, delivering efficient local inference on phones and PCs while keeping private data on-device. It is compatible with major agent harnesses for coding and work tasks.",
+   "why": "It enables private, local agent workflows directly on consumer hardware.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "openbmb/MiniCPM5-15B-A2.5B"
+  },
+  {
+   "title": "FLUNG 8B applies flow modeling to text generation for parallel decoding",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "source": "Hugging Face",
+   "summary": "FLUNG 8B is a 7.9B parameter language flow transformer trained with variational flow matching. Instead of writing one token at a time, it drafts 128 tokens at once as noise and refines them in parallel, decoding up to 6.5 tokens per forward pass.",
+   "why": "It experiments with non-autoregressive parallel generation paradigms for language models.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "black-forest-labs/flung-8b"
+  },
+  {
+   "title": "Vidu S3 provides real-time video models for avatar and editing tasks",
+   "url": "https://huggingface.co/GensPI/Vidu-S3",
+   "source": "Hugging Face",
+   "summary": "Vidu S3 offers two real-time video models supporting offline inference. The Avatar model generates continuous live streams of interactive characters, while the Editing model transforms live camera feeds or recorded videos in real time using text and reference images.",
+   "why": "It delivers real-time 1080p video generation and manipulation capabilities for consumer GPUs.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "GensPI/Vidu-S3"
+  },
+  {
+   "title": "Updated MTP module improves generation speed for the post-trained model",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "This repository provides model weights and configuration files for the post-trained hybrid-attention MoE model compatible with Hugging Face Transformers, vLLM, and SGLang. An updated Multi-Token Prediction module improves generation speed without changing main weights.",
+   "why": "It offers improved inference speed for a major open model architecture.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "Dynamic GGUFs and Engram offloading enable efficient local inference",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference by utilizing Engram to offload to SSD and reduce RAM/VRAM use. The Unsloth Desktop app automates running the model locally on limited hardware.",
+   "why": "It lets engineers run large models locally on modest consumer hardware.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  }
+ ]
+}

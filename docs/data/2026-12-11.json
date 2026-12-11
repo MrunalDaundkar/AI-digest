@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T04:58+00:00",
+ "technical": [
+  {
+   "title": "An independent multimodal auditor verifies language-grounded segmentation masks",
+   "url": "https://arxiv.org/abs/2612.13964",
+   "source": "arXiv cs.CV",
+   "summary": "To address deployment verification issues where language-grounded segmenters return confidently incorrect masks, researchers introduce an independent MLLM-based auditor that estimates mask IoU from the image, expression, and candidate mask alone.",
+   "why": "Reliable mask verification is critical for robust tool-calling agents and visual reasoning pipelines in autonomous systems.",
+   "depth": "read",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "Tartan* scales multimodal perception with diverse sensor data",
+   "url": "https://arxiv.org/abs/2612.14077",
+   "source": "arXiv cs.CV",
+   "summary": "Tartan* is a 109-hour multimodal dataset featuring conventional lidar, stereo RGB cameras, raw time-domain mmWave radar, stereo thermal cameras, and stereo event cameras to support perception scaling.",
+   "why": "It provides the large-scale, diverse multimodal data necessary for advancing perception models in autonomous driving.",
+   "depth": "read",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "Sakana AI AutoSim converts physical data into simulation code",
+   "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+   "source": "MarkTechPost",
+   "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data, achieving low final-step errors across multiple datasets.",
+   "why": "Automated physics simulator generation can accelerate data-driven robotics and autonomous driving development.",
+   "depth": "read",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Fused LiDAR-altimeter hazard segmentation aids safe landing on Europa",
+   "url": "https://arxiv.org/abs/2612.14082",
+   "source": "arXiv cs.CV",
+   "summary": "Researchers designed and evaluated a fused LiDAR altimeter hazard segmentation pipeline using U-Net to help a landed mission select a safe touchdown site under radiation-degraded sensing conditions.",
+   "why": "This demonstrates advanced terrain hazard segmentation techniques applicable to extreme-environment autonomous navigation.",
+   "depth": "read",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "Hy-Embodied-Apexio-1.0 architecture balances robotic perception and cognition",
+   "url": "https://arxiv.org/abs/2612.13810",
+   "source": "arXiv cs.RO",
+   "summary": "Hy-Embodied-Apexio-1.0 is a stratified embodied architecture that decouples an on-demand cognition tier from an always-on perception-action core to manage continuous autonomous robot operations.",
+   "why": "It introduces a structured control loop strategy for continuous, open-environment autonomous systems.",
+   "depth": "read",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "CaP-Safe benchmarks adversarial robustness in agent-generated robot programs",
+   "url": "https://arxiv.org/abs/2612.13899",
+   "source": "arXiv cs.RO",
+   "summary": "Researchers investigate security risks where software-development agents produce persistent, safety-critical defects in autonomous physical systems due to tampered development info or deployment discrepancies.",
+   "why": "Ensuring the safety of agent-written code is vital as AI engineers deploy autonomous physical systems.",
+   "depth": "skim",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "MobileRUA framework handles household mobile manipulation tasks",
+   "url": "https://arxiv.org/abs/2612.14377",
+   "source": "arXiv cs.RO",
+   "summary": "MobileRUA couples spatial prompts, offline language priors, and two-tier primitives to overcome workspace constraints and slow inference in household mobile manipulation tasks.",
+   "why": "It addresses core spatial reasoning and control challenges in mobile robotics and manipulation.",
+   "depth": "read",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "Search-Engine Bench evaluates coding agents in search engine development",
+   "url": "https://huggingface.co/papers/2612.16984",
+   "source": "HF Daily Papers",
+   "summary": "Researchers introduce Search-Engine Bench, a benchmark with 47 realistic tasks spanning the modern search stack, to evaluate coding agents on search engine development, retrieval-augmented generation systems, and backbone training.",
+   "why": "This benchmark helps you measure how effectively your coding agents can build and optimize complex search infrastructure.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Qwen-SVG uses executable code to unify multimodal generation",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "source": "HF Daily Papers",
+   "summary": "Qwen-SVG unifies vision, language, and audio generation by leveraging executable code as a shared representation, using code elements and parameters to specify and control rendered outputs.",
+   "why": "Using executable code as a bridge presents a novel approach to multi-modal generative modeling.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+   "url": "https://tldr.tech/ai/2026-12-10",
+   "source": "TLDR AI",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 29,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Funding for foundational AI, robotics, and aerospace more than doubled",
+   "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+   "source": "Crunchbase News",
+   "summary": "Foundational AI, robotics, and aerospace were standout venture investment industries in 2026, with funding more than doubling and foundational AI funding more than tripling.",
+   "why": "It highlights where major capital is concentrating across autonomous systems and core AI development.",
+   "depth": "read",
+   "hours": 41,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia to retain ownership of AI cloud systems",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "source": "The Verge AI",
+   "summary": "Nvidia CEO Jensen Huang stated in prepared remarks for the US House Intelligence Committee that Nvidia will retain ownership of computer systems supplied to regional cloud providers to combat chip smuggling.",
+   "why": "It details major shifts in Nvidia's compliance strategy and cloud hardware deployment policies to address export controls.",
+   "depth": "read",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Defense tech startup funding triples to $38.6B in 2026",
+   "url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+   "source": "Crunchbase News",
+   "summary": "Funding to companies in military, national security, and law enforcement categories hit $38.6 billion in 2026, more than triple the record set just a year earlier.",
+   "why": "It indicates heavy financial backing for autonomous and AI applications deployed in defense and security markets.",
+   "depth": "read",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia warns investors of financial fallout from Jensen Huang scandal",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "source": "Wired AI",
+   "summary": "In a delayed earnings filing, Nvidia disclosed new details regarding government investigations and the White House's role in reinstating Huang as CEO.",
+   "why": "It underscores corporate governance and regulatory risks facing the leading supplier of AI hardware.",
+   "depth": "read",
+   "hours": 30,
+   "covered": 1
+  },
+  {
+   "title": "Car prices to rise as AI data centers consume chips",
+   "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "source": "Ars Technica AI",
+   "summary": "Car buyers face higher prices as a memory chip shortage hits automakers due to heavy demand from AI data centers.",
+   "why": "It connects data center infrastructure scaling directly to hardware supply chain bottlenecks impacting physical automotive manufacturing.",
+   "depth": "read",
+   "hours": 59,
+   "covered": 1
+  },
+  {
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch AI",
+   "summary": "Valkai announced a Series B round of funding that values the nearly two-year-old startup at $1.5 billion, with checks from Sequoia, Index, and a16z.",
+   "why": "It shows massive venture capital confidence continuing to flow into specialized AI application sectors.",
+   "depth": "skim",
+   "hours": 31,
+   "covered": 1
+  },
+  {
+   "title": "Supermicro sales director sues over Nvidia chip China deal",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+   "source": "CNBC Tech",
+   "summary": "A former Supermicro sales director sued the company and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+   "why": "It highlights regulatory compliance risks and geopolitical trade restrictions surrounding hardware distribution in the AI industry.",
+   "depth": "read",
+   "hours": 2,
+   "covered": 1
+  },
+  {
+   "title": "Debate persists over the real impact of US-China chip wars",
+   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+   "source": "Wired AI",
+   "summary": "While Washington focuses on advanced AI chips being smuggled into China, there is less public debate about why restricting access to them matters.",
+   "why": "It frames the broader geopolitical backdrop governing semiconductor supply chains for computer vision and AI infrastructure.",
+   "depth": "skim",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "IBM sees $30 billion in annual quantum revenue potential",
+   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+   "source": "CNBC Tech",
+   "summary": "IBM shared updates on its quantum strategy during its Quantum Day investor event, projecting $30 billion in annual quantum revenue potential within a decade.",
+   "why": "It highlights long-term commercial expectations for hardware technologies that could eventually impact compute-heavy AI tasks.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Quantum startup funding hits all-time high of $6.5B",
+   "url": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+   "source": "Crunchbase News",
+   "summary": "Investors have poured just over $6.5 billion into seed through growth-stage rounds for quantum startups this year, up over 60% from the previous record set in 2025.",
+   "why": "It maps the shifting venture capital landscape into deep tech hardware infrastructure.",
+   "depth": "skim",
+   "hours": 33,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Unlimited-SVG Multimodal Model Redraws Images into Structured SVGs",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Baidu released Unlimited-SVG, a multimodal model built on DeepSeek-OCR that converts complex images into structured, editable SVGs using 0.5B activated parameters.",
+   "why": "It tackles long-context SVG generation challenges efficiently using low activated parameters.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "Amazon Ergo Mixture-of-Experts Model Launched for Software Engineering",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "Hugging Face",
+   "summary": "Amazon introduced Ergo, a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window, optimized for software engineering and agentic workflows.",
+   "why": "Delivers high performance on programming benchmarks and fast token generation rates.",
+   "depth": "deep",
+   "hours": 0,
+   "covered": 1,
+   "model": "Amazon-FMR/Ergo"
+  },
+  {
+   "title": "Updated Qwen4-35B-A3B Model Improves Generation Speed",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "The Qwen4-35B-A3B model repository has been updated with a new Multi-Token Prediction module to enhance generation speed without altering model weights or output quality.",
+   "why": "This update offers faster local inference speeds for developers utilizing the model.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "Cohere Transcribe 2 Open-Weight ASR Model Released",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "source": "Hugging Face",
+   "summary": "Cohere Labs released Cohere Transcribe 2, a 2B-parameter open-weight speech recognition model supporting 14 languages, word-level timestamps, language detection, and forced alignment.",
+   "why": "Provides a versatile open-weight tool for audio transcription and forced alignment tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "CohereLabs/cohere-transcribe-2.0"
+  },
+  {
+   "title": "Nanbeige4.3-3B Compact Agentic Model Introduced",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "source": "Hugging Face",
+   "summary": "Nanbeige released Nanbeige4.3-3B, a 3B-parameter agentic model utilizing a Looped Transformer architecture and On-Policy Distillation to outperform larger baselines across coding and reasoning tasks.",
+   "why": "Demonstrates high-level agentic and reasoning capabilities at a compact 3B scale.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "Nanbeige/Nanbeige4.3-3B"
+  },
+  {
+   "title": "FP8 Quantized Weights Released for Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+   "source": "Hugging Face",
+   "summary": "FP8-quantized model weights and configuration files for Qwen4-35B-A3B were released, compatible with vLLM and Hugging Face Transformers alongside MTP generation speed updates.",
+   "why": "Facilitates memory-efficient deployment via FP8 precision.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B-FP8"
+  }
+ ]
+}

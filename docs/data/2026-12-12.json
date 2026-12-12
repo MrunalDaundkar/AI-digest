@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T12:57+00:00",
+ "technical": [
+  {
+   "title": "Evaluate autonomous vehicle behavior and safety using NVIDIA Halos SAFE",
+   "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+   "source": "NVIDIA Developer",
+   "summary": "NVIDIA Halos SAFE addresses safety validation and scenario coverage challenges for autonomous vehicles facing rare, high-risk interactions.",
+   "why": "Directly relevant to safety assurance and scenario testing in autonomous driving.",
+   "depth": "read",
+   "hours": 44,
+   "covered": 1
+  },
+  {
+   "title": "GoodCodeBench evaluates repository-level code maintainability agents using real GitHub reviews",
+   "url": "https://huggingface.co/papers/2612.07307",
+   "source": "HF Daily Papers",
+   "summary": "GoodCodeBench is a new benchmark featuring 100 code-review tasks across 91 repositories to evaluate LLM agents on maintainability tasks like modularity, duplication, and complexity, moving beyond simple test pass rates.",
+   "why": "It provides a realistic way to benchmark whether coding agents can handle actual code quality improvements.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "OmniDiMM foundation model bridges 1D, 2D, and 3D spatial modalities",
+   "url": "https://huggingface.co/papers/2612.09231",
+   "source": "HF Daily Papers",
+   "summary": "OmniDiMM is an any-to-any foundation model trained on text, images, and 3D data like meshes, Gaussian splats, and NeRFs, using specialized tokenizers to enable joint multimodal masked modeling.",
+   "why": "It offers a unified architecture for modeling physical 3D spaces alongside traditional text and images.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Sakana AI introduces AutoSim to turn physical data into executable simulation code",
+   "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+   "source": "MarkTechPost",
+   "summary": "AutoSim is an open-source framework where coding agents write readable physics simulators from data, achieving the lowest final-step error on 9 of 20 datasets.",
+   "why": "It automates the creation of physics simulators directly from real-world data sources.",
+   "depth": "read",
+   "hours": 33,
+   "covered": 1
+  },
+  {
+   "title": "MiniMax open-sources MFlashKV to accelerate sparse-attention KV caching via SSDs",
+   "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+   "source": "MarkTechPost",
+   "summary": "MFlashKV is a GPU-driven NVMe engine serving sparse-attention KV cache from SSDs, matching all-HBM throughput and scaling to 53.8K tokens/s on agent traces.",
+   "why": "It presents a hardware-software co-design solution for lowering large model memory bottlenecks.",
+   "depth": "read",
+   "hours": 57,
+   "covered": 1
+  },
+  {
+   "title": "EffiMem optimizes multimodal agent memory fidelity and cache execution",
+   "url": "https://huggingface.co/papers/2612.08451",
+   "source": "HF Daily Papers",
+   "summary": "EffiMem integrates visual adaptation, loss-guided memory allocation, and cache-aware execution to manage historical visual observations for multimodal agents while controlling KV cache and execution costs.",
+   "why": "It helps efficiently scale long-horizon multimodal agents by reducing high cache and computation overheads.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Zyphra releases ZAYA1.5-8B-Diffusion, a self-speculative MoE diffusion LLM",
+   "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+   "source": "MarkTechPost",
+   "summary": "ZAYA1.5-8B-Diffusion is an Apache 2.0 MoE diffusion language model featuring 8.8B total parameters, 1.3B active parameters, and self-speculative decoding that runs up to 2.1x faster in a single forward pass.",
+   "why": "It demonstrates architectural alternatives for faster model inference and token generation.",
+   "depth": "skim",
+   "hours": 25,
+   "covered": 1
+  },
+  {
+   "title": "Claude Managed Agents for Amazon Bedrock enters preview",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "source": "AWS Machine Learning",
+   "summary": "Anthropic's managed agent loop runs natively on AWS, allowing model calls under IAM roles, tool execution in controlled environments, and private system access through AgentCore Gateway.",
+   "why": "Provides an enterprise-ready architecture for deploying secure cloud-based AI agents.",
+   "depth": "skim",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Scale retail AI assistants using NVIDIA Nemotron",
+   "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+   "source": "NVIDIA Developer",
+   "summary": "Third-party AI agents bridge retailers and shoppers, creating new scaling needs addressed by NVIDIA Nemotron.",
+   "why": "It touches on scaling inference and deployment for retail conversational agents.",
+   "depth": "skim",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "AlphaFold Kinome maps the 3D protein structure and internal cell signaling",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "summary": "AlphaFold Kinome utilizes 3D protein structures to map signal transmission across six species.",
+   "why": "It showcases practical biological structure predictions using advanced deep learning tools.",
+   "depth": "skim",
+   "hours": 47,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Nscale Pauses West Virginia AI Campus Construction For Financing",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "source": "CNBC Tech",
+   "summary": "Nscale signed $100 billion in AI deals but has now paused construction at its flagship West Virginia AI campus as it seeks financing.",
+   "why": "It reveals potential infrastructure bottlenecks in scaling massive AI cluster deployments.",
+   "depth": "read",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI Launches GPT-6.3 Astra With Native Multimodal Processing",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source": "The Verge AI",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, a more efficient flagship model capable of natively processing audio and video without converting them first.",
+   "why": "It represents a shift toward native multimodal architectures in foundational models.",
+   "depth": "read",
+   "hours": 18,
+   "covered": 1
+  },
+  {
+   "title": "Karman Raises $320M For Heat Pump Data Center Cooling",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "source": "TechCrunch AI",
+   "summary": "Karman raised $320 million for its HPU heat pump, which can move 10 megawatts of heat, replace five conventional chillers, and use 10% less power.",
+   "why": "It impacts infrastructure economics for high-density AI data centers.",
+   "depth": "read",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia Warns Investors Of Fallout From Jensen Huang Scandal",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "source": "Wired AI",
+   "summary": "In a delayed earnings filing, Nvidia disclosed new details regarding government investigations and the White House's role in reinstating Jensen Huang as CEO.",
+   "why": "It flags corporate governance and regulatory risks for major AI chipmakers.",
+   "depth": "read",
+   "hours": 62,
+   "covered": 1
+  },
+  {
+   "title": "Former Supermicro Director Sues Over Alleged China Deal Violation",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+   "source": "CNBC Tech",
+   "summary": "A former Supermicro sales director filed a lawsuit against Supermicro and CEO Charles Liang, alleging wrongful termination after flagging a possible export violation involving Nvidia chips.",
+   "why": "It underscores compliance risks and regulatory scrutiny around hardware supply chains.",
+   "depth": "skim",
+   "hours": 34,
+   "covered": 1
+  },
+  {
+   "title": "Conduct Valued At $1.35B For Enterprise Software Modernization",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "source": "TechCrunch AI",
+   "summary": "Conduct's valuation jumped 4.5-fold in under six months to reach $1.35 billion as investors back AI-driven software modernization tools.",
+   "why": "It highlights enterprise demand for specialized AI developer tooling.",
+   "depth": "skim",
+   "hours": 48,
+   "covered": 1
+  },
+  {
+   "title": "Google SynthID Detector Adds Support For C2PA Metadata",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge AI",
+   "summary": "Google updated its SynthID Detector to spot C2PA content credentials, flagging AI-generated or edited media and providing background on its creation.",
+   "why": "It advances tooling for media provenance tracking and watermark detection.",
+   "depth": "skim",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "IBM Projections Cite Thirty Billion In Annual Quantum Revenue",
+   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+   "source": "CNBC Tech",
+   "summary": "During its Quantum Day investor event, IBM shared updates on its quantum strategy and projected $30 billion in annual quantum revenue potential within a decade.",
+   "why": "It provides long-term commercial forecasts for quantum computing hardware.",
+   "depth": "skim",
+   "hours": 40,
+   "covered": 1
+  },
+  {
+   "title": "Valkai Reaches $1.5B Valuation With New Series B Funding",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch AI",
+   "summary": "AI drug discovery startup Valkai announced a Series B round, valuing the two-year-old company at $1.5 billion after checks from Sequoia, Index, and a16z.",
+   "why": "It demonstrates high investor appetite for AI-driven biotech ventures.",
+   "depth": "skim",
+   "hours": 63,
+   "covered": 1
+  },
+  {
+   "title": "Quantum Startup Funding Reaches All-Time High This Year",
+   "url": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+   "source": "Crunchbase News",
+   "summary": "Quantum startup funding hit an all-time high with investors pouring just over $6.5 billion into seed through growth rounds, up more than 60% from 2025.",
+   "why": "It tracks capital availability in emerging deep-tech market segments.",
+   "depth": "skim",
+   "hours": 65,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Amazon Ergo Frontier Open-Weights Model Released for Software Engineering",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "Hugging Face",
+   "summary": "Amazon Ergo is a 1.1T parameter mixture-of-experts model featuring 55B active parameters, a 1M-token context window, and high token generation speed.",
+   "why": "Massive scale and long context windows expand capabilities for complex, long-running software engineering agents.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "Amazon-FMR/Ergo"
+  },
+  {
+   "title": "Vidu S3 Real-Time Video Models Offer Avatar and Editing Capabilities",
+   "url": "https://huggingface.co/GensPI/Vidu-S3",
+   "source": "Hugging Face",
+   "summary": "Vidu S3 introduces real-time video generation models supporting interactive avatar live streaming and real-time video editing via text and reference images.",
+   "why": "Real-time video generation and manipulation capabilities advance interactive multimedia processing.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "GensPI/Vidu-S3"
+  },
+  {
+   "title": "Unsloth Releases Dynamic GGUFs for Qwen4-35B-A3B",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth Dynamic v3.1 GGUFs enable running Qwen4-35B-A3B locally on 18GB RAM by utilizing Engram offloading to SSD and built-in MTP.",
+   "why": "Efficient local inference methods lower the hardware barrier for running large MoE models.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "title": "Cohere Transcribe 2 Open-Weight Speech Recognition Model Launched",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "source": "Hugging Face",
+   "summary": "Cohere Transcribe 2 is a 2B-parameter ASR model supporting 14 languages that adds word-level timestamps, language detection, and forced alignment.",
+   "why": "New open-weight speech recognition features improve multilingual transcription accuracy and timestamp extraction.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "CohereLabs/cohere-transcribe-2.0"
+  },
+  {
+   "title": "Unlimited-SVG Multimodal Model Redraws Images into Structured SVGs",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source": "Hugging Face",
+   "summary": "Unlimited-SVG uses DeepSeek-OCR and 0.5B activated parameters to translate complex visual inputs into editable, structured vector graphics.",
+   "why": "Efficient visual-to-vector translation opens new paths for automated UI and graphics generation.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "baidu/Unlimited-SVG"
+  },
+  {
+   "title": "Nanbeige4.3-3B Agentic Model Trained with On-Policy Distillation",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "source": "Hugging Face",
+   "summary": "Nanbeige4.3-3B is a 3B-parameter Looped Transformer built using On-Policy Distillation to excel in coding, tool use, and reasoning tasks.",
+   "why": "Advanced distillation techniques allow small-scale models to rival much larger baselines in reasoning and agent tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "Nanbeige/Nanbeige4.3-3B"
+  }
+ ]
+}

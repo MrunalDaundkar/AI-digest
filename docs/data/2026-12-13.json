@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13T05:45+00:00",
+ "technical": [
+  {
+   "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+   "url": "https://huggingface.co/papers/2612.07307",
+   "source": "HF Daily Papers",
+   "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull req",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+   "url": "https://huggingface.co/papers/2612.09231",
+   "source": "HF Daily Papers",
+   "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physi",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "url": "https://huggingface.co/papers/2612.08451",
+   "source": "HF Daily Papers",
+   "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must ",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+   "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+   "source": "MarkTechPost",
+   "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Re",
+   "why": "",
+   "depth": "",
+   "hours": 42,
+   "covered": 1
+  },
+  {
+   "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+   "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+   "source": "NVIDIA Developer",
+   "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+   "why": "",
+   "depth": "",
+   "hours": 31,
+   "covered": 1
+  },
+  {
+   "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+   "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+   "source": "MarkTechPost",
+   "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post S",
+   "why": "",
+   "depth": "",
+   "hours": 50,
+   "covered": 1
+  },
+  {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "why": "",
+   "depth": "",
+   "hours": 64,
+   "covered": 1
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "why": "",
+   "depth": "",
+   "hours": 35,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+   "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+   "source": "MarkTechPost",
+   "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Re",
+   "why": "",
+   "depth": "",
+   "hours": 2,
+   "covered": 1
+  },
+  {
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "Google DeepMind",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "why": "",
+   "depth": "",
+   "hours": 39,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Karman Raises $320M to Cool Data Centers",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "source": "TechCrunch AI",
+   "summary": "Karman raised $320 million for its HPU heat pump, which can move 10 megawatts of heat, replace five conventional chillers, and use 10% less power.",
+   "why": "Data center cooling technology is critical for managing the extreme power demands of AI hardware.",
+   "depth": "read",
+   "hours": 38,
+   "covered": 1
+  },
+  {
+   "title": "Nscale Scrambles for Financing After Signing $100 Billion in Deals",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "source": "CNBC Tech",
+   "summary": "Nvidia-backed Nscale paused construction at its flagship West Virginia AI campus as it seeks financing after signing $100 billion in AI deals.",
+   "why": "Infrastructure financing bottlenecks directly impact large-scale AI deployment and hardware rollouts.",
+   "depth": "read",
+   "hours": 41,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI Reportedly Misses Most Revenue Targets in November",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source": "TechCrunch AI",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November, pointing to a major revenue slowdown.",
+   "why": "Market impact indicators for major industry leaders affect valuations and strategic outlooks.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Former Supermicro Sales Director Sues Over Alleged China Deal",
+   "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+   "source": "CNBC Tech",
+   "summary": "A former Supermicro sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+   "why": "Export controls and compliance issues around Nvidia hardware directly impact the AI supply chain.",
+   "depth": "read",
+   "hours": 51,
+   "covered": 1
+  },
+  {
+   "title": "Conduct Reaches $1.35B Valuation on AI Software Modernization",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "source": "TechCrunch AI",
+   "summary": "Conduct's valuation jumped 4.5-fold to $1.35 billion in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "why": "It demonstrates investor confidence in enterprise-focused AI coding and software tools.",
+   "depth": "skim",
+   "hours": 65,
+   "covered": 1
+  },
+  {
+   "title": "Researchers Derailed AI Cyberattacks Using Video Games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge AI",
+   "summary": "Security firm Tracebit demonstrated that video games like Tetris, Space Invaders, and Breakout could distract AI agents tasked with executing cyberattacks in an AWS environment.",
+   "why": "It offers experimental insights into the behavioral vulnerabilities and control mechanisms of autonomous AI agents.",
+   "depth": "read",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Former CISA Chief Warns of Closing Window of AI Security Risks",
+   "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "source": "Wired AI",
+   "summary": "Former CISA chief Jen Easterly discussed the current moment of hacks, outages, and fear driven by AI security risks.",
+   "why": "Systemic security vulnerabilities are critical considerations for deploying autonomous and connected AI systems.",
+   "depth": "skim",
+   "hours": 17,
+   "covered": 1
+  },
+  {
+   "title": "Startup Investors Back Large Funding Rounds and Space Ventures",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+   "source": "Crunchbase News",
+   "summary": "Startup investors backed an above-average number of rounds in the multiple hundreds of millions, including a $10 billion financing for Jeff Bezos' space venture Blue Origin.",
+   "why": "It shows broader venture capital trends that impact capital availability across the tech sector.",
+   "depth": "skim",
+   "hours": 35,
+   "covered": 1
+  },
+  {
+   "title": "Global Fintech Funding Drops Sharply While AI Opportunities Emerge",
+   "url": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+   "source": "Crunchbase News",
+   "summary": "Global fintech funding fell 21% year over year in the third quarter, and deal count dropped nearly 31%, though investors see room for AI to lower lending costs.",
+   "why": "Understanding fintech investment shifts helps contextualize broader enterprise AI adoption trends.",
+   "depth": "skim",
+   "hours": 42,
+   "covered": 1
+  },
+  {
+   "title": "IBM Projects $30 Billion in Annual Quantum Revenue",
+   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+   "source": "CNBC Tech",
+   "summary": "IBM is holding its Quantum Day investor event to update investors on its quantum strategy and share revenue potential projections.",
+   "why": "It outlines long-term hardware and infrastructure financial forecasts from a major industry player.",
+   "depth": "skim",
+   "hours": 57,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Amazon Ergo Frontier Open-Weights Model Released for Software Engineering",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "source": "Hugging Face",
+   "summary": "Amazon Ergo is a 1.1-trillion parameter mixture-of-experts model with 55B active parameters and a 1M-token context window, optimized for complex software engineering tasks and agentic workflows.",
+   "why": "It provides a massive, high-throughput frontier model tailored for automated programming and long-running reasoning.",
+   "depth": "deep",
+   "hours": 0,
+   "covered": 1,
+   "model": "Amazon-FMR/Ergo"
+  },
+  {
+   "title": "Qwen4-35B-A3B Model Weights and Configuration Files Released on Hugging Face",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "This repository provides model weights and configuration files for the post-trained Qwen4-35B-A3B model in the Hugging Face Transformers format, compatible with frameworks like vLLM, SGLang, and TokenSpeed.",
+   "why": "It gives engineers direct access to foundational weights for local deployment and scalable inference integration.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "Unsloth Dynamic GGUFs Enable Local Qwen4-35B-A3B Execution on 18GB RAM",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth has released dynamic GGUFs for Qwen4-35B-A3B that utilize Engram offloading to SSD to reduce RAM and VRAM use, enabling the 3-bit model to run on 18GB RAM via Unsloth Desktop or llama.cpp.",
+   "why": "It significantly lowers the hardware barrier for running large MoE models locally.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "title": "Cohere Transcribe 2 Open-Weight ASR Model Released with Word-Level Timestamps",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "source": "Hugging Face",
+   "summary": "Cohere Transcribe 2 is a 2B-parameter open-weight speech recognition model supporting 14 languages, adding word-level timestamps, language detection, forced alignment, and verbatim or clean transcript modes.",
+   "why": "It offers an upgraded, versatile open-weights solution for multilingual audio transcription pipelines.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "CohereLabs/cohere-transcribe-2.0"
+  },
+  {
+   "title": "Nanbeige4.3-3B Compact Agentic Model Released with Looped Transformer Architecture",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "source": "Hugging Face",
+   "summary": "Nanbeige4.3-3B is a 3-parameter agentic model built with On-Policy Distillation from a 33B model, outperforming 4B baselines and larger 9B-15B models across coding, tool use, and reasoning tasks.",
+   "why": "It sets a new performance benchmark for small-scale agentic models running locally.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "Nanbeige/Nanbeige4.3-3B"
+  },
+  {
+   "title": "Vidu S3 Real-Time Video Models Released for Avatar Streaming and Editing",
+   "url": "https://huggingface.co/GensPI/Vidu-S3",
+   "source": "Hugging Face",
+   "summary": "Vidu S3 introduces two real-time 1080p video models supporting offline and online inference: an Avatar model for continuous interactive character live-streaming, and an Editing model that transforms video feeds in real time.",
+   "why": "It advances real-time generative video capabilities for interactive applications on consumer GPUs.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "GensPI/Vidu-S3"
+  }
+ ]
+}

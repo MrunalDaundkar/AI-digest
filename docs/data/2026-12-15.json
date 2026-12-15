@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15T09:07+00:00",
+ "technical": [
+  {
+   "title": "Finite Difference Flow Optimization Improves Diffusion Image RL Post-Training",
+   "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+   "source": "BAIR Blog",
+   "summary": "Finite Difference Flow Optimization is a new online RL algorithm that reduces variance in model updates by sampling paired trajectories and pulling flow velocity toward preferred images.",
+   "why": "It provides a grounded RL post-training method for better diffusion model convergence.",
+   "depth": "read",
+   "hours": 48,
+   "covered": 1
+  },
+  {
+   "title": "ArtRL Adaptively Rewrites Tasks Online for Agentic Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.21970",
+   "source": "HF Daily Papers",
+   "summary": "ArtRL introduces a new paradigm where training tasks adapt their difficulty to the policy by having a coding agent rewrite instructions, environments, and verifiers when learning plateaus.",
+   "why": "It offers a method to maintain learning signals for long-horizon agentic RL training.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "AWS re:Invent 2026 Focuses on Agent Fleet Governance",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+   "source": "AWS Machine Learning",
+   "summary": "AWS re:Invent 2026 introduced new launches across Amazon Bedrock, Bedrock AgentCore, and Strands to help control AI costs, govern agent fleets, and build autonomous workflows.",
+   "why": "It highlights enterprise tooling for managing production agent deployments.",
+   "depth": "read",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "CAMEL Framework Proposed to Scale Multi-Agent Systems",
+   "url": "https://huggingface.co/papers/2612.18082",
+   "source": "HF Daily Papers",
+   "summary": "CAMEL is a new multi-agent framework built on evolvability, scalability, statefulness, and code-as-prompt principles to find scaling laws for agents across multiple domains and benchmarks.",
+   "why": "It provides modular infrastructure to scale and evaluate multi-agent architectures.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "PreMortem Evaluates LLM Judges for Predicting Agentic Code Changes",
+   "url": "https://huggingface.co/papers/2612.21234",
+   "source": "HF Daily Papers",
+   "summary": "Researchers introduce PreMortem to test whether LLM judges can predict the success of autonomous coding and research agent changes before costly execution, evaluating twelve judges across tasks.",
+   "why": "It helps engineers optimize resource use by predicting agentic code experiment outcomes.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "NVIDIA TensorRT LLM Achieves Fast MLPerf v6.1 RL Training Times",
+   "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+   "source": "NVIDIA Developer",
+   "summary": "Submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest training times on NVIDIA Vera Rubin in MLPerf Training v6.1 benchmarks.",
+   "why": "It demonstrates state-of-the-art performance for RL training infrastructure.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
+   "url": "https://tldr.tech/ai/2026-12-14",
+   "source": "TLDR AI",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 33,
+   "covered": 1
+  },
+  {
+   "title": "Berkeley Researchers Present 30 Papers at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "source": "BAIR Blog",
+   "summary": "Berkeley researchers are presenting 30 papers on safe learning, predictive control, robotics, and multi-agent systems at the 65th IEEE Conference on Decision and Control in Honolulu.",
+   "why": "It highlights latest academic progress in robotics and control systems.",
+   "depth": "skim",
+   "hours": 24,
+   "covered": 1
+  },
+  {
+   "title": "Coding Agents and cuOpt Discover Reusable MIP Algorithms",
+   "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+   "source": "NVIDIA Developer",
+   "summary": "Finding better ways to solve mixed-integer programming problems can involve testing formulations, tuning parameters, and developing algorithms using coding agents and NVIDIA cuOpt.",
+   "why": "It shows practical applications of coding agents in operations research.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Robots must learn physical execution beyond high-level planning",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "source": "MIT Technology Review AI",
+   "summary": "Modern robots excel at planning but fail to execute tasks fast or reliably, requiring hands-on physical practice rather than just internet data or video observation.",
+   "why": "Physical AI and robotics execution are core challenges for autonomous systems and embodied AI.",
+   "depth": "deep",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Analyst suggests Nvidia should cut its 2027 revenue growth forecast",
+   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "source": "CNBC Tech",
+   "summary": "An analyst stated that Nvidia cutting its 2027 revenue growth forecast from 75% to between 55% and 60% could reset investor expectations and help chip stocks find a market bottom.",
+   "why": "Chip sector guidance directly impacts the hardware investments available for autonomous driving and computer vision infrastructure.",
+   "depth": "skim",
+   "hours": 26,
+   "covered": 1
+  },
+  {
+   "title": "Kara raises 8.2M to cool AI chips with diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "source": "TechCrunch AI",
+   "summary": "Startup Kara has raised 8.2M to tackle the expensive bottleneck of cooling AI chips using lab-grown diamonds.",
+   "why": "Hardware thermal management is critical for high-performance computer vision and autonomous driving systems.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "Crunchbase predicts frontier labs and efficient AI will draw VC",
+   "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+   "source": "Crunchbase News",
+   "summary": "Crunchbase predicts that frontier AI labs, physical AI, and infrastructure startups will capture significant venture funding in 2027 after funding doubled in these sectors.",
+   "why": "Venture capital trends highlight where commercial breakthroughs and hardware innovations are expected next.",
+   "depth": "read",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI unveils Skydive interface for automated computer control",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "source": "The Verge AI",
+   "summary": "OpenAI launched Skydive, a speedier interface on the macOS ChatGPT desktop app powered by GPT-6.1 Terra, enabling automated computer control and app navigation.",
+   "why": "Agentic desktop control represents a major shift in how multimodal AI interacts with operating systems.",
+   "depth": "read",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "Perplexity raises capital at a 35B valuation with Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "source": "TechCrunch AI",
+   "summary": "Perplexity has successfully raised funds at a 35B valuation, bolstered by participation from Nvidia as its pivot to enterprise AI continues to show positive results.",
+   "why": "Major funding rounds at scale indicate enterprise AI adoption trends relevant to overall market health.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Oracle reports earnings beat as cloud revenue jumps 80%",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "source": "CNBC Tech",
+   "summary": "Oracle beat quarterly earnings and guidance expectations as cloud revenue surged by 80% despite a challenging backdrop of rising capital costs.",
+   "why": "Cloud infrastructure revenue growth signals ongoing corporate spending on heavy AI workloads.",
+   "depth": "skim",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Oracle claims it is fully funded for AI build-out through 2030",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "source": "TechCrunch AI",
+   "summary": "Oracle stated it is fully funded through 2030 for its AI build-out, though its remaining performance obligations continue to illustrate a gap between capital expenditures and revenue.",
+   "why": "Long-term infrastructure funding ensures capacity for large-scale AI model training and deployment.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Apple releases iOS 27.3 update with expanded Siri AI",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source": "The Verge AI",
+   "summary": "Apple released iOS 27.3, bringing expanded capabilities for Siri AI alongside updates to Safari, Health, and Apple TV apps.",
+   "why": "Edge AI deployment updates affect consumer-facing computer vision and on-device machine learning capabilities.",
+   "depth": "skim",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "Google launches Gemini Agent to challenge Meta's Muse",
+   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "source": "Wired AI",
+   "summary": "Google introduced Gemini Agent as a free service living in a continuous thread that anticipates user needs, signaling a shift away from traditional chatbots.",
+   "why": "Evolution in agentic architectures changes how users interface with foundational models.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Swift Qwen4-35B-A3B Reduces Thinking Tokens While Improving Performance",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "Swift Qwen4-35B-A3B uses 54.2% fewer thinking tokens while beating the base model across coding, math, instruction following, and agentic benchmarks.",
+   "why": "Demonstrates efficient reasoning paths that reduce computational overhead.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ukisai/Swift-Qwen4-35B-A3B"
+  },
+  {
+   "title": "DeepSeek Releases Upgraded DeepSeek-V4.1-Flash-1214 Model",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded release that systematically addresses key limitations from earlier versions, achieving overall performance on par with open-source models several times its size.",
+   "why": "It offers competitive open-source capabilities for efficient inference and coding tasks.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "title": "Unsloth Releases Dynamic GGUFs with Engram Offloading for Qwen4",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth Dynamic v3.1 GGUFs for Qwen4-35B-A3B achieve superior accuracy for local inference. The architecture uses Engram to offload to SSD, reducing RAM and VRAM use.",
+   "why": "Drastically lowers hardware barriers for running large models locally.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "title": "ACE Music V1 Flash Delivers Fast Local Song Generation",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "source": "Hugging Face",
+   "summary": "ACE Music v1 Flash is trained specifically for local inference, combining fast inference with high song quality. It uses a modified looped transformer to stream whole songs faster than they play.",
+   "why": "Demonstrates advances in efficient local generative audio models.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
+   "title": "Nanbeige Releases Compact Nanbeige4.3-3B Agentic Model",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "source": "Hugging Face",
+   "summary": "Nanbeige4.3-3B is a compact 3B agentic model featuring a Looped Transformer architecture. It uses On-Policy Distillation from Nanbeige4.3-33B to outperform larger models and supports a fast Non-Thinking mode.",
+   "why": "Shows how distillation can punch above weight class for small agentic models.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "Nanbeige/Nanbeige4.3-3B"
+  },
+  {
+   "title": "Qwen4-35B-A3B Updates Multi-Token Prediction Module for Speed",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "The repository contains model weights and configuration files for the post-trained Qwen4-35B-A3B. An update to the Multi-Token Prediction module improves generation speed without changing main model weights.",
+   "why": "Faster generation speeds improve local and cloud deployment efficiency.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  }
+ ]
+}

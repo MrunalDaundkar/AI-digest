@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T05:23+00:00",
+ "technical": [
+  {
+   "title": "Anneal unifies egocentric video annotation using a single world model",
+   "url": "https://huggingface.co/papers/2612.24835",
+   "source": "HF Daily Papers",
+   "summary": "Researchers present Anneal, a unified egocentric video annotator built by adapting a frozen Cosmos 3 Mixture-of-Transformers world model. It predicts bimanual 3D hand poses, metric head-camera trajectories, and action language simultaneously from monocular video, avoiding multi-model pipeline errors.",
+   "why": "This directly improves computer vision pipelines for scaling dexterous robot manipulation from human video recordings.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Berkeley researchers present 30 papers at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "source": "BAIR Blog",
+   "summary": "The 65th IEEE Conference on Decision and Control features 30 papers from Berkeley researchers covering safe learning, predictive control, robotics, and multi-agent systems, alongside multiple session chair roles and workshops.",
+   "why": "It highlights cutting-edge academic research in control systems, robotics, and safety relevant to autonomous driving.",
+   "depth": "skim",
+   "hours": 44,
+   "covered": 1
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google AI Blog",
+   "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradien",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 2
+  },
+  {
+   "title": "Educational Video Agent turns dispersed video collections into structured reports",
+   "url": "https://huggingface.co/papers/2612.21700",
+   "source": "HF Daily Papers",
+   "summary": "The Educational Video Agent (EVA) is a multimodal deep research framework featuring two complementary agents. It dynamically synthesizes dispersed concepts, derivations, and visual examples from educational videos into a coherent, source-linked hierarchy with fine-grained visual evidence.",
+   "why": "It introduces advanced multimodal video understanding and retrieval techniques for complex instructional materials.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Sage Evolve framework introduces dynamic observation for model post-training",
+   "url": "https://huggingface.co/papers/2612.24800",
+   "source": "HF Daily Papers",
+   "summary": "Sage Evolve is an open-source framework using a dual-loop architecture to pair model optimization with dynamic capability observation. Its evaluation component, Sage Atlas, evolves independently via dynamic item banks and capability matrices to prevent benchmark leakage and gaming.",
+   "why": "It addresses capability saturation and overfitting in post-training optimization pipelines.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google AI Blog",
+   "summary": "a video showing the flow launch film",
+   "why": "",
+   "depth": "",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+   "url": "https://tldr.tech/ai/2026-12-15",
+   "source": "TLDR AI",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 29,
+   "covered": 1
+  },
+  {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "OpenAI",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "why": "",
+   "depth": "",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "source": "NVIDIA Developer",
+   "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+   "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+   "source": "Crunchbase News",
+   "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that m",
+   "why": "",
+   "depth": "",
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "source": "TechCrunch AI",
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "why": "",
+   "depth": "",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "source": "CNBC Tech",
+   "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+   "why": "",
+   "depth": "",
+   "hours": 47,
+   "covered": 1
+  },
+  {
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "source": "TechCrunch AI",
+   "summary": "Perplexity's pivot to enterprise AI is working.",
+   "why": "",
+   "depth": "",
+   "hours": 33,
+   "covered": 1
+  },
+  {
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "source": "TechCrunch AI",
+   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "why": "",
+   "depth": "",
+   "hours": 36,
+   "covered": 1
+  },
+  {
+   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "source": "CNBC Tech",
+   "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+   "why": "",
+   "depth": "",
+   "hours": 30,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+   "source": "CNBC Tech",
+   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+   "why": "",
+   "depth": "",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "source": "The Verge AI",
+   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie",
+   "why": "",
+   "depth": "",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+   "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+   "source": "Crunchbase News",
+   "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but sev",
+   "why": "",
+   "depth": "",
+   "hours": 17,
+   "covered": 1
+  },
+  {
+   "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+   "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+   "source": "Crunchbase News",
+   "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s pred",
+   "why": "",
+   "depth": "",
+   "hours": 41,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Dexter-1 0.8B Vision-Language-Action Model Controls Cursors",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+   "source": "Hugging Face",
+   "summary": "Dexter-1 is a 0.8B Vision-Language-Action model for computer use that perceives screens as video and directly executes mouse clicks, drags, and scrolls.",
+   "why": "Directly relevant to computer vision and autonomous UI agent development.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "SteelmanLabs/Dexter-1-0.8B"
+  },
+  {
+   "title": "Swift Qwen4-35B-A3B Reduces Thinking Tokens While Improving Benchmarks",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "Swift Qwen4-35B-A3B uses 54.2% fewer thinking tokens by eliminating pathological overthinking while beating the base model across coding, math, and agentic benchmarks.",
+   "why": "Drastically improves reasoning efficiency and response times for large open models.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ukisai/Swift-Qwen4-35B-A3B"
+  },
+  {
+   "title": "DeepSeek Releases Upgraded DeepSeek-V4.1-Flash-1214 Model",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded release that systematically addresses key limitations from earlier versions, achieving overall performance on par with open-source models several times its size.",
+   "why": "It offers an efficient alternative for engineering tasks where smaller footprint models are required.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "title": "Nanbeige Releases Nanbeige4.3-3B Compact Agentic Model",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+   "source": "Hugging Face",
+   "summary": "Nanbeige4.3-3B is a compact agentic model featuring a Looped Transformer architecture and On-Policy Distillation, outperforming larger baselines while supporting a fast Non-Thinking mode.",
+   "why": "Provides high-performance reasoning and tool use in a small parameter footprint.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Nanbeige/Nanbeige4.3-3B"
+  },
+  {
+   "title": "Qwen4-35B-A3B Updates Multi-Token Prediction Module",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "The Qwen4-35B-A3B repository updated its Multi-Token Prediction module to improve generation speed while keeping main model weights unchanged.",
+   "why": "Faster generation speeds improve local and scalable inference performance.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "AtomicChat Releases Uncensored Dynamic GGUF Versions of Qwen4",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "source": "Hugging Face",
+   "summary": "Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored offer multiple formats, with v6 using a separate Repair LoRA to use fewer output tokens and less time.",
+   "why": "It enables local deployment of Qwen4 with optimized token usage and speed.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  }
+ ]
+}

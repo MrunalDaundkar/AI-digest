@@ -1,25 +1,25 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T05:23+00:00",
+ "generated": "2026-12-16T16:28+00:00",
  "technical": [
   {
-   "title": "Anneal unifies egocentric video annotation using a single world model",
-   "url": "https://huggingface.co/papers/2612.24835",
-   "source": "HF Daily Papers",
-   "summary": "Researchers present Anneal, a unified egocentric video annotator built by adapting a frozen Cosmos 3 Mixture-of-Transformers world model. It predicts bimanual 3D hand poses, metric head-camera trajectories, and action language simultaneously from monocular video, avoiding multi-model pipeline errors.",
-   "why": "This directly improves computer vision pipelines for scaling dexterous robot manipulation from human video recordings.",
-   "depth": "read",
-   "hours": 12,
+   "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2612.23105",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.23105v1 Announce Type: new Abstract: In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor ra",
+   "why": "",
+   "depth": "",
+   "hours": 11,
    "covered": 1
   },
   {
-   "title": "Berkeley researchers present 30 papers at CDC 2026",
-   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-   "source": "BAIR Blog",
-   "summary": "The 65th IEEE Conference on Decision and Control features 30 papers from Berkeley researchers covering safe learning, predictive control, robotics, and multi-agent systems, alongside multiple session chair roles and workshops.",
-   "why": "It highlights cutting-edge academic research in control systems, robotics, and safety relevant to autonomous driving.",
-   "depth": "skim",
-   "hours": 44,
+   "title": "CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities",
+   "url": "https://arxiv.org/abs/2612.23203",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.23203v1 Announce Type: new Abstract: Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation: a useful household robot has to remember ",
+   "why": "",
+   "depth": "",
+   "hours": 11,
    "covered": 1
   },
   {
@@ -29,27 +29,67 @@
    "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradien",
    "why": "",
    "depth": "",
-   "hours": 12,
+   "hours": 23,
    "covered": 2
   },
   {
-   "title": "Educational Video Agent turns dispersed video collections into structured reports",
-   "url": "https://huggingface.co/papers/2612.21700",
+   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "source": "MarkTechPost",
+   "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without p",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "Google DeepMind",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 2
+  },
+  {
+   "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+   "url": "https://huggingface.co/papers/2612.25078",
    "source": "HF Daily Papers",
-   "summary": "The Educational Video Agent (EVA) is a multimodal deep research framework featuring two complementary agents. It dynamically synthesizes dispersed concepts, derivations, and visual examples from educational videos into a coherent, source-linked hierarchy with fine-grained visual evidence.",
-   "why": "It introduces advanced multimodal video understanding and retrieval techniques for complex instructional materials.",
-   "depth": "read",
+   "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, th",
+   "why": "",
+   "depth": "",
    "hours": 12,
    "covered": 1
   },
   {
-   "title": "Sage Evolve framework introduces dynamic observation for model post-training",
-   "url": "https://huggingface.co/papers/2612.24800",
+   "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+   "url": "https://huggingface.co/papers/2612.20089",
    "source": "HF Daily Papers",
-   "summary": "Sage Evolve is an open-source framework using a dual-loop architecture to pair model optimization with dynamic capability observation. Its evaluation component, Sage Atlas, evolves independently via dynamic item banks and capability matrices to prevent benchmark leakage and gaming.",
-   "why": "It addresses capability saturation and overfitting in post-training optimization pipelines.",
-   "depth": "read",
+   "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We",
+   "why": "",
+   "depth": "",
    "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+   "url": "https://huggingface.co/papers/2612.20218",
+   "source": "HF Daily Papers",
+   "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test this ability. They re",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Open Perception Error Models for Connected and Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.23484",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.23484v1 Announce Type: new Abstract: Connected and Autonomous Vehicles (CAVs) rely on sensing and perception systems to detect and characterize objects in their surroundings. Modelling the performance of these",
+   "why": "",
+   "depth": "",
+   "hours": 11,
    "covered": 1
   },
   {
@@ -59,51 +99,21 @@
    "summary": "",
    "why": "",
    "depth": "",
-   "hours": 11,
-   "covered": 1
-  },
-  {
-   "title": "A more helpful creative agent in Google Flow",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "source": "Google AI Blog",
-   "summary": "a video showing the flow launch film",
-   "why": "",
-   "depth": "",
-   "hours": 11,
-   "covered": 1
-  },
-  {
-   "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-   "url": "https://tldr.tech/ai/2026-12-15",
-   "source": "TLDR AI",
-   "summary": "",
-   "why": "",
-   "depth": "",
-   "hours": 29,
-   "covered": 1
-  },
-  {
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "source": "OpenAI",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "why": "",
-   "depth": "",
-   "hours": 23,
-   "covered": 1
-  },
-  {
-   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-   "source": "NVIDIA Developer",
-   "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
-   "why": "",
-   "depth": "",
-   "hours": 13,
+   "hours": 22,
    "covered": 1
   }
  ],
  "business": [
+  {
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "source": "CNBC Tech",
+   "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
+   "why": "",
+   "depth": "",
+   "hours": 1,
+   "covered": 1
+  },
   {
    "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
    "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
@@ -111,7 +121,37 @@
    "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that m",
    "why": "",
    "depth": "",
-   "hours": 10,
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch AI",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "why": "",
+   "depth": "",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Apple announces $8.5 billion deal with Micron for memory",
+   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "source": "CNBC Tech",
+   "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+   "why": "",
+   "depth": "",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+   "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+   "source": "CNBC Tech",
+   "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+   "why": "",
+   "depth": "",
+   "hours": 2,
    "covered": 1
   },
   {
@@ -121,17 +161,17 @@
    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
    "why": "",
    "depth": "",
-   "hours": 6,
+   "hours": 17,
    "covered": 1
   },
   {
-   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-   "source": "CNBC Tech",
-   "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+   "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+   "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+   "source": "Crunchbase News",
+   "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropi",
    "why": "",
    "depth": "",
-   "hours": 47,
+   "hours": 4,
    "covered": 1
   },
   {
@@ -141,37 +181,7 @@
    "summary": "Perplexity's pivot to enterprise AI is working.",
    "why": "",
    "depth": "",
-   "hours": 33,
-   "covered": 1
-  },
-  {
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "source": "TechCrunch AI",
-   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-   "why": "",
-   "depth": "",
-   "hours": 36,
-   "covered": 1
-  },
-  {
-   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "source": "CNBC Tech",
-   "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-   "why": "",
-   "depth": "",
-   "hours": 30,
-   "covered": 1
-  },
-  {
-   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-   "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-   "source": "CNBC Tech",
-   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-   "why": "",
-   "depth": "",
-   "hours": 6,
+   "hours": 44,
    "covered": 1
   },
   {
@@ -181,96 +191,86 @@
    "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie",
    "why": "",
    "depth": "",
-   "hours": 8,
+   "hours": 19,
    "covered": 1
   },
   {
-   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
-   "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
-   "source": "Crunchbase News",
-   "summary": "Though SpaceX and Anthropic shares are up since their debuts, aftermarket performance of more traditionally-sized offerings, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but sev",
+   "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+   "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+   "source": "Wired AI",
+   "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
    "why": "",
    "depth": "",
-   "hours": 17,
-   "covered": 1
-  },
-  {
-   "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
-   "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-   "source": "Crunchbase News",
-   "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s pred",
-   "why": "",
-   "depth": "",
-   "hours": 41,
+   "hours": 5,
    "covered": 1
   }
  ],
  "models": [
   {
-   "title": "Dexter-1 0.8B Vision-Language-Action Model Controls Cursors",
-   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-   "source": "Hugging Face",
-   "summary": "Dexter-1 is a 0.8B Vision-Language-Action model for computer use that perceives screens as video and directly executes mouse clicks, drags, and scrolls.",
-   "why": "Directly relevant to computer vision and autonomous UI agent development.",
-   "depth": "read",
-   "hours": 0,
-   "covered": 1,
-   "model": "SteelmanLabs/Dexter-1-0.8B"
-  },
-  {
-   "title": "Swift Qwen4-35B-A3B Reduces Thinking Tokens While Improving Benchmarks",
-   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-   "source": "Hugging Face",
-   "summary": "Swift Qwen4-35B-A3B uses 54.2% fewer thinking tokens by eliminating pathological overthinking while beating the base model across coding, math, and agentic benchmarks.",
-   "why": "Drastically improves reasoning efficiency and response times for large open models.",
-   "depth": "read",
-   "hours": 0,
-   "covered": 1,
-   "model": "ukisai/Swift-Qwen4-35B-A3B"
-  },
-  {
-   "title": "DeepSeek Releases Upgraded DeepSeek-V4.1-Flash-1214 Model",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "source": "Hugging Face",
-   "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded release that systematically addresses key limitations from earlier versions, achieving overall performance on par with open-source models several times its size.",
-   "why": "It offers an efficient alternative for engineering tasks where smaller footprint models are required.",
-   "depth": "skim",
+   "summary": "# DeepSeek-V4.1-Flash-1214 ## Introduction **DeepSeek-V4.1-Flash-1214** is an upgraded release building on **DeepSeek-V4.1-Flash** and **DeepSeek-V4.1-Flash-1017**, systematically addressing key limitations from earlier ",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
-   "title": "Nanbeige Releases Nanbeige4.3-3B Compact Agentic Model",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-   "source": "Hugging Face",
-   "summary": "Nanbeige4.3-3B is a compact agentic model featuring a Looped Transformer architecture and On-Policy Distillation, outperforming larger baselines while supporting a fast Non-Thinking mode.",
-   "why": "Provides high-performance reasoning and tool use in a small parameter footprint.",
-   "depth": "skim",
-   "hours": 0,
-   "covered": 1,
-   "model": "Nanbeige/Nanbeige4.3-3B"
-  },
-  {
-   "title": "Qwen4-35B-A3B Updates Multi-Token Prediction Module",
+   "title": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "source": "Hugging Face",
-   "summary": "The Qwen4-35B-A3B repository updated its Multi-Token Prediction module to improve generation speed while keeping main model weights unchanged.",
-   "why": "Faster generation speeds improve local and scalable inference performance.",
-   "depth": "skim",
+   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "Qwen/Qwen4-35B-A3B"
   },
   {
-   "title": "AtomicChat Releases Uncensored Dynamic GGUF Versions of Qwen4",
+   "title": "ideogram-ai/Ideogram-4.6-dev",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+   "source": "Hugging Face",
+   "summary": "No model card text available.",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "ideogram-ai/Ideogram-4.6-dev"
+  },
+  {
+   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "source": "Hugging Face",
-   "summary": "Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored offer multiple formats, with v6 using a separate Repair LoRA to use fewer output tokens and less time.",
-   "why": "It enables local deployment of Qwen4 with optimized token usage and speed.",
-   "depth": "skim",
+   "summary": "# Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored. Choose the original 1.8 release or v6 with a separate Repair LoRA. Across 2,400 paired runs, v6 with Repair ",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "source": "Hugging Face",
+   "summary": "# Qwen4-35B-A3B · GSQ-RCO GGUFs **Non-uniform GGUF quantizations** of a 35B-parameter, 256-expert hybrid-attention MoE, produced with **GSQ** and **RCO**. > **Recommended:** We mainly recommend **Q3_K** for a good balanc",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
+   "title": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "# Read our How to Run Qwen4-35B-A3B Guide! Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference. Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. Unsloth Desktop automates this, enabling 3-bit G",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
   }
  ]
 }

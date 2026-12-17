@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T03:52+00:00",
+ "technical": [
+  {
+   "title": "BEEP introduces beliefs over entities for embodied spatial perception from RGB views",
+   "url": "https://huggingface.co/papers/2612.14252",
+   "source": "HF Daily Papers",
+   "summary": "Researchers introduce BEEP, a spatial model predicting scene states as belief distributions over entities from RGB views. A frozen VLM agent uses this belief for spatial reasoning, active exploration, and uncertainty quantification.",
+   "why": "This model improves spatial perception and active exploration for embodied AI agents.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Open Perception Error Models released for connected and autonomous driving",
+   "url": "https://arxiv.org/abs/2612.23484",
+   "source": "arXiv cs.RO",
+   "summary": "Researchers present the first openly available statistical Perception Error Models for CAVs equipped with three rooftop LiDAR models, derived from CARLA-SUMO co-simulations using the Autoware autonomous driving stack.",
+   "why": "It provides computationally efficient error characterization for autonomous driving simulation and testing.",
+   "depth": "read",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "Toy Challenge benchmarks visual agents on basic early-childhood physical interactions",
+   "url": "https://huggingface.co/papers/2612.26079",
+   "source": "HF Daily Papers",
+   "summary": "Frontier AI agents struggle with basic physical interactions mastered in early childhood. The new Toy Challenge benchmark separates information use, such as perception and control, from information acquisition like exploration.",
+   "why": "It helps diagnose and evaluate foundational physical interaction abilities in visual agents.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Empirical study examines context conditioning in vision-language-action models",
+   "url": "https://arxiv.org/abs/2612.23105",
+   "source": "arXiv cs.CV",
+   "summary": "An empirical study decomposes context into perception, knowledge, memory, and prediction to understand what a VLM planner should tell a VLA model across six VLA families and three benchmarks.",
+   "why": "It provides controlled insights into optimizing context conditioning for agentic robotic systems.",
+   "depth": "read",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "CapabilityBench introduces LivingGrid simulator for persistent-life embodied agent capabilities",
+   "url": "https://arxiv.org/abs/2612.23203",
+   "source": "arXiv cs.RO",
+   "summary": "CapabilityBench and the LivingGrid simulator test household robots in environments that evolve autonomously over days, requiring memory, dynamic reaction, and continuous time action instead of static tasks.",
+   "why": "It addresses the gap in evaluating embodied agents for realistic, persistent household deployments.",
+   "depth": "skim",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "Embodied-SafeWorld evaluates human-centric safety in embodied AI systems",
+   "url": "https://huggingface.co/papers/2612.21936",
+   "source": "HF Daily Papers",
+   "summary": "Embodied-SafeWorld proposes a benchmark for human-centric safety, shifting focus from mere machine-centric robotic motion constraints to whether agent behaviors cause real-world harm to humans and stakeholders.",
+   "why": "Safety evaluation is critical for deploying embodied AI safely in human-centric real-world environments.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Alibaba open-sources OpenGuardrail as an evidence gate for AI agents",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "source": "MarkTechPost",
+   "summary": "Alibaba OpenGuardrail is an open-source alpha service that converts agent-submitted evidence into ALLOW or DENY decisions to gate tool calls, file deletions, and production rollouts.",
+   "why": "It provides a mechanism for securing agentic workflows and tool executions.",
+   "depth": "skim",
+   "hours": 27,
+   "covered": 1
+  },
+  {
+   "title": "Google releases Gemini Decision 2 multimodal model scoring 79 on AA",
+   "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+   "source": "MarkTechPost",
+   "summary": "Google launched Gemini Decision 2, a multimodal decision model returning probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per million input tokens.",
+   "why": "It offers a cost-effective, probability-output option for multimodal decision-making tasks.",
+   "depth": "skim",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "source": "AWS Machine Learning",
+   "summary": "Sevii constructed an Autonomous Defense and Remediation platform on AWS using Amazon Bedrock, deploying Cyber Warrior agents to hunt, investigate, and remediate threats at machine speed.",
+   "why": "It showcases enterprise architecture patterns for autonomous security agents.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Making agentic artifact distribution more secure with verifiable OCI-packaged skills",
+   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+   "source": "NVIDIA Developer",
+   "summary": "An overview of securing coding agent skills and plugins, which can include executable scripts, before team approval and installation.",
+   "why": "Security and provenance are critical when installing third-party tools for coding agents.",
+   "depth": "skim",
+   "hours": 11,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Samsung increases its Texas investment to $133 billion for new chip fabs",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "source": "CNBC Tech",
+   "summary": "Samsung has expanded its Texas spending to $133 billion to build three new U.S. chip plants as the regional fab race heats up.",
+   "why": "Hardware manufacturing investments directly impact the supply chain and availability of specialized chips for AI and computer vision workloads.",
+   "depth": "skim",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Meta's massive data center expansion faces early internal hurdles",
+   "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+   "source": "Wired AI",
+   "summary": "Internal documents indicate Meta may miss a 2026 computing capacity target, while an influx of former Amazon executives unsettles some staff.",
+   "why": "Infrastructure scaling bottlenecks directly impact large-scale training schedules for autonomous systems and foundational models.",
+   "depth": "read",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "November unicorn additions hit a low as Anthropic IPO shifts leaderboard",
+   "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+   "source": "Crunchbase News",
+   "summary": "Only 23 companies joined the Crunchbase Unicorn Board in November as Anthropic's public offering removed its nearly $1 trillion private valuation from the index.",
+   "why": "Major AI lab public offerings fundamentally alter private market metrics and venture capital valuations.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "The New York Times strikes a multiyear AI content licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "source": "The Verge AI",
+   "summary": "Google reached a multiyear agreement allowing it to train AI models on NYT articles and display excerpts across products.",
+   "why": "Content licensing frameworks set critical legal and financial precedents for how foundational model providers source training data.",
+   "depth": "read",
+   "hours": 31,
+   "covered": 1
+  },
+  {
+   "title": "Meta rolls out Muse beta feature on its AI smart glasses",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge AI",
+   "summary": "Meta is releasing Muse as a beta feature on US smart glasses, enabling users to wake the device with a custom name for contextual tasks.",
+   "why": "Advancements in wearable edge hardware and multimodal voice integration demonstrate ongoing progress in consumer AI devices.",
+   "depth": "skim",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Cybersecurity startup Cyera raises $1 billion and reaches a $20 billion valuation",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch AI",
+   "summary": "Cyera, a software platform vendor helping companies monitor and approve AI agent behavior, has secured a $1 billion funding round at a $20 billion valuation.",
+   "why": "As AI agent deployment scales in enterprise environments, governance and security platforms represent major market opportunities.",
+   "depth": "skim",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Coding agent maker Cognition acquires cybersecurity startup Zellic",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "source": "TechCrunch AI",
+   "summary": "Cognition, the creator of the AI coding agent Devin, has acquired Zellic as part of its ongoing expansion into cybersecurity offerings.",
+   "why": "Consolidation in the AI agent sector highlights strategic shifts toward specialized enterprise capabilities.",
+   "depth": "skim",
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "Apple signs an $8.5 billion specialty memory deal with Micron",
+   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "source": "CNBC Tech",
+   "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia under an $8.5 billion agreement.",
+   "why": "Massive hardware supply agreements signal consumer electronics demand trends relevant to edge hardware developers.",
+   "depth": "skim",
+   "hours": 7,
+   "covered": 1
+  },
+  {
+   "title": "Micron faces critical earnings test following major Apple memory deal",
+   "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+   "source": "CNBC Tech",
+   "summary": "Micron's recent operational wins and stock momentum face a major test during Thursday night's upcoming earnings report.",
+   "why": "Chipmaker financial performance metrics provide broader insight into the semiconductor market stability supporting AI infrastructure.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Google drops hard stance on school AI search following FTC pressure",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "source": "Ars Technica AI",
+   "summary": "The FTC successfully pressured Google into altering its policies regarding mandatory AI search features in educational products, costing the company $1 billion.",
+   "why": "Regulatory interventions shape how consumer-facing AI features are deployed across institutional and educational markets.",
+   "depth": "skim",
+   "hours": 10,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Dexter-1 0.8B Vision-Language-Action Model Controls Cursors",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+   "source": "Hugging Face",
+   "summary": "Dexter-1 is a 0.8B parameter Vision-Language-Action model for computer use that perceives screens as video and directly executes clicks, drags, and scrolls based on short instructions.",
+   "why": "Directly relevant for computer vision and autonomous UI agent workflows.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "SteelmanLabs/Dexter-1-0.8B"
+  },
+  {
+   "title": "Swift Qwen4-35B-A3B Reduces Thinking Tokens While Improving Benchmarks",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "Swift Qwen4-35B-A3B is a reasoning-efficient derivative that uses significantly fewer thinking tokens while outperforming the base model across coding, math, instruction following, and agentic benchmarks.",
+   "why": "Demonstrates a novel approach to reducing pathological overthinking in reasoning models.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ukisai/Swift-Qwen4-35B-A3B"
+  },
+  {
+   "title": "DeepSeek-V4.1-Flash-1214 Upgraded Release Addresses Earlier Limitations",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on earlier versions, systematically addressing key limitations to achieve performance on par with open-source models several times its size.",
+   "why": "Provides an efficient open-source model alternative with competitive performance.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "title": "Qwen4-35B-A3B Updates Multi-Token Prediction Module for Speed",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "Qwen4-35B-A3B provides model weights and configuration files compatible with Hugging Face Transformers, vLLM, and SGLang. An updated Multi-Token Prediction module improves generation speed without changing output quality.",
+   "why": "Enhances local inference generation speed for the Qwen4 architecture.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "Non-Uniform GGUF Quantizations Released for Qwen4-35B-A3B",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "source": "Hugging Face",
+   "summary": "ISTA-DASLab provides non-uniform GGUF quantizations of the 35B-parameter hybrid-attention MoE model produced using GSQ and RCO, offering balanced options for speed, quality, and memory constraints.",
+   "why": "Offers flexible quantization strategies for efficient deployment of large MoE models.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
+   "title": "Unsloth Dynamic v3.1 GGUFs Improve Local Qwen4 Inference",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference of Qwen4-35B-A3B. Features like SSD offloading reduce RAM and VRAM use, enabling execution on consumer hardware.",
+   "why": "Lowers hardware barriers for running large language models locally.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  }
+ ]
+}

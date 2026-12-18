@@ -1,119 +1,109 @@
 {
  "date": "2026-12-18",
- "generated": "2026-12-18T08:59+00:00",
+ "generated": "2026-12-18T15:37+00:00",
  "technical": [
   {
-   "title": "Mechanistic analysis reveals spatial reasoning inner workings in VLMs.",
-   "url": "https://arxiv.org/abs/2612.27517",
-   "source": "arXiv cs.CV",
-   "summary": "Researchers investigate the internal mechanics of vision-language models during spatial reasoning, using region-level interventions on positional encodings and attention flow. This allows cutting the visual KV cache to under 30% of its size without accuracy loss.",
-   "why": "It offers deep insights into VLM attention mechanics, enabling major visual KV cache optimizations.",
-   "depth": "deep",
-   "hours": 4,
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "source": "HF Daily Papers",
+   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two com",
+   "why": "",
+   "depth": "",
+   "hours": 12,
    "covered": 1
   },
   {
-   "title": "AnchorNav framework improves long-range 3D game navigation for agents.",
+   "title": "AMoMo: The Future as a Query for World Motion Models",
+   "url": "https://huggingface.co/papers/2612.29449",
+   "source": "HF Daily Papers",
+   "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained vide",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control",
    "url": "https://arxiv.org/abs/2612.27251",
    "source": "arXiv cs.RO",
-   "summary": "AnchorNav is a Vision-Language-Navigation framework designed for long-range 3D game navigation. It utilizes a local visual anchor for short-horizon actions and a persistent global anchor for maintaining spatial consistency over extended horizons.",
-   "why": "This directly impacts spatial reasoning and navigation techniques relevant to autonomous systems and complex environment simulation.",
-   "depth": "read",
-   "hours": 4,
+   "summary": "arXiv:2612.27251v1 Announce Type: new Abstract: Recent advances in multimodal agents have steadily improved autonomous game-playing, yet reliable long-range navigation in photorealistic 3D games remains challenging due t",
+   "why": "",
+   "depth": "",
+   "hours": 11,
    "covered": 1
   },
   {
-   "title": "PixelPrism introduces efficient high-resolution pixel diffusion generation.",
-   "url": "https://huggingface.co/papers/2612.27478",
+   "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+   "url": "https://huggingface.co/papers/2612.28814",
    "source": "HF Daily Papers",
-   "summary": "PixelPrism is a unified denoising framework featuring two branches to tackle inefficient high-resolution text-to-image generation. It decouples high-resolution generation across resolutions to maintain fine pixel-level details without separate upsampling stages.",
-   "why": "It provides a more efficient approach to high-resolution visual generative modeling.",
-   "depth": "skim",
+   "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claim",
+   "why": "",
+   "depth": "",
    "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+   "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+   "source": "MarkTechPost",
+   "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The ",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google AI Blog",
+   "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradien",
+   "why": "",
+   "depth": "",
+   "hours": 70,
    "covered": 2
   },
   {
-   "title": "OpenShell and NeMo Relay control durable simulation agents.",
-   "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
-   "source": "NVIDIA Developer",
-   "summary": "Physical AI and simulation agents running over long periods, such as those writing code to arrange warehouse equipment cells, require specialized control and tracing utilities like OpenShell and NVIDIA NeMo Relay.",
-   "why": "It addresses infrastructure challenges for long-running physical AI and simulation workloads.",
-   "depth": "skim",
-   "hours": 17,
-   "covered": 1
-  },
-  {
-   "title": "Torch-TensorRT-RTX cuts diffusion model latency on RTX GPUs.",
-   "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
-   "source": "NVIDIA Developer",
-   "summary": "Diffusion models supporting text-to-image, video restoration, and image editing can experience reduced latency when optimized to run on RTX GPUs using Torch-TensorRT-RTX.",
-   "why": "It directly helps engineers optimize generative visual AI applications for local hardware execution.",
-   "depth": "skim",
-   "hours": 17,
-   "covered": 1
-  },
-  {
-   "title": "SAEarth translates Earth embeddings into sparse, interpretable representations.",
-   "url": "https://arxiv.org/abs/2612.27330",
-   "source": "arXiv cs.CV",
-   "summary": "SAEarth uses sparse autoencoders and LLM agents to convert opaque geospatial Earth embeddings into interpretable sparse representations described via natural language from satellite imagery, preserving information from models like AlphaEarth and TESSERA.",
-   "why": "It bridges black-box geospatial embeddings with human-interpretable natural language features.",
-   "depth": "read",
-   "hours": 4,
-   "covered": 1
-  },
-  {
-   "title": "Codar-Bio-Bench evaluates autonomous agents on open-ended bioinformatics studies.",
-   "url": "https://huggingface.co/papers/2612.25928",
-   "source": "HF Daily Papers",
-   "summary": "Codar-Bio-Bench is a new benchmark assessing autonomous agents on 20 open-ended bioinformatics studies across public datasets. A multimodal judge evaluates research reports, source tables, and plots against execution logs across hundreds of criteria.",
-   "why": "It offers a rigorous framework for evaluating autonomous agents handling complex, multimodal computational pipelines.",
-   "depth": "skim",
-   "hours": 12,
-   "covered": 1
-  },
-  {
-   "title": "Understudy provides training-free IP protection for text-to-image models.",
-   "url": "https://huggingface.co/papers/2612.27258",
-   "source": "HF Daily Papers",
-   "summary": "Understudy prevents text-to-image models from generating protected intellectual property on saturated prompts while preserving unrelated outputs. It uses reference-based early audits and escalating repair mechanisms to substitute protected content.",
-   "why": "It presents a training-free technique for copyright and IP protection in visual generative workflows.",
-   "depth": "skim",
-   "hours": 12,
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "Google DeepMind",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 48,
    "covered": 2
   },
   {
-   "title": "Perplexity releases Guardian 1 Decider for security detection.",
+   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
    "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
    "source": "MarkTechPost",
-   "summary": "Perplexity AI launched Guardian 1 Decider, a security detection model that scores logs and agent sessions in a single forward pass. It achieves 0.923 AUPRC on the SecDetect benchmark at a cost of $0.02 per million input tokens.",
-   "why": "It introduces an efficient decision model for monitoring agent sessions and security logs.",
-   "depth": "skim",
-   "hours": 28,
-   "covered": 1
-  },
-  {
-   "title": "Nvidia Auto-Ontology grounds analytics agents in business contexts.",
-   "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-   "source": "NVIDIA Developer",
-   "summary": "The short excerpt introduces the problem of analytics agents misjudging business goals when combining multi-departmental data, noting the need for context grounding.",
-   "why": "Context grounding is critical for reliable enterprise deployment of autonomous analytics agents.",
-   "depth": "skim",
-   "hours": 16,
+   "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The",
+   "why": "",
+   "depth": "",
+   "hours": 34,
    "covered": 1
   }
  ],
  "business": [
-  {
-   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-   "source": "TechCrunch AI",
-   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-   "why": "",
-   "depth": "",
-   "hours": 8,
-   "covered": 1
-  },
   {
    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
@@ -121,7 +111,27 @@
    "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
    "why": "",
    "depth": "",
-   "hours": 10,
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "source": "TechCrunch AI",
+   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+   "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+   "source": "Crunchbase News",
+   "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soa",
+   "why": "",
+   "depth": "",
+   "hours": 4,
    "covered": 1
   },
   {
@@ -131,7 +141,7 @@
    "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
    "why": "",
    "depth": "",
-   "hours": 13,
+   "hours": 20,
    "covered": 1
   },
   {
@@ -141,7 +151,17 @@
    "summary": "Here's why Navigate Ventures typically invests $1 million to $2 million in enterprise software startups, then helps those companies find a growth investor willing to buy Navigate’s shares alongside a fresh investment in ",
    "why": "",
    "depth": "",
-   "hours": 21,
+   "hours": 28,
+   "covered": 1
+  },
+  {
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "source": "CNBC Tech",
+   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "why": "",
+   "depth": "",
+   "hours": 1,
    "covered": 1
   },
   {
@@ -151,17 +171,7 @@
    "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that m",
    "why": "",
    "depth": "",
-   "hours": 62,
-   "covered": 1
-  },
-  {
-   "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-   "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
-   "source": "CNBC Tech",
-   "summary": "A lot is going right for Micron and its stock lately. Thursday night's earnings will determine whether the streak can continue.",
-   "why": "",
-   "depth": "",
-   "hours": 37,
+   "hours": 68,
    "covered": 1
   },
   {
@@ -171,7 +181,7 @@
    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
    "why": "",
    "depth": "",
-   "hours": 11,
+   "hours": 17,
    "covered": 1
   },
   {
@@ -181,7 +191,7 @@
    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
    "why": "",
    "depth": "",
-   "hours": 13,
+   "hours": 20,
    "covered": 1
   },
   {
@@ -191,86 +201,76 @@
    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e",
    "why": "",
    "depth": "",
-   "hours": 7,
-   "covered": 1
-  },
-  {
-   "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
-   "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
-   "source": "Crunchbase News",
-   "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year. The board’s more than 1,900 companies are now worth a combined $9.4 trillion, per Crunchbase, as Anthropi",
-   "why": "",
-   "depth": "",
-   "hours": 45,
+   "hours": 14,
    "covered": 1
   }
  ],
  "models": [
   {
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "source": "Hugging Face",
-   "summary": "# DeepSeek-V4.1-Flash-1214 ## Introduction **DeepSeek-V4.1-Flash-1214** is an upgraded release building on **DeepSeek-V4.1-Flash** and **DeepSeek-V4.1-Flash-1017**, systematically addressing key limitations from earlier ",
-   "why": "",
-   "depth": "",
-   "hours": 0,
-   "covered": 1,
-   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-  },
-  {
-   "title": "Qwen/Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "source": "Hugging Face",
-   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
-   "why": "",
-   "depth": "",
-   "hours": 0,
-   "covered": 1,
-   "model": "Qwen/Qwen4-35B-A3B"
-  },
-  {
-   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "title": "Mistral 5 Nano NemoChonk 95B Preview Offers Frontier Intelligence on Single GPU",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "source": "Hugging Face",
-   "summary": "# Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total para",
-   "why": "",
-   "depth": "",
+   "summary": "Mistral 5 Nano Preview matches frontier performance in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, featuring a 1M-token context window and multimodal support for text and images.",
+   "why": "It enables low inference costs and small GPU footprints for multimodal applications.",
+   "depth": "read",
    "hours": 0,
    "covered": 1,
    "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
-   "title": "ACE-Music/ACE-Music-V1-Flash",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "title": "Swift Qwen4-35B-A3B Reduces Thinking Tokens While Beating Base Model Benchmarks",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
    "source": "Hugging Face",
-   "summary": "ACE Music V1 Flash Loop Is All You Need for SOTA Music Generation **ACE Music v1 Flash** is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast in",
-   "why": "",
-   "depth": "",
+   "summary": "Swift Qwen4-35B-A3B is a reasoning-efficient derivative that uses 54.2% fewer thinking tokens while outperforming the base model across coding, math, instruction following, and agentic benchmarks.",
+   "why": "It offers significantly more efficient reasoning performance for complex agentic tasks.",
+   "depth": "read",
    "hours": 0,
    "covered": 1,
-   "model": "ACE-Music/ACE-Music-V1-Flash"
+   "model": "ukisai/Swift-Qwen4-35B-A3B"
   },
   {
-   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "title": "Mistral 5 Flash Preview Delivers High-Speed Mixture-of-Experts Performance",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "source": "Hugging Face",
+   "summary": "Mistral 5 Flash Preview packs 422.1B total parameters and 24.1B active parameters into a MoE architecture, showing particular strength in agentic workloads, multi-step tool use, and a 1M-token context window.",
+   "why": "It provides production-ready capabilities for complex, long-horizon multi-step tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
+   "title": "Qwen4-35B-A3B Model Updated with Multi-Token Prediction Module",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "The Qwen4-35B-A3B repository contains post-trained model weights and configuration files compatible with Hugging Face Transformers and vLLM. An update to its Multi-Token Prediction module improves generation speed without changing main weights.",
+   "why": "Faster generation speeds directly benefit local and scalable model inference deployments.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "Non-Uniform GGUF Quantizations Released for Qwen4-35B-A3B Hybrid-Attention MoE",
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "source": "Hugging Face",
-   "summary": "# Qwen4-35B-A3B · GSQ-RCO GGUFs **Non-uniform GGUF quantizations** of a 35B-parameter, 256-expert hybrid-attention MoE, produced with **GSQ** and **RCO**. > **Recommended:** We mainly recommend **Q3_K** for a good balanc",
-   "why": "",
-   "depth": "",
+   "summary": "This repository provides non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE produced with GSQ and RCO, recommending the Q3_K build for a balance between speed and quality.",
+   "why": "It provides flexible quantization options for resource-constrained local hardware setups.",
+   "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
-   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "title": "Unsloth Dynamic v3.1 GGUFs Improve Local Inference Accuracy for Qwen4-35B-A3B",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "source": "Hugging Face",
-   "summary": "# Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored. Choose the original 1.8 release or v6 with a separate Repair LoRA. Across 2,400 paired runs, v6 with Repair ",
-   "why": "",
-   "depth": "",
+   "summary": "Unsloth Dynamic v3.1 GGUFs achieve superior local inference accuracy by offloading via Engram to SSD, reducing RAM and VRAM usage while incorporating built-in Multi-Token Prediction for speed.",
+   "why": "It lowers hardware barriers for running large models locally.",
+   "depth": "skim",
    "hours": 0,
    "covered": 1,
-   "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
   }
  ]
 }

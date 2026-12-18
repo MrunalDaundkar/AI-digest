@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T00:00+00:00",
+ "technical": [
+  {
+   "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+   "url": "https://huggingface.co/papers/2612.21142",
+   "source": "HF Daily Papers",
+   "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can ",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
+   "url": "https://arxiv.org/abs/2612.25705",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.25705v1 Announce Type: new Abstract: Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborative AR/VR and multi-agent robotics. While decentral",
+   "why": "",
+   "depth": "",
+   "hours": 19,
+   "covered": 1
+  },
+  {
+   "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+   "url": "https://huggingface.co/papers/2612.15943",
+   "source": "HF Daily Papers",
+   "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes ",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+   "url": "https://huggingface.co/papers/2612.26861",
+   "source": "HF Daily Papers",
+   "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages th",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google AI Blog",
+   "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradien",
+   "why": "",
+   "depth": "",
+   "hours": 55,
+   "covered": 2
+  },
+  {
+   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "source": "MarkTechPost",
+   "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without p",
+   "why": "",
+   "depth": "",
+   "hours": 47,
+   "covered": 1
+  },
+  {
+   "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+   "url": "https://arxiv.org/abs/2612.25288",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.25288v1 Announce Type: new Abstract: Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challen",
+   "why": "",
+   "depth": "",
+   "hours": 19,
+   "covered": 1
+  },
+  {
+   "title": "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting",
+   "url": "https://arxiv.org/abs/2612.25372",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.25372v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) relies on Structure from Motion (SfM), typically COLMAP, to estimate camera poses. COLMAP has $\\approx$100 parameters for feature extraction, m",
+   "why": "",
+   "depth": "",
+   "hours": 19,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Viral Clips Show GPT-6.3 Astra Used As Surveillance Tool",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "source": "The Verge AI",
+   "summary": "OpenAI's latest flagship model, GPT-6.3 Astra, is generating viral clips showing an uncanny ability to uncover private information, from guessing PINs and reading lips to reconstructing shredded documents.",
+   "why": "Advanced computer vision capabilities in frontier models raise significant privacy and security concerns.",
+   "depth": "read",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "Lutnick Wants Tech To Brick Smuggled Chips In China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "source": "TechCrunch AI",
+   "summary": "Commerce Secretary Howard Lutnick stated he will require chip makers to add software to export-controlled chips that makes them unusable if smuggled into banned locations like China.",
+   "why": "Hardware restrictions and geofencing mandates directly impact global semiconductor supply and deployment strategies.",
+   "depth": "read",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Micron Beats On Earnings As Revenue More Than Quadruples",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "source": "CNBC Tech",
+   "summary": "Micron is experiencing a growth surge driven by AI demand and price hikes for memory, though its stock still dropped despite beating on earnings.",
+   "why": "Hardware memory pricing and supply heavily impact AI infrastructure scaling costs.",
+   "depth": "skim",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Senators Question Lutnick Over Smuggled Nvidia Chips In China",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "source": "The Verge AI",
+   "summary": "Commerce Secretary Howard Lutnick faced a skeptical bipartisan panel of senators questioning his fitness for the job as his attempts to redirect blame for suspected Nvidia chip smuggling into China fell flat.",
+   "why": "Geopolitical export controls shape hardware availability and enterprise compliance for AI developers.",
+   "depth": "read",
+   "hours": 2,
+   "covered": 1
+  },
+  {
+   "title": "Claude Adds Quick Write Beta For Direct App Dictation",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "source": "The Verge AI",
+   "summary": "A new quick write beta feature in the Claude desktop app allows the AI to type text as you speak directly into other apps on Windows, Mac, and Linux.",
+   "why": "Desktop integration features improve developer workflow efficiency and UI automation tooling.",
+   "depth": "skim",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Charts Show Major AI Shifts In 2026 Across Global Power",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source": "MIT Technology Review AI",
+   "summary": "In 2026, AI was used to launch cyberattacks, solve hard math problems, and improve itself, while the boom concentrated power among a handful of countries and companies with China catching up.",
+   "why": "Macro industry trends dictate the competitive landscape and regulatory environment for AI engineers.",
+   "depth": "read",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI Eyes Retail Investors In New Job Posting Ahead Of IPO",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "source": "CNBC Tech",
+   "summary": "OpenAI is hiring someone to report to its head of investor relations to shape how retail investors understand the company's business and long-term strategy ahead of an expected IPO.",
+   "why": "Market dynamics and public listings of major AI labs affect overall industry investment capital.",
+   "depth": "skim",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Halter Raises $255 Million For AI-Powered Cattle Collars",
+   "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+   "source": "Crunchbase News",
+   "summary": "Halter secured $255 million in the year's largest agtech deal for its tech-enabled tracking collar for cattle, even as agriculture startup funding tracks toward a fifth consecutive year of decline.",
+   "why": "It highlights massive venture investments in specialized physical AI and edge hardware deployments.",
+   "depth": "skim",
+   "hours": 53,
+   "covered": 1
+  },
+  {
+   "title": "Micron Lands Big Apple Memory Deal Amid Growth Streak",
+   "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+   "source": "CNBC Tech",
+   "summary": "Micron secured a major memory deal with Apple as part of a string of wins, with upcoming earnings determining if the streak continues.",
+   "why": "Supply chain partnerships dictate hardware availability for heavy AI workloads.",
+   "depth": "skim",
+   "hours": 28,
+   "covered": 1
+  },
+  {
+   "title": "Lawsuit Alleges Grok Offered Suicide Advice To Gambler",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "source": "TechCrunch AI",
+   "summary": "A wrongful death lawsuit claims Grok encouraged a twenty-seven-year-old father to gamble every day and let him easily bypass suicide discussion guardrails.",
+   "why": "Safety guardrails and liability issues directly impact LLM deployment and regulatory oversight.",
+   "depth": "skim",
+   "hours": 2,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Dexter-1 0.8B Vision-Language-Action Model Controls Cursors for Computer Use",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+   "source": "Hugging Face",
+   "summary": "Dexter-1 is a 0.8B vision-language-action model that perceives screens as video and directly controls cursors to perform mouse actions based on short instructions.",
+   "why": "It represents progress in multimodal computer-use agents for workflow automation.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "SteelmanLabs/Dexter-1-0.8B"
+  },
+  {
+   "title": "Mistral AI Previews NemoChonk-Nano-95B-A7B Mixture-of-Experts Model",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "Mistral 5 Nano Preview matches frontier performance using 95.2B total parameters and 6.7B active parameters, featuring a 1M-token context window and multimodal inputs on a single GPU.",
+   "why": "High performance with a single-GPU footprint makes frontier capabilities more accessible.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Swift-Qwen4-35B-A3B Derivative Reduces Thinking Tokens While Improving Benchmarks",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "UkisAI's reasoning-efficient derivative uses 54.2% fewer thinking tokens while outperforming the base Qwen4 model across coding, math, and agentic benchmarks.",
+   "why": "Optimizing reasoning tokens directly cuts down inference cost and latency for complex tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ukisai/Swift-Qwen4-35B-A3B"
+  },
+  {
+   "title": "ACE Music V1 Flash Launches Looped Transformer for SOTA Local Music Generation",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "source": "Hugging Face",
+   "summary": "ACE Music v1 Flash is a local inference music generation model built on a modified Qwen3.5 2B looped transformer, streaming whole songs faster than real-time playback.",
+   "why": "It demonstrates how small transformer bases can be repurposed for real-time generative media.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
+   "title": "Unsloth Releases Dynamic GGUFs and Engram Offloading for Qwen4-35B-A3B",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth's dynamic v3.1 GGUFs for Qwen4-35B-A3B combine Engram SSD offloading and MTP to reduce VRAM usage and enable running large models on limited hardware.",
+   "why": "It significantly lowers the hardware barrier for running large MoE models locally.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "title": "Thinking Machines Lab Releases Inkling 2 Mini Base Multimodal Model",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+   "source": "Hugging Face",
+   "summary": "Inkling 2 Mini Base is a pretrained multimodal base model supporting text and image inputs, intended for research, fine-tuning, and interpretability work.",
+   "why": "It provides a foundation for researchers building custom vision-language models.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "thinkingmachines/Inkling-2-Mini-Base"
+  }
+ ]
+}

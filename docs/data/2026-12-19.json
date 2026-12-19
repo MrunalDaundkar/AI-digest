@@ -1,33 +1,33 @@
 {
  "date": "2026-12-19",
- "generated": "2026-12-19T20:41+00:00",
+ "generated": "2026-12-19T23:38+00:00",
  "technical": [
   {
-   "title": "ARC-AGI-3D Benchmarks Task Execution from Abstract Goals in Simulated Environments",
+   "title": "ARC-AGI-3D Benchmark Evaluates Vision-Based Task Execution in Simulated Environments",
    "url": "https://huggingface.co/papers/2612.28817",
    "source": "HF Daily Papers",
-   "summary": "Researchers introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes and 48 tasks to test agent rule discovery, planning, and memory through visual interaction in 3D environments.",
-   "why": "This benchmark helps evaluate computer vision and spatial reasoning capabilities in embodied AI agents.",
+   "summary": "Researchers introduce ARC-AGI-3D, a physics-based benchmark featuring 12 scenes and 48 tasks to test visual interaction, rule discovery, planning, and memory in 3D simulated environments across multiple control and instruction abstraction levels.",
+   "why": "It provides a new way to measure spatial reasoning and cognitive decision-making for embodied visual agents.",
    "depth": "skim",
    "hours": 12,
    "covered": 1
   },
   {
-   "title": "Flint Benchmark Evaluates Embodied Fluid Intelligence Using Physical Puzzles",
-   "url": "https://huggingface.co/papers/2612.29393",
-   "source": "HF Daily Papers",
-   "summary": "The Flint benchmark evaluates embodied fluid intelligence through 283 physical puzzles staged in immersive 3D environments, testing first-person visual perception and object manipulation without privileged information.",
-   "why": "It provides a rigorous test for how frontier vision-based agents understand and interact with unfamiliar physical environments.",
-   "depth": "skim",
-   "hours": 12,
-   "covered": 1
-  },
-  {
-   "title": "Surround Generates Camera-Controllable 360 Degree Videos from Sparse Perspective Images",
+   "title": "Surround Generates Camera-Controllable 360-Degree Video From Sparse Perspective Views",
    "url": "https://huggingface.co/papers/2612.22924",
    "source": "HF Daily Papers",
-   "summary": "Surround fine-tunes a pretrained video diffusion model with minimal changes to generate camera-controllable 360-degree videos from a variable number of unordered perspective images.",
-   "why": "It offers an improved method for multi-view scene understanding and immersive visual generation.",
+   "summary": "The proposed Surround method fine-tunes a pretrained video diffusion model with minimal changes to generate camera-controllable 360-degree video from a variable number of unordered perspective images using persistent 3D conditioning.",
+   "why": "This technique advances immersive novel-view synthesis and multi-view perception pipelines for computer vision engineers.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Flint Benchmark Measures Embodied Fluid Intelligence in Immersive 3D Environments",
+   "url": "https://huggingface.co/papers/2612.29393",
+   "source": "HF Daily Papers",
+   "summary": "A new study introduces Flint, a benchmark comprising 283 physical puzzles staged in immersive 3D environments, evaluating how well agents can visually infer and exploit actionable structure from a first-person perspective.",
+   "why": "It highlights current limitations in frontier models regarding physical manipulation and real-time visual environment understanding.",
    "depth": "skim",
    "hours": 12,
    "covered": 1
@@ -39,17 +39,17 @@
    "summary": "",
    "why": "",
    "depth": "",
-   "hours": 49,
+   "hours": 52,
    "covered": 1
   },
   {
-   "title": "Inworld AI Releases Realtime STT-1.5 Speech-to-Text Model",
-   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-   "source": "MarkTechPost",
-   "summary": "Inworld AI launched Realtime STT-1.5, a streaming speech-to-text model that cuts conversational English errors by 34%, introduces SAVA turn detection, and costs $0.10 per audio hour.",
-   "why": "Low-latency speech-to-text is vital for building responsive real-time voice and multimodal agents.",
-   "depth": "skim",
-   "hours": 2,
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI Blog",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "why": "",
+   "depth": "",
+   "hours": 32,
    "covered": 1
   },
   {
@@ -59,7 +59,7 @@
    "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
    "why": "",
    "depth": "",
-   "hours": 28,
+   "hours": 31,
    "covered": 1
   },
   {
@@ -69,17 +69,7 @@
    "summary": "",
    "why": "",
    "depth": "",
-   "hours": 45,
-   "covered": 1
-  },
-  {
-   "title": "Meta Releases Muse Realtime Voice Speech-to-Speech Model",
-   "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-   "source": "MarkTechPost",
-   "summary": "Meta introduced Muse Realtime Voice on the Meta Model API, offering speech-to-speech capabilities at $0.02 per minute that can converse while background agents perform tasks.",
-   "why": "It offers a cost-effective audio interface option for engineers building real-time voice-enabled applications.",
-   "depth": "skim",
-   "hours": 19,
+   "hours": 48,
    "covered": 1
   },
   {
@@ -89,7 +79,7 @@
    "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
    "why": "",
    "depth": "",
-   "hours": 52,
+   "hours": 55,
    "covered": 1
   },
   {
@@ -99,178 +89,188 @@
    "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
    "why": "",
    "depth": "",
-   "hours": 53,
+   "hours": 56,
+   "covered": 1
+  },
+  {
+   "title": "Amazon Bedrock Introduces Agent-Level Cost Visibility and Observability",
+   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning",
+   "summary": "Amazon Bedrock AgentCore Observability addresses the unpredictability of runtime execution costs by attributing estimated expenses to specific agents, sessions, traces, and spans using CloudWatch alarms.",
+   "why": "It helps engineers monitor and optimize resource utilization and cost efficiency for production AI agents.",
+   "depth": "skim",
+   "hours": 29,
    "covered": 1
   }
  ],
  "business": [
   {
-   "title": "Entergy plans seven gas plants to power Meta Louisiana data center",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-   "source": "The Verge AI",
-   "summary": "To power Meta's planned Louisiana data center, local utility Entergy plans to build seven gas-fired power plants, drawing approval from the LPSC amid concerns over rising residential electricity bills.",
-   "why": "Energy infrastructure constraints and regulatory approvals directly impact the scaling roadmap of massive AI data centers.",
-   "depth": "read",
-   "hours": 43,
-   "covered": 1
-  },
-  {
-   "title": "FTC and DOJ mandate antitrust reviews for tech reverse acquihires",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge AI",
-   "summary": "The Federal Trade Commission and the Department of Justice issued a policy statement declaring that reverse acquihires, where tech giants acquire talent and technology startups, must undergo antitrust review and reporting.",
-   "why": "This regulatory shift could impact how large tech companies acquire specialized AI talent and technology.",
-   "depth": "skim",
-   "hours": 22,
-   "covered": 1
-  },
-  {
-   "title": "Micron stock drops despite surging revenue driven by AI demand",
-   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-   "source": "CNBC Tech",
-   "summary": "Micron is experiencing a major growth surge due to high AI demand and memory price hikes, leading to quadrupled revenue, though its stock still dropped.",
-   "why": "Hardware infrastructure costs and memory pricing directly influence the economics of scaling AI systems.",
-   "depth": "skim",
-   "hours": 34,
-   "covered": 1
-  },
-  {
-   "title": "OpenAI hires to target retail investors ahead of anticipated IPO",
-   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-   "source": "CNBC Tech",
-   "summary": "OpenAI posted a job opening to report to the head of investor relations and shape retail investor understanding of the company's business and long-term strategy ahead of an expected IPO.",
-   "why": "This signals major market maturation and restructuring toward public financial markets.",
-   "depth": "skim",
-   "hours": 49,
-   "covered": 1
-  },
-  {
-   "title": "Wall Street bets on acceleration while Anthropic seeks development pacing",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "source": "TechCrunch AI",
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, contrasting with calls from the AI company, safety researchers, and lawmakers to restrict the rapid development of powerful AI models.",
-   "why": "It highlights the tension between commercial financial incentives and safety-driven development constraints.",
-   "depth": "skim",
-   "hours": 24,
-   "covered": 1
-  },
-  {
-   "title": "Anthropic closes above $2 trillion market cap following record IPO",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-   "source": "CNBC Tech",
-   "summary": "Anthropic shares soared 12% to close above a $2 trillion market cap for the first time, recovering from a rocky start after its record November Nasdaq debut.",
-   "why": "A multi-trillion-dollar valuation sets a massive benchmark for the commercial AI market impact.",
-   "depth": "skim",
-   "hours": 22,
-   "covered": 1
-  },
-  {
-   "title": "Startups announce massive pre-holiday funding rounds led by Databricks and Ramp",
-   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
-   "source": "Crunchbase News",
-   "summary": "Startups rushed to announce funding rounds before the holidays, featuring a robust lineup with four companies securing rounds of $1 billion or more.",
-   "why": "It highlights the ongoing large-scale capital injection into the broader tech and AI ecosystem.",
-   "depth": "skim",
-   "hours": 24,
-   "covered": 1
-  },
-  {
-   "title": "a16z investor Martin Casado argues against fear of AI security apocalypse",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch AI",
-   "summary": "Andreessen Horowitz star AI investor Martin Casado stated that despite his concerns about AI, cybersecurity risks do not scare him.",
-   "why": "It provides perspective from top VC leadership on actual versus overblown AI deployment risks.",
-   "depth": "skim",
-   "hours": 21,
-   "covered": 1
-  },
-  {
-   "title": "Anthropic launches $100 million program for scientists to solve biology conjectures",
+   "title": "Anthropic launches $100 million program to solve biology",
    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
    "source": "Ars Technica AI",
-   "summary": "A new Anthropic program offers up to $100 million to pursue biology conjectures generated by its Claude AI model.",
-   "why": "It showcases direct financial backing for scientific research driven by foundational AI models.",
-   "depth": "skim",
-   "hours": 28,
+   "summary": "Anthropic launched a new program offering up to $100 million to pursue biology conjectures generated by its Claude AI model, requiring direct collaboration with human scientists.",
+   "why": "Direct funding for AI-driven scientific discovery signals expanding enterprise utility in biotech verticals.",
+   "depth": "read",
+   "hours": 31,
    "covered": 2
   },
   {
-   "title": "End-of-year review highlights transition from AI chatbots to capable agents",
+   "title": "Meta's AI data center tests Congress's new permitting law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "source": "The Verge AI",
+   "summary": "To power Meta's planned data center in rural Louisiana, utility Entergy wants to build seven gas-fired power plants, testing a new permitting law and risking higher electricity bills for local residents.",
+   "why": "Energy and infrastructure bottlenecks are critical limiting factors for scaling large AI data centers.",
+   "depth": "read",
+   "hours": 46,
+   "covered": 1
+  },
+  {
+   "title": "FTC and DOJ mandate antitrust reviews for reverse acquihires",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge AI",
+   "summary": "The Federal Trade Commission and the Department of Justice issued a policy statement declaring that reverse acquihires, where tech giants acquire talent and technology from startups, must undergo antitrust review.",
+   "why": "This regulatory shift impacts how major tech companies structure talent and technology acquisitions.",
+   "depth": "skim",
+   "hours": 25,
+   "covered": 1
+  },
+  {
+   "title": "Micron reports surging revenue driven by heavy AI demand",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "source": "CNBC Tech",
+   "summary": "Micron beat earnings expectations as revenue more than quadrupled, propelled by a growth surge from AI demand and price hikes for memory, though its stock still dropped.",
+   "why": "Memory pricing and supply directly constrain hardware deployment for large-scale AI infrastructure.",
+   "depth": "skim",
+   "hours": 37,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI hires to shape retail investor strategy ahead of IPO",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "source": "CNBC Tech",
+   "summary": "OpenAI posted a new job opening reporting to the head of investor relations to shape how retail investors understand the company's business and long-term strategy ahead of an expected IPO.",
+   "why": "OpenAI's public market entry will set valuation benchmarks and capital availability for the entire industry.",
+   "depth": "skim",
+   "hours": 52,
+   "covered": 1
+  },
+  {
+   "title": "Wall Street bets on acceleration despite Anthropic's caution",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch AI",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the development pace of increasingly powerful AI models.",
+   "why": "The tension between safety slowdowns and financial acceleration dictates commercial deployment timelines.",
+   "depth": "skim",
+   "hours": 27,
+   "covered": 1
+  },
+  {
+   "title": "Anthropic shares climb 12% past $2 trillion market cap",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "source": "CNBC Tech",
+   "summary": "Anthropic soared 12% to close above a $2 trillion market cap for the first time, recovering following its record IPO in November and a rocky start on the Nasdaq.",
+   "why": "Massive public valuations validate market demand for foundational AI model providers.",
+   "depth": "skim",
+   "hours": 25,
+   "covered": 1
+  },
+  {
+   "title": "Reviewing the year AI evolved from chatbots to agents",
    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
    "source": "The Verge AI",
-   "summary": "Verge senior AI reporter Hayden Field reviews a year where AI advanced from basic chatbots to shockingly capable agents, alongside growing public backlash.",
-   "why": "Tracking capability shifts helps engineers anticipate architectural demands for autonomous systems.",
+   "summary": "An end-of-year review highlights how AI transitioned from basic chatbots to capable agents, noting both technological breakthroughs and escalating public backlash.",
+   "why": "High-level capability shifts dictate architectural requirements for autonomous system deployments.",
+   "depth": "read",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Startups announce four funding rounds of $1 billion or more",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+   "source": "Crunchbase News",
+   "summary": "Startups capitalized on the last full week before the holidays with robust funding announcements, led by companies like Databricks and Ramp, featuring four separate rounds reaching or exceeding $1 billion.",
+   "why": "Tracking massive capital injections helps gauge the liquidity and health of the broader AI and tech ecosystem.",
    "depth": "skim",
-   "hours": 6,
+   "hours": 27,
+   "covered": 1
+  },
+  {
+   "title": "Permanent Capital Ventures shares its AI startup revenue evaluation",
+   "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+   "source": "Crunchbase News",
+   "summary": "Permanent Capital Ventures discussed how it evaluates whether an AI startup's revenue will last when selling to large companies, explaining why it sometimes passes even when sales are soaring.",
+   "why": "Understanding investor metrics helps engineering leaders align commercial strategies with venture capital expectations.",
+   "depth": "read",
+   "hours": 36,
    "covered": 1
   }
  ],
  "models": [
   {
-   "title": "FLiTo Provides Fast High-Fidelity 3D Generation via Image Supervision",
+   "title": "Apple Introduces FLiTo for Fast High-Fidelity 3D Generation via Image Supervision",
    "url": "https://huggingface.co/apple/FLiTo",
    "source": "Hugging Face",
-   "summary": "FLiTo is a fast one-step image-to-3D model taking 0.2s on B200 and 3.2s on an M5 Max, using novel distillation losses to generate latent tokens that decode into 3D Gaussians and meshes.",
-   "why": "Crucial for high-speed 3D computer vision and asset generation pipelines.",
-   "depth": "read",
+   "summary": "FLiTo is a fast one-step image-to-3D model taking 0.2 seconds on a B200 and 3.2 seconds on a MacBook M5 Max, generating latent tokens that decode into 3D Gaussians and meshes.",
+   "why": "It provides a major computer vision speedup for image-to-3D generation tasks.",
+   "depth": "deep",
    "hours": 0,
    "covered": 1,
    "model": "apple/FLiTo"
   },
   {
-   "title": "Mistral 5 Nano NemoChonk 95B Preview Offers Frontier-Class Intelligence",
+   "title": "Mistral 5 Nano NemoChonk 95B Preview Offers Frontier Intelligence on a Single GPU",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "source": "Hugging Face",
-   "summary": "Mistral 5 Nano Preview features a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, a 1M-token context window, and multimodal input capabilities while running on a single GPU.",
-   "why": "Low inference cost and a single GPU footprint make high-volume deployments more practical.",
+   "summary": "Mistral 5 Nano Preview packs 95.2B total parameters and 6.7B active parameters into a mixture-of-experts package that runs on a single H100 or H200 GPU, featuring a 1M-token context window and multimodal inputs.",
+   "why": "It provides a cost-effective, high-volume inference option for large context tasks.",
    "depth": "read",
    "hours": 0,
    "covered": 1,
    "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
-   "title": "Meta Releases Muse Glimmer 1.5 30B Causal Language Model",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "source": "Hugging Face",
-   "summary": "Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows, coding, and efficient local deployment under an Apache 2.0 license.",
-   "why": "It provides a new option for localized agentic and coding workflows.",
-   "depth": "read",
-   "hours": 0,
-   "covered": 1,
-   "model": "meta-models/Muse-Glimmer-1.5-30B"
-  },
-  {
-   "title": "Mistral 5 Flash Preview Targets Agentic and Coding Workloads",
+   "title": "Mistral 5 Flash Preview Balances Frontier Intelligence and Speed for Workloads",
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "source": "Hugging Face",
-   "summary": "Mistral 5 Flash Preview uses a mixture-of-experts architecture packing 422.1B total parameters and 24.1B active parameters, offering a 1M-token context window and strong multi-step tool use capabilities.",
-   "why": "It balances frontier intelligence and speed for heavy production AI workloads.",
+   "summary": "Part of the NemoChonk family, Mistral 5 Flash Preview uses a mixture-of-experts architecture with 422.1B total parameters and 24.1B active parameters, delivering strong performance for agentic and coding workloads with a 1M-token context window.",
+   "why": "It optimizes multi-step tool use and long-horizon tasks for production AI workflows.",
    "depth": "read",
    "hours": 0,
    "covered": 1,
    "model": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
   },
   {
-   "title": "Loyal 6GB Introduces a 27B Ternary Model for Local AI Assistants",
-   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "title": "Unsloth Releases Dynamic GGUF Quantizations for Qwen4-35B-A3B with Engram Offloading",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "source": "Hugging Face",
-   "summary": "Loyal 6GB is a 27B ternary model where weights are stored as -1, 0, or +1, compressing the entire model, tokenizer, and chat template into a single 6.16 GB GGUF file.",
-   "why": "Enables sophisticated personal AI assistants to run completely on standard laptops.",
+   "summary": "Unsloth Dynamic v3.1 GGUFs achieve superior local inference accuracy by using Engram to offload data to SSD, reducing RAM and VRAM requirements to run 3-bit GGUFs on 18GB RAM.",
+   "why": "It drastically lowers hardware barriers for running large models locally.",
    "depth": "read",
    "hours": 0,
    "covered": 1,
-   "model": "LoyalAI/loyal-6gb"
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
    "title": "DeepSeek-V4.1-Flash-1214 Released with Improved Coding-Agent Benchmarks",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "source": "Hugging Face",
-   "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded release that systematically addresses key limitations from earlier versions, achieving overall performance on par with open-source models several times its size.",
-   "why": "It highlights incremental improvements in compact open-source model efficiencies.",
+   "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded release that builds on previous versions, systematically addressing key limitations to deliver performance on par with much larger open-source models.",
+   "why": "It offers an upgraded option for developers evaluating efficient open-source models.",
    "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "title": "Qwen4-35B-A3B Updates Multi-Token Prediction Module for Improved Generation Speed",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "This repository provides model weights and configuration files compatible with Hugging Face Transformers, vLLM, and SGLang. The MTP module was updated to improve generation speed without changing output quality.",
+   "why": "It boosts generation speed for deployments utilizing the Qwen4 architecture.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
   }
  ]
 }

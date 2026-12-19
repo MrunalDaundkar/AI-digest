@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T03:03+00:00",
+ "technical": [
+  {
+   "title": "ARC-AGI-3D benchmarks task execution and visual interaction in 3D environments",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "source": "HF Daily Papers",
+   "summary": "Researchers introduced ARC-AGI-3D, a physics-based benchmark featuring 12 scenes, five domains, and 48 tasks to test abstract goal execution and visual robot control in simulated 3D environments.",
+   "why": "It provides a new way to test spatial reasoning, planning, and control for embodied vision agents.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "AnchorNav framework improves long-horizon 3D game navigation using persistent memory",
+   "url": "https://arxiv.org/abs/2612.27251",
+   "source": "arXiv cs.RO",
+   "summary": "AnchorNav is a Vision-Language-Navigation framework that uses a local visual anchor for short-horizon actions and a persistent global anchor for spatial consistency in photorealistic 3D games.",
+   "why": "This directly targets long-horizon navigation challenges critical for autonomous 3D agents.",
+   "depth": "skim",
+   "hours": 22,
+   "covered": 1
+  },
+  {
+   "title": "Flint benchmark measures embodied fluid intelligence in immersive 3D environments",
+   "url": "https://huggingface.co/papers/2612.29393",
+   "source": "HF Daily Papers",
+   "summary": "The Flint benchmark evaluates embodied fluid intelligence using 283 physical puzzles. Agents must visually infer objectives from an unfamiliar 3D environment and physically manipulate mechanisms to solve them.",
+   "why": "It evaluates how well vision-based agents adapt and reason within unfamiliar physical environments.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Surround generates camera-controllable 360-degree video from sparse perspective images",
+   "url": "https://huggingface.co/papers/2612.22924",
+   "source": "HF Daily Papers",
+   "summary": "Surround fine-tunes a pretrained video diffusion model to produce camera-controllable 360-degree video from a variable number of unordered perspective images using persistent 3D conditioning.",
+   "why": "It offers an advanced approach for synthesizing immersive 3D scene data from sparse inputs.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 32,
+   "covered": 1
+  },
+  {
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI Blog",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "why": "",
+   "depth": "",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+   "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "source": "NVIDIA Developer",
+   "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+   "why": "",
+   "depth": "",
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+   "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+   "source": "MarkTechPost",
+   "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The ",
+   "why": "",
+   "depth": "",
+   "hours": 25,
+   "covered": 1
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 27,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Micron revenue quadruples on AI demand despite stock drop",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "source": "CNBC Tech",
+   "summary": "Micron is experiencing a growth surge driven by high AI demand and price hikes for memory, resulting in revenue more than quadrupling despite its stock dropping.",
+   "why": "Hardware pricing directly affects the infrastructure costs of scaling computer vision and autonomous driving systems.",
+   "depth": "skim",
+   "hours": 17,
+   "covered": 1
+  },
+  {
+   "title": "Meta Louisiana data center tests new congressional permitting law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "source": "The Verge AI",
+   "summary": "Entergy wants to build seven gas-fired power plants to power Meta's data center in Louisiana, raising local electricity bills and testing a new permitting law after approval by the LPSC.",
+   "why": "Energy infrastructure bottlenecks and power costs directly constrain massive AI data center scaling.",
+   "depth": "read",
+   "hours": 25,
+   "covered": 1
+  },
+  {
+   "title": "Commerce Secretary faces skeptical senators over smuggled Nvidia chips",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "source": "The Verge AI",
+   "summary": "Commerce Secretary Howard Lutnick faced a skeptical bipartisan panel of senators questioning his fitness for the job over the suspected smuggling of advanced Nvidia chips into China.",
+   "why": "Geopolitical trade restrictions and hardware export controls directly dictate hardware availability.",
+   "depth": "read",
+   "hours": 29,
+   "covered": 1
+  },
+  {
+   "title": "Security experts and Nvidia oppose proposed AI chip kill switch",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "source": "Wired AI",
+   "summary": "The US government is considering a mandate to brick AI chips crossing into blacklisted territories, drawing strong opposition from Nvidia and security experts.",
+   "why": "Hardware-level restrictions impact global supply chains and edge deployment security frameworks.",
+   "depth": "read",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "FTC and DOJ mandate antitrust reviews for reverse acquihires",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge AI",
+   "summary": "The Federal Trade Commission and the Department of Justice issued a policy statement declaring that reverse acquihires, where tech giants acquire talent and technology from startups, must go through antitrust review.",
+   "why": "This regulatory shift impacts how large AI companies acquire external talent and technology.",
+   "depth": "skim",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Wall Street bets on acceleration despite Anthropic pacing calls",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch AI",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the development pace of powerful AI models.",
+   "why": "Market financial pressures often conflict directly with safe development practices for foundational models.",
+   "depth": "skim",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Anthropic closes above $2 trillion market cap following IPO",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "source": "CNBC Tech",
+   "summary": "Anthropic shares soared 12% to close above a $2 trillion market cap for the first time following a record IPO in November.",
+   "why": "Massive public valuations set financial precedents for the entire generative AI market segment.",
+   "depth": "skim",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "Startups announce major pre-holiday funding rounds with four billion-dollar deals",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+   "source": "Crunchbase News",
+   "summary": "Startups rushed to announce pre-holiday funding rounds, capped by four companies securing rounds of $1 billion or more led by Databricks and Ramp.",
+   "why": "It highlights current massive capital inflows across the broader AI and tech startup ecosystem.",
+   "depth": "skim",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Permanent Capital Ventures shares methods for vetting AI startup revenue",
+   "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+   "source": "Crunchbase News",
+   "summary": "Permanent Capital Ventures discussed how they sell to large companies, gauge whether AI startup revenue will last, and why they sometimes pass on soaring sales.",
+   "why": "Understanding investor metrics helps you evaluate the financial durability of B2B AI vendors.",
+   "depth": "read",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI hires to shape retail investor strategy ahead of IPO",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "source": "CNBC Tech",
+   "summary": "OpenAI posted a job for a person reporting to the head of investor relations to shape how retail investors understand OpenAI's business and long-term strategy ahead of an expected IPO.",
+   "why": "Market valuation strategies for major industry leaders dictate broader AI economic trends.",
+   "depth": "skim",
+   "hours": 31,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "# DeepSeek-V4.1-Flash-1214 ## Introduction **DeepSeek-V4.1-Flash-1214** is an upgraded release building on **DeepSeek-V4.1-Flash** and **DeepSeek-V4.1-Flash-1017**, systematically addressing key limitations from earlier ",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "# Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total para",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "source": "Hugging Face",
+   "summary": "ACE Music V1 Flash Loop Is All You Need for SOTA Music Generation **ACE Music v1 Flash** is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast in",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
+   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "source": "Hugging Face",
+   "summary": "# Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally Atomic Dynamic GGUFs of Qwen4-35B-A3B Uncensored. Choose the original 1.8 release or v6 with a separate Repair LoRA. Across 2,400 paired runs, v6 with Repair ",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+   "title": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "# Read our How to Run Qwen4-35B-A3B Guide! Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference. Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. Unsloth Desktop automates this, enabling 3-bit G",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  }
+ ]
+}

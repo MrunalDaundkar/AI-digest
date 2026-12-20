@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T02:48+00:00",
+ "technical": [
+  {
+   "title": "ARC-AGI-3D Benchmarks Vision-Based Task Execution in Simulated 3D Environments",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "source": "HF Daily Papers",
+   "summary": "Researchers introduce ARC-AGI-3D, a physics-based benchmark featuring 12 scenes, 5 domains, and 48 tasks. It tests agent rule discovery, planning, memory, and emergencies through visual interaction under high-level and native control tracks.",
+   "why": "This benchmark helps you evaluate your visual agents on 3D task execution and planning.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Surround Generates Camera-Controllable 360 Video From Sparse Perspective Images",
+   "url": "https://huggingface.co/papers/2612.22924",
+   "source": "HF Daily Papers",
+   "summary": "Surround fine-tunes a pretrained video diffusion model with minimal changes to generate camera-controllable 360-degree video from a variable number of unordered perspective images, bypassing the limits of narrow fields of view.",
+   "why": "It gives you a new method to handle surround-view generation from sparse camera inputs.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Flint Benchmark Evaluates Embodied Fluid Intelligence in 3D Environments",
+   "url": "https://huggingface.co/papers/2612.29393",
+   "source": "HF Daily Papers",
+   "summary": "Flint is a new benchmark featuring 283 physical puzzles staged in immersive environments. It tests an agent's ability to visually infer objectives from a first-person perspective and manipulate physical mechanisms.",
+   "why": "It provides a rigorous way to measure first-person computer vision and embodied reasoning capabilities.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 55,
+   "covered": 1
+  },
+  {
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI Blog",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "why": "",
+   "depth": "",
+   "hours": 35,
+   "covered": 1
+  },
+  {
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+   "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "source": "NVIDIA Developer",
+   "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+   "why": "",
+   "depth": "",
+   "hours": 34,
+   "covered": 1
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 51,
+   "covered": 1
+  },
+  {
+   "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+   "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+   "source": "NVIDIA Developer",
+   "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
+   "why": "",
+   "depth": "",
+   "hours": 58,
+   "covered": 1
+  },
+  {
+   "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+   "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+   "source": "NVIDIA Developer",
+   "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
+   "why": "",
+   "depth": "",
+   "hours": 59,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI Measures Human Oversight Levels in Agent-Mediated AI Research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "summary": "OpenAI measures human oversight in AI research by tracking the experimental design decisions made by Codex and evaluating how often researchers successfully identify those choices.",
+   "why": "It offers insights into tracking human control over automated agent workflows.",
+   "depth": "skim",
+   "hours": 39,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Anthropic launches $100 million program for scientists to solve biology conjectures",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "source": "Ars Technica AI",
+   "summary": "Anthropic introduced a new program offering up to $100 million for scientists to pursue biology conjectures generated by its Claude model.",
+   "why": "Grants for scientific applications show how AI labs aim to prove domain-specific utility.",
+   "depth": "read",
+   "hours": 34,
+   "covered": 2
+  },
+  {
+   "title": "Meta AI data center tests Louisiana law on power plant permitting",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "source": "The Verge AI",
+   "summary": "To power Meta's planned Louisiana data center, Entergy plans seven new gas-fired power plants, testing a new permitting law and risking higher electricity bills for local residents.",
+   "why": "Energy constraints and local infrastructure bottlenecks remain primary scaling hurdles for major AI data centers.",
+   "depth": "read",
+   "hours": 49,
+   "covered": 1
+  },
+  {
+   "title": "FTC and DOJ mandate antitrust reviews for tech reverse acquihires",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge AI",
+   "summary": "The Federal Trade Commission and the Department of Justice issued a policy statement declaring that reverse acquihires, where a company acquires both talent and technology from another startup, must go through antitrust review.",
+   "why": "This regulatory shift impacts M&A strategies for tech giants acquiring AI talent and technology.",
+   "depth": "skim",
+   "hours": 28,
+   "covered": 1
+  },
+  {
+   "title": "Micron reports surging revenue driven by AI demand and price hikes",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "source": "CNBC Tech",
+   "summary": "Micron experienced a growth surge with revenue more than quadrupling, fueled by high AI demand and memory price increases, though its stock still dropped.",
+   "why": "Hardware pricing and memory supply directly affect infrastructure costs for scaling computer vision and AI systems.",
+   "depth": "skim",
+   "hours": 40,
+   "covered": 1
+  },
+  {
+   "title": "Permanent Capital Ventures shares strategies for evaluating AI startup revenue",
+   "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+   "source": "Crunchbase News",
+   "summary": "Permanent Capital Ventures discussed how they sell to large corporations, evaluate whether AI startup revenue will last, and why they occasionally pass on soaring sales.",
+   "why": "VC evaluation metrics help engineers understand what makes enterprise AI business models viable.",
+   "depth": "read",
+   "hours": 39,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI hires to shape retail investor strategy ahead of expected IPO",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "source": "CNBC Tech",
+   "summary": "OpenAI posted a job for someone to report to the head of investor relations and shape how retail investors understand the company's business and long-term strategy ahead of an expected IPO.",
+   "why": "OpenAI's market entry shifts the commercial landscape for enterprise AI competition.",
+   "depth": "skim",
+   "hours": 55,
+   "covered": 1
+  },
+  {
+   "title": "Wall Street bets on acceleration as Anthropic targets trillion-dollar revenues",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch AI",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, contrasting with calls from the AI company, safety researchers, and lawmakers to slow down development speeds.",
+   "why": "Market expectations heavily influence the operational speed and commercialization pressure on AI labs.",
+   "depth": "read",
+   "hours": 30,
+   "covered": 1
+  },
+  {
+   "title": "Anthropic closes above a $2 trillion market cap for the first time",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "source": "CNBC Tech",
+   "summary": "Anthropic shares soared 12% to close above a $2 trillion market cap following a record November IPO that initially experienced rocky Nasdaq trading.",
+   "why": "Massive market valuations dictate industry spending power for advanced AI research and compute.",
+   "depth": "skim",
+   "hours": 29,
+   "covered": 1
+  },
+  {
+   "title": "Startups announce massive pre-holiday funding rounds led by Databricks and Ramp",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+   "source": "Crunchbase News",
+   "summary": "Startups rushed to announce funding rounds before the holidays, highlighted by four companies securing rounds of $1 billion or more.",
+   "why": "Understanding major funding rounds provides insight into current capital allocation across the AI and tech landscape.",
+   "depth": "skim",
+   "hours": 30,
+   "covered": 1
+  },
+  {
+   "title": "a16z investor Martin Casado says AI cybersecurity does not scare him",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch AI",
+   "summary": "Andreessen Horowitz star investor Martin Casado stated that despite his concerns about various AI issues, cybersecurity is not something that worries him.",
+   "why": "Venture capital perspectives on AI security risks help frame enterprise deployment readiness.",
+   "depth": "skim",
+   "hours": 27,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "Apple Introduces FLiTo for Fast High-Fidelity 3D Generation via Image Supervision",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "source": "Hugging Face",
+   "summary": "FLiTo is a fast one-step image-to-3D model taking 0.2s on B200 and 3.2s on an M5 Max MacBook. It uses novel distillation losses to generate latent tokens that decode into view-dependent 3D Gaussians and meshes.",
+   "why": "It delivers high-speed image-to-3D generation relevant to computer vision pipelines.",
+   "depth": "deep",
+   "hours": 0,
+   "covered": 1,
+   "model": "apple/FLiTo"
+  },
+  {
+   "title": "Mistral AI Introduces NemoChonk-Nano-95B-A7B-Preview Mixture-of-Experts Model",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "NemoChonk-Nano-95B-A7B-Preview matches frontier open-source performance using a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, featuring a 1M-token context window and multimodal text-image input.",
+   "why": "It provides low-cost inference and a 1M-token context window deployable on a single GPU.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Unsloth Releases Dynamic GGUFs and Engram Offloading for Qwen4-35B-A3B",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth Dynamic v3.1 GGUFs achieve superior local inference accuracy for Qwen4-35B-A3B by using Engram offloading to SSDs to reduce RAM and VRAM usage, enabling 3-bit GGUF execution on 18GB RAM.",
+   "why": "It significantly lowers hardware requirements for running large models locally.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "title": "Loyal AI Launches Loyal 6GB 27B Ternary Model for Local AI Assistants",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "source": "Hugging Face",
+   "summary": "Loyal 6GB is a 27.9B parameter ternary model where almost every weight is stored as -1, 0, or +1. The entire 262K-context model fits into a single 6.16 GB GGUF file for local laptop deployment.",
+   "why": "It demonstrates ultra-compact ternary weight compression for privacy-focused local assistants.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "LoyalAI/loyal-6gb"
+  },
+  {
+   "title": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "source": "Hugging Face",
+   "summary": "No model card text available.",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Lightricks/LTX-2.5"
+  },
+  {
+   "title": "DeepSeek Releases Upgraded DeepSeek-V4.1-Flash-1214 Model Addressing Earlier Limitations",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "DeepSeek-V4.1-Flash-1214 is an upgraded release that builds on previous versions to systematically address key limitations, achieving overall performance on par with open-source models several times its size.",
+   "why": "It offers an upgraded open-source model option for efficient deployments.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  }
+ ]
+}

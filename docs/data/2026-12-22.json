@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T02:28+00:00",
+ "technical": [
+  {
+   "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+   "url": "https://huggingface.co/papers/2612.30218",
+   "source": "HF Daily Papers",
+   "summary": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-sh",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 2
+  },
+  {
+   "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+   "url": "https://huggingface.co/papers/2612.22925",
+   "source": "HF Daily Papers",
+   "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstructi",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+   "url": "https://huggingface.co/papers/2612.31328",
+   "source": "HF Daily Papers",
+   "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement",
+   "url": "https://arxiv.org/abs/2612.29692",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.29692v1 Announce Type: new Abstract: Claims about generalisation rest on splitting a benchmark into familiar and novel items, and foundation models increasingly write such splits. A model-written split is itse",
+   "why": "",
+   "depth": "",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "source": "AWS Machine Learning",
+   "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judge",
+   "why": "",
+   "depth": "",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation",
+   "url": "https://arxiv.org/abs/2612.29722",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.29722v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) are typically evaluated using benchmark scores that are often interpreted as stable measures of model capability. In this work we d",
+   "why": "",
+   "depth": "",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection",
+   "url": "https://arxiv.org/abs/2612.29801",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.29801v1 Announce Type: new Abstract: Building information modeling (BIM) system users refer to building objects through viewports, whereas artificial intelligence (AI) agents operate on BIM data structures. Th",
+   "why": "",
+   "depth": "",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+   "url": "https://arxiv.org/abs/2612.29622",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.29622v1 Announce Type: new Abstract: Robotic manipulation requires accurate object localization in workcells whose part catalogues, camera configurations, and visual conditions can change. We present SAM-Found",
+   "why": "",
+   "depth": "",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI Blog",
+   "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+   "why": "",
+   "depth": "",
+   "hours": 10,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "House passes AI export control bills amid Nvidia scandal",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "source": "CNBC Tech",
+   "summary": "Lawmakers renewed a push to crack down on China's access to advanced AI chips, sending three export control bills to President Trump following an Nvidia scandal.",
+   "why": "Stricter chip export controls directly affect hardware availability and supply chain dynamics for AI infrastructure.",
+   "depth": "read",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Congress passes three chip export control bills after Nvidia scandal",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge AI",
+   "summary": "The House voted 331-0 to send a package including the AI OVERWATCH Act, the MATCH Act, and another bill to President Donald Trump's desk following a security scandal at Nvidia.",
+   "why": "Legislative crackdowns on hardware trade alter the global market and deployment strategies for high-performance computing.",
+   "depth": "read",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "Amazon partners with Instinct and ends ban on outside agents",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "source": "CNBC Tech",
+   "summary": "Amazon reversed its block on external AI agents by teaming up with Instinct for agentic commerce, though users still need Alexa to check out.",
+   "why": "This shift in platform strategy impacts how third-party AI agents integrate with major retail ecosystems.",
+   "depth": "skim",
+   "hours": 2,
+   "covered": 1
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch AI",
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom",
+   "why": "",
+   "depth": "",
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch AI",
+   "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+   "source": "CNBC Tech",
+   "summary": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "Instinct becomes first approved third-party AI agent on Amazon",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge AI",
+   "summary": "Instinct forged a partnership with Amazon allowing its AI agent to include Amazon listings in recommendations, making it the first approved third-party assistant after Amazon blocked rivals like Meta's Muse.",
+   "why": "Market access deals for AI agents signal new commercial pathways for software interacting with retail platforms.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "source": "The Verge AI",
+   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, ",
+   "why": "",
+   "depth": "",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "source": "Ars Technica AI",
+   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+   "why": "",
+   "depth": "",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "Why People Hate Data Centers This Time Around",
+   "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+   "source": "Wired AI",
+   "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "# Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total para",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "# DeepSeek-V4.1-Flash-1214 ## Introduction **DeepSeek-V4.1-Flash-1214** is an upgraded release building on **DeepSeek-V4.1-Flash** and **DeepSeek-V4.1-Flash-1017**, systematically addressing key limitations from earlier ",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "source": "Hugging Face",
+   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "source": "Hugging Face",
+   "summary": "# Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of oth",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
+   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "source": "Hugging Face",
+   "summary": "# Nemotron-Labs Cascade-3-30B-A3B Blog · Introduction · Benchmark Results · Quick Start ## Introduction We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that d",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  }
+ ]
+}

@@ -1,127 +1,147 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23T00:52+00:00",
+ "generated": "2026-12-23T09:21+00:00",
  "technical": [
   {
-   "title": "FoRC framework proposes foveated radar-camera fusion for long-range object detection.",
-   "url": "https://arxiv.org/abs/2612.31747",
-   "source": "arXiv cs.CV",
-   "summary": "Perception for autonomous highway driving degrades at long ranges. The proposed FoRC framework applies saliency-based image foveation to magnify distant objects while associating sparse radar geometric and motion cues in perspective space.",
-   "why": "It matters because it improves perception reliability for distant objects and sparse radar returns in autonomous driving.",
-   "depth": "deep",
-   "hours": 20,
-   "covered": 1
-  },
-  {
-   "title": "PART++ introduces a physics-aware spatiotemporal radar transformer for moving-object detection.",
-   "url": "https://arxiv.org/abs/2612.31450",
-   "source": "arXiv cs.CV",
-   "summary": "Incomplete annotations and sparse radar data hinder moving-object detection. PART++ is a fully sparse radar-only model that estimates object existence, surface points, and ground-plane velocity using Doppler consistency and radar cross-section guidance.",
-   "why": "It matters by providing a robust radar-only architecture for tracking rare moving objects despite sparse returns.",
-   "depth": "deep",
-   "hours": 20,
-   "covered": 1
-  },
-  {
-   "title": "Researchers study compositional instability and attribute-object correspondence in diffusion transformers.",
-   "url": "https://arxiv.org/abs/2612.31664",
-   "source": "arXiv cs.CV",
-   "summary": "Modern text-to-image models struggle with simple compositions where objects must realize specific attributes. Researchers study how these failures emerge internally in multimodal diffusion transformers using a controlled compositional benchmark.",
-   "why": "It matters by revealing how generation failures develop internally across denoising steps rather than only evaluating final images.",
-   "depth": "read",
-   "hours": 20,
-   "covered": 1
-  },
-  {
-   "title": "Empirical tests compare Vision-Language-Action navigation models against traditional modular stacks.",
-   "url": "https://arxiv.org/abs/2612.31680",
-   "source": "arXiv cs.RO",
-   "summary": "Vision-Language-Action models guide robots directly from RGB inputs without prebuilt maps. Researchers evaluate zero-shot NVIDIA Alpamayo 2 Edge, a shielded variant, and a ROS 2 Nav2 modular stack for indoor navigation.",
-   "why": "It matters because it provides realistic closed-loop performance comparisons between foundation VLA navigation and conventional robotics pipelines.",
-   "depth": "read",
-   "hours": 20,
-   "covered": 1
-  },
-  {
-   "title": "EDT-Bench evaluates embodied drone tracking in complex wild environments.",
-   "url": "https://arxiv.org/abs/2612.31889",
-   "source": "arXiv cs.RO",
-   "summary": "Embodied drone tracking requires following targets while managing viewpoints and obstacles. The new EDT-Bench benchmark covers substantial target elevation changes and complex occlusions across 96 UnrealZoo scenes.",
-   "why": "It matters because it benchmarks perception-control coupling for autonomous drones under interrupted visibility.",
-   "depth": "read",
-   "hours": 20,
-   "covered": 1
-  },
-  {
-   "title": "EvoDex framework uses self-evolving agents to unlock complex dexterous manipulation.",
-   "url": "https://arxiv.org/abs/2612.32395",
-   "source": "arXiv cs.RO",
-   "summary": "Complex dexterous manipulation remains challenging due to intricate contact dynamics. EvoDex integrates within-task contact-grounded reasoning and physics-guided action imagination with across-task capability evolution to accumulate physical skills.",
-   "why": "It matters by offering an autonomous exploration approach to overcome multi-finger coordination bottlenecks in robotic manipulation.",
-   "depth": "read",
-   "hours": 20,
-   "covered": 1
-  },
-  {
-   "title": "Carrying state across steps improves looped diffusion language models.",
-   "url": "https://huggingface.co/papers/2612.24815",
+   "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+   "url": "https://huggingface.co/papers/2612.30616",
    "source": "HF Daily Papers",
-   "summary": "Looped diffusion language models iterate over denoising steps and loop layers, but discard hidden states at masked positions. Passing these carried states forward relieves bottlenecks to improve quality.",
-   "why": "It matters by optimizing the internal state passing mechanism to enhance generation quality in diffusion language models.",
-   "depth": "skim",
+   "summary": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown r",
+   "why": "",
+   "depth": "",
    "hours": 12,
    "covered": 1
   },
   {
-   "title": "Google DeepMind introduces built-in security oversight for AI agents.",
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "url": "https://huggingface.co/papers/2612.31345",
+   "source": "HF Daily Papers",
+   "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, w",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.37516",
+   "source": "HF Daily Papers",
+   "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare model",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching",
+   "url": "https://arxiv.org/abs/2612.36254",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.36254v1 Announce Type: new Abstract: Omnidirectional stereo matching provides full-surround 360-degree depth perception, which is essential for autonomous driving, robotics, and drone navigation. Existing meth",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?",
+   "url": "https://arxiv.org/abs/2612.36406",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.36406v1 Announce Type: new Abstract: How close are general vision-language models (VLMs) to supporting the long-horizon mobility needed for autonomous parcel delivery and campus patrol? We introduce RoamBench,",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN",
+   "url": "https://arxiv.org/abs/2612.36200",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.36200v1 Announce Type: new Abstract: Explicit local 3D geometry helps aerial vision-language models judge nearby obstacle clearance, yet training with reliable local cues can reduce the risk predictor's sensit",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Bringing real-time security oversight to AI agents",
    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
    "source": "Google DeepMind",
-   "summary": "An early assessment evaluates Google DeepMind’s built-in security oversight agent designed to bring real-time monitoring to AI agents.",
-   "why": "It matters because agent safety oversight is critical for deploying autonomous systems safely in production environments.",
-   "depth": "skim",
-   "hours": 11,
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "why": "",
+   "depth": "",
+   "hours": 19,
    "covered": 1
   },
   {
-   "title": "Agentic control of Microduck is demonstrated in Isaac Sim and Jetson Orin Nano.",
-   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "source": "Hugging Face Blog",
-   "summary": "No abstract text provided, but the title references agentic control of Microduck using Isaac Sim and Jetson Orin Nano.",
-   "why": "It matters for roboticists implementing edge-based agentic perception and control loops.",
-   "depth": "skim",
-   "hours": 32,
+   "title": "The Pygmalion Problem in Video Generation Models",
+   "url": "https://arxiv.org/abs/2612.35704",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.35704v1 Announce Type: new Abstract: Video generation models used as world models for driving and robotics must determine which visible entities can move. They exhibit the Pygmalion problem, confusing a symbol",
+   "why": "",
+   "depth": "",
+   "hours": 4,
    "covered": 1
   },
   {
-   "title": "Amazon Bedrock AgentCore enables calibration of LLM judges with human experts.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-   "source": "AWS Machine Learning",
-   "summary": "Align LLM-as-a-judge evaluators with human expert ratings using dataset generation in Amazon Bedrock AgentCore by building calibration sets from stored sessions and versioning the reference standards.",
-   "why": "It matters because systematic judge calibration ensures reliable automated evaluations as agent architectures change.",
-   "depth": "read",
-   "hours": 28,
+   "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+   "url": "https://arxiv.org/abs/2612.35592",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.35592v1 Announce Type: new Abstract: We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
+   "url": "https://arxiv.org/abs/2612.35640",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.35640v1 Announce Type: new Abstract: Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to r",
+   "why": "",
+   "depth": "",
+   "hours": 4,
    "covered": 1
   }
  ],
  "business": [
   {
-   "title": "AI agent Instinct partners with Amazon for listings",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "source": "TechCrunch AI",
-   "summary": "Instinct has teamed up with Amazon to become the first third-party personal AI assistant with approved shopping integration, allowing product recommendations from Amazon listings while keeping Alexa for checkouts.",
-   "why": "This marks a major milestone for agentic commerce and API access in consumer AI assistants.",
-   "depth": "read",
-   "hours": 34,
+   "title": "Nvidia's $70 billion investment spree in 2026 deepens AI reliance",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC Tech",
+   "summary": "Chip giant Nvidia has engaged in a $70 billion investment spree in 2026, earning it the nickname the \"central bank of AI\" and deepening AI companies' reliance on the chipmaker.",
+   "why": "It shapes the hardware market and supply chains that underpin the entire AI industry.",
+   "depth": "skim",
+   "hours": 1,
    "covered": 1
   },
   {
-   "title": "Instinct secures first approved Amazon shopping integration",
+   "title": "Earendil raises $25 million and launches Pi Roam operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch AI",
+   "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "why": "It introduces new open-source agentic tools relevant to autonomous systems engineering.",
+   "depth": "skim",
+   "hours": 40,
+   "covered": 1
+  },
+  {
+   "title": "Amazon teams up with AI agent Instinct for commerce",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch AI",
+   "summary": "Amazon and Instinct teamed up on agentic commerce, allowing Instinct's AI agent to browse Amazon while requiring users to use Alexa to check out.",
+   "why": "It demonstrates how major platforms are strategically integrating third-party AI agents into existing ecosystems.",
+   "depth": "skim",
+   "hours": 42,
+   "covered": 1
+  },
+  {
+   "title": "Instinct secures approved Amazon shopping integration for AI agent",
    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
    "source": "The Verge AI",
-   "summary": "Instinct secured a partnership allowing its AI agent to include Amazon listings in recommendations, making it the first approved third-party personal assistant to integrate Amazon shopping after blocks on competitors like Meta's Muse.",
-   "why": "It highlights shifting platform strategies regarding third-party agentic access to massive e-commerce catalogs.",
-   "depth": "read",
-   "hours": 35,
+   "summary": "Instinct became the first third-party personal AI assistant to offer an approved Amazon shopping integration, allowing its agent to include Amazon listings in product recommendations after Amazon blocked other agents.",
+   "why": "It shows shifting industry access and partnership strategies for autonomous shopping agents.",
+   "depth": "skim",
+   "hours": 43,
    "covered": 1
   },
   {
@@ -131,7 +151,17 @@
    "summary": "What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past mont",
    "why": "",
    "depth": "",
-   "hours": 13,
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "SAP acquires Pigment for $3 billion to catch up in AI",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "source": "CNBC Tech",
+   "summary": "SAP is spending $3 billion to acquire Pigment, opening its wallet in an attempt to play a bigger role in AI after previously spending tens of billions on its cloud portfolio.",
+   "why": "It highlights major enterprise software consolidation and spending strategies in the AI sector.",
+   "depth": "skim",
+   "hours": 17,
    "covered": 1
   },
   {
@@ -141,27 +171,7 @@
    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "why": "",
    "depth": "",
-   "hours": 1,
-   "covered": 1
-  },
-  {
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "source": "CNBC Tech",
-   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-   "why": "",
-   "depth": "",
-   "hours": 2,
-   "covered": 1
-  },
-  {
-   "title": "Earendil raises $25 million and launches Pi Roam",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "source": "TechCrunch AI",
-   "summary": "Earendil, the makers of coding harness Pi, has successfully raised $25 million in seed funding alongside the launch of its open source agentic operating system, Pi Roam.",
-   "why": "New funding rounds and open-source operating systems shape the ecosystem for building autonomous AI agents.",
-   "depth": "skim",
-   "hours": 32,
+   "hours": 9,
    "covered": 1
   },
   {
@@ -171,7 +181,7 @@
    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom",
    "why": "",
    "depth": "",
-   "hours": 32,
+   "hours": 41,
    "covered": 1
   },
   {
@@ -181,7 +191,7 @@
    "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, ",
    "why": "",
    "depth": "",
-   "hours": 37,
+   "hours": 45,
    "covered": 1
   },
   {
@@ -191,86 +201,76 @@
    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
    "why": "",
    "depth": "",
-   "hours": 15,
-   "covered": 1
-  },
-  {
-   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-   "source": "Ars Technica AI",
-   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-   "why": "",
-   "depth": "",
-   "hours": 37,
+   "hours": 23,
    "covered": 1
   }
  ],
  "models": [
   {
-   "title": "Apple Researchers Introduce FLiTo Fast 3D Generation Model",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "source": "Hugging Face",
-   "summary": "FLiTo is a fast one-step image-to-3D model taking 0.2s on B200 and 3.2s on M5 Max, generating latent tokens that decode into 3D Gaussians and meshes.",
-   "why": "It enables rapid high-fidelity 3D generation from single images.",
-   "depth": "read",
-   "hours": 0,
-   "covered": 1,
-   "model": "apple/FLiTo"
-  },
-  {
-   "title": "NVIDIA Introduces Cascade-3-30B-A3B Mixture-of-Experts Model",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "source": "Hugging Face",
-   "summary": "Nemotron-Labs Cascade-3 is a 30B MoE model with 3B activated parameters delivering best-in-class agentic coding capabilities, trained using Cascade RL and MOPD.",
-   "why": "It advances open-weight agentic coding and terminal use tasks.",
-   "depth": "read",
-   "hours": 0,
-   "covered": 1,
-   "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-  },
-  {
-   "title": "Mistral Releases NemoChonk-Nano-95B-A7B-Preview Mixture-of-Experts Model",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "source": "Hugging Face",
-   "summary": "Mistral 5 Nano Preview matches open-source frontier performance with 95.2B total and 6.7B active parameters, serving on a single H100 or H200 GPU with a 1M-token context window.",
-   "why": "It provides high-volume frontier intelligence with low inference costs.",
-   "depth": "skim",
+   "summary": "# Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total para",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
-   "title": "Meta Launches Muse-Glimmer-1.5-30B Causal Language Model",
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "source": "Hugging Face",
-   "summary": "Muse Glimmer 1.5 is a 30B causal language model with a dedicated perception encoder, built for efficient local deployment and agentic workflows.",
-   "why": "It offers local perception and agentic capabilities for engineers.",
-   "depth": "skim",
+   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "meta-models/Muse-Glimmer-1.5-30B"
   },
   {
-   "title": "Mistral Unveils NemoChonk-Flash-422B-A24B-Preview Model",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "# DeepSeek-V4.1-Flash-1214 ## Introduction **DeepSeek-V4.1-Flash-1214** is an upgraded release building on **DeepSeek-V4.1-Flash** and **DeepSeek-V4.1-Flash-1017**, systematically addressing key limitations from earlier ",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "source": "Hugging Face",
+   "summary": "# Nemotron-Labs Cascade-3-30B-A3B Blog · Introduction · Benchmark Results · Quick Start ## Introduction We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that d",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  },
+  {
+   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "source": "Hugging Face",
-   "summary": "Mistral 5 Flash Preview balances frontier intelligence, speed, and cost with 422.1B total and 24.1B active parameters, emphasizing agentic and coding workloads.",
-   "why": "It offers long-horizon multi-step tool use for production workloads.",
-   "depth": "skim",
+   "summary": "# Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of oth",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
-  },
-  {
-   "title": "LoyalAI Releases Loyal 6GB Ternary Model",
-   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-   "source": "Hugging Face",
-   "summary": "Loyal 6GB is a 27B ternary model storing weights as -1, 0, or +1, compressing the entire model into a 6.16 GB GGUF for local personal assistants.",
-   "why": "It allows complex personal AI assistants to run locally on standard laptops.",
-   "depth": "skim",
-   "hours": 0,
-   "covered": 1,
-   "model": "LoyalAI/loyal-6gb"
   }
  ]
 }

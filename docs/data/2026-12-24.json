@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T01:00+00:00",
+ "technical": [
+  {
+   "title": "Geo-Omni Improves Omnidirectional Stereo Matching for Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.36254",
+   "source": "arXiv cs.CV",
+   "summary": "Geo-Omni introduces a Multi-Level Global Context-Awareness module to aggregate long-range, geometrically consistent context, addressing wide-baseline occlusions and ambiguities in 360-degree depth perception for autonomous driving and robotics.",
+   "why": "",
+   "depth": "read",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "RoamBench Evaluates Vision-Language Models in Long-Horizon Mobility",
+   "url": "https://arxiv.org/abs/2612.36406",
+   "source": "arXiv cs.RO",
+   "summary": "RoamBench is a closed-loop benchmark with 90 real-world scenes using 3D Gaussian Splatting to test general vision-language models on long-horizon mobility tasks like parcel delivery and campus patrol.",
+   "why": "",
+   "depth": "skim",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "OmniSyntax Represents Multimodal Inputs as Executable Programs",
+   "url": "https://huggingface.co/papers/2612.15424",
+   "source": "HF Daily Papers",
+   "summary": "OmniSyntax is a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A reconstructor agent writes programs to reconstruct inputs, while a solver agent reads programs from multiple modalities to answer questions or control robots.",
+   "why": "It offers a novel training-free approach to handle multiple modalities using code as a unified representation.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "VoxWM Introduces a Self-Evolving Voxel World Model",
+   "url": "https://huggingface.co/papers/2612.37697",
+   "source": "HF Daily Papers",
+   "summary": "VoxWM is a decoupled paradigm for interactive world models that uses an unbounded, explicit Global Voxel Map as the sole state interface. Independent neural operators handle spatial expansion and autonomous dynamics via discrete voxel reads and writes.",
+   "why": "",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "SkyWard Predicts Visual Lookahead Risk for UAV Navigation",
+   "url": "https://arxiv.org/abs/2612.36200",
+   "source": "arXiv cs.CV",
+   "summary": "SkyWard is a single-pass, multi-head policy for outdoor UAV Vision-Language Navigation that predicts 20-meter lookahead risk along future paths and uses visual risk to gate rerouting when local geometry fails.",
+   "why": "",
+   "depth": "read",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "Video Generation Models Exhibit the Pygmalion Problem",
+   "url": "https://arxiv.org/abs/2612.35704",
+   "source": "arXiv cs.CV",
+   "summary": "Video models used as world models for driving and robotics confuse symbols with referents, animating depictions like posters and statues nearly as often as real subjects, as demonstrated by the DualRep-Bench benchmark.",
+   "why": "",
+   "depth": "read",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "Scaling Reinforcement Learning in World Models for Embodied Agents",
+   "url": "https://arxiv.org/abs/2612.35592",
+   "source": "arXiv cs.RO",
+   "summary": "Researchers scale reinforcement learning in a unified multimodal world model fine-tuned on human videos and robot trajectories, using an agent-driven task construction pipeline to improve generalization on novel tasks.",
+   "why": "",
+   "depth": "read",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "Reactive Control Architecture Bridges VLM Planners and Execution",
+   "url": "https://arxiv.org/abs/2612.35640",
+   "source": "arXiv cs.RO",
+   "summary": "To fix the planning-execution gap in discrete vision-language navigation, a hierarchical architecture inserts a low-level reactive controller between a VLM planner and the simulator to handle sudden obstacles.",
+   "why": "",
+   "depth": "read",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "Agentic Control of Microduck in Isaac Sim and Jetson",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face Blog",
+   "summary": "Demonstration of prompt-to-action agentic control applied to Microduck simulation environments and hardware.",
+   "why": "",
+   "depth": "skim",
+   "hours": 56,
+   "covered": 1
+  },
+  {
+   "title": "Scaling Laws for Neural PDE Surrogates Show Width Plateaus",
+   "url": "https://huggingface.co/papers/2612.25545",
+   "source": "HF Daily Papers",
+   "summary": "Testing Chinchilla-optimal scaling rules on boundary-driven PDEs, researchers find that parameters added by width stop helping early near 38M parameters, challenging standard token-to-parameter scaling assumptions in physics surrogates.",
+   "why": "",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Nvidia planned a $70 billion investment spree in 2026.",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC Tech",
+   "summary": "Nvidia's $70 billion investment spree in 2026 further deepens the reliance of AI companies on the chipmaker, earning it the nickname the central bank of AI.",
+   "why": "It highlights industry dependence on major hardware suppliers.",
+   "depth": "skim",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "SAP acquires Pigment for an estimated $3 billion.",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "source": "CNBC Tech",
+   "summary": "SAP is opening its wallet to spend an estimated $3 billion on Pigment in an attempt to catch up in the AI space after building its cloud portfolio.",
+   "why": "It shows major enterprise software players making massive financial moves to buy AI capabilities.",
+   "depth": "skim",
+   "hours": 32,
+   "covered": 1
+  },
+  {
+   "title": "AI startups dominated venture funding and exits in 2026.",
+   "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+   "source": "Crunchbase News",
+   "summary": "In 2026, AI startups continued to dominate venture funding, with the trend extending months where they raised more money than all other startups combined.",
+   "why": "It tracks overall venture capital allocation trends across the AI industry market.",
+   "depth": "skim",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
+   "url": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
+   "source": "Crunchbase News",
+   "summary": "What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past mont",
+   "why": "",
+   "depth": "",
+   "hours": 37,
+   "covered": 1
+  },
+  {
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "source": "CNBC Tech",
+   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "See the data behind our investigation of deaths at the border",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "source": "MIT Technology Review AI",
+   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data",
+   "why": "",
+   "depth": "",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Technology Review AI",
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had ",
+   "why": "",
+   "depth": "",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "source": "TechCrunch AI",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "why": "",
+   "depth": "",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch AI",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
+   "why": "",
+   "depth": "",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls.",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch AI",
+   "summary": "Cloudflare reported a 3,000% jump in cyberattack response calls in December as AI hacking tools allowed attackers and nation-states to accelerate campaigns.",
+   "why": "It reflects the rising security risks and market impact of adversarial AI deployment.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "NVIDIA Introduces Nemotron-Labs Cascade-3-30B-A3B Mixture-of-Experts Model",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "source": "Hugging Face",
+   "summary": "Cascade-3 is an open 30B MoE model with 3B activated parameters delivering best-in-class agentic coding capabilities, trained using Cascade RL and multi-domain on-policy distillation.",
+   "why": "It delivers top-tier agentic coding capabilities from a 3B active parameter footprint.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  },
+  {
+   "title": "Apple Proposes FLiTo for Fast High-Fidelity 3D Generation",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "source": "Hugging Face",
+   "summary": "FLiTo is a fast one-step image-to-3D model that takes 0.2 seconds on a B200 and generates latent tokens decoded into 3D Gaussians with view-dependent appearance and meshes.",
+   "why": "It enables rapid one-step image-to-3D generation suitable for computer vision pipelines.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "apple/FLiTo"
+  },
+  {
+   "title": "Mistral AI Releases NemoChonk-Nano-95B-A7B-Preview Mixture-of-Experts Model",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "This model matches open-source frontier performance with 95.2B total and 6.7B active parameters, a 1M-token context window, text and image multimodal input, and tunable reasoning effort.",
+   "why": "It offers frontier-class intelligence and a 1M-token context window small enough to run on a single GPU.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Mistral AI Introduces NemoChonk-Flash-422B-A24B-Preview Model",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "source": "Hugging Face",
+   "summary": "Mistral 5 Flash Preview delivers a balance of frontier intelligence, speed, and cost with 422.1B total parameters, 24.1B active parameters, a 1M-token context window, and multimodal input.",
+   "why": "It provides high-performance agentic and coding capabilities with a 1M-token context window.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
+   "title": "Meta Releases Muse-Glimmer-1.5-30B Causal Language Model",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "source": "Hugging Face",
+   "summary": "Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows, coding, and efficient local deployment.",
+   "why": "It provides a dedicated perception encoder built for agentic workflows and local deployment.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
+   "title": "DeepSeek Introduces Upgraded DeepSeek-V4.1-Flash-1214 Model Release",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "DeepSeek-V4.1-Flash-1214 systematically addresses key limitations from earlier versions, achieving overall performance on par with open-source models several times its size.",
+   "why": "It delivers competitive open-source benchmark performance with improved handling of earlier limitations.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  }
+ ]
+}

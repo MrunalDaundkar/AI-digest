@@ -1,127 +1,117 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T09:37+00:00",
+ "generated": "2026-12-24T18:03+00:00",
  "technical": [
   {
-   "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-   "url": "https://huggingface.co/papers/2612.39690",
+   "title": "GAIN-GS introduces geometry-anchored instance segmentation for Gaussian Splatting",
+   "url": "https://huggingface.co/papers/2612.33904",
    "source": "HF Daily Papers",
-   "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper pres",
-   "why": "",
-   "depth": "",
+   "summary": "GAIN-GS reformulates 3D instance segmentation as a direct, in-scene approach to better constrain occluded, partially visible, and interior Gaussians, overcoming the limits of rendering-based supervision.",
+   "why": "It improves 3D object decomposition for interactive applications using Gaussian Splatting.",
+   "depth": "read",
    "hours": 12,
    "covered": 1
   },
   {
-   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-   "url": "https://huggingface.co/papers/2612.38446",
-   "source": "HF Daily Papers",
-   "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of t",
-   "why": "",
-   "depth": "",
-   "hours": 12,
-   "covered": 2
-  },
-  {
-   "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
-   "url": "https://huggingface.co/papers/2612.39604",
-   "source": "HF Daily Papers",
-   "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynam",
-   "why": "",
-   "depth": "",
-   "hours": 12,
-   "covered": 1
-  },
-  {
-   "title": "Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting",
-   "url": "https://arxiv.org/abs/2612.38309",
-   "source": "arXiv cs.CV",
-   "summary": "arXiv:2612.38309v1 Announce Type: new Abstract: Surgical instruments frequently obstruct the endoscopic field of view, impairing visualization and increasing procedural risk. Joint image and depth inpainting can support ",
-   "why": "",
-   "depth": "",
-   "hours": 5,
-   "covered": 1
-  },
-  {
-   "title": "ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation",
-   "url": "https://arxiv.org/abs/2612.38133",
-   "source": "arXiv cs.RO",
-   "summary": "arXiv:2612.38133v1 Announce Type: new Abstract: A streaming vision-language navigation policy can meet its average decision budget yet stall whenever it reconstructs bounded context. ResetGuard's Exact lifecycle reuses v",
-   "why": "",
-   "depth": "",
-   "hours": 5,
-   "covered": 1
-  },
-  {
-   "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
-   "url": "https://tldr.tech/ai/2026-12-23",
-   "source": "TLDR AI",
-   "summary": "",
-   "why": "",
-   "depth": "",
-   "hours": 34,
-   "covered": 1
-  },
-  {
-   "title": "PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
-   "url": "https://arxiv.org/abs/2612.37847",
-   "source": "arXiv cs.CV",
-   "summary": "arXiv:2612.37847v1 Announce Type: new Abstract: Generating explorable photorealistic worlds that faithfully follow text instructions while remaining consistent over long camera trajectories is essential for interactive w",
-   "why": "",
-   "depth": "",
-   "hours": 5,
-   "covered": 1
-  },
-  {
-   "title": "Anytime Non-Line-of-Sight Radar Imaging with Complex-Valued Selective State-Space Models",
-   "url": "https://arxiv.org/abs/2612.37912",
-   "source": "arXiv cs.CV",
-   "summary": "arXiv:2612.37912v1 Announce Type: new Abstract: Radar penetrates optically opaque materials, making it attractive for through-obstruction perception in time-critical settings. But radar resolution scales with aperture, s",
-   "why": "",
-   "depth": "",
-   "hours": 5,
-   "covered": 1
-  },
-  {
-   "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
-   "url": "https://arxiv.org/abs/2612.37792",
-   "source": "arXiv cs.RO",
-   "summary": "arXiv:2612.37792v1 Announce Type: new Abstract: Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether",
-   "why": "",
-   "depth": "",
-   "hours": 5,
-   "covered": 1
-  },
-  {
-   "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+   "title": "Multimodal context framework enhances safe and adaptive autonomous decision-making",
    "url": "https://arxiv.org/abs/2612.37891",
    "source": "arXiv cs.RO",
-   "summary": "arXiv:2612.37891v1 Announce Type: new Abstract: We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state r",
-   "why": "",
-   "depth": "",
-   "hours": 5,
+   "summary": "This method extends proximal policy optimization by integrating physical variables with inferred human cognitive-affective context from multimodal signals, embedding risk sensitivity into policy and value functions.",
+   "why": "It enables safer and more adaptive decision-making for autonomous systems under uncertainty.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "Microsoft releases Agensh 1.5 multi-agent coding harness",
+   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+   "source": "MarkTechPost",
+   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness where 16 Claude agents achieved 75.7% on hard ProgramBench tasks, outperforming a single agent at a lower cost.",
+   "why": "It demonstrates a cost-effective multi-agent approach for complex coding tasks.",
+   "depth": "skim",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Tracking-guided framework reconstructs occluded 3D surgical scenes online",
+   "url": "https://arxiv.org/abs/2612.38309",
+   "source": "arXiv cs.CV",
+   "summary": "A new online framework combines depth estimation, instrument segmentation, and parallel inpainting pathways with a segmentation-prior embedded motion tracking module to reconstruct obstructed surgical scenes.",
+   "why": "This advances real-time computer vision and safety for robotic surgical environments.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "ResetGuard prepares context resets for on-device streaming vision-language navigation",
+   "url": "https://arxiv.org/abs/2612.38133",
+   "source": "arXiv cs.RO",
+   "summary": "ResetGuard reuses visual features by observation identity and prepares deterministic reset prefixes in isolated key-value states to prevent execution stalls during streaming navigation on devices like the Jetson AGX Orin.",
+   "why": "It enables smoother, stall-free on-device vision-language navigation.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "PAVE enables prompt-aligned video exploration via world models",
+   "url": "https://arxiv.org/abs/2612.37847",
+   "source": "arXiv cs.CV",
+   "summary": "PAVE formulates multi-segment text-guided world generation using a training-free inpainting-to-video world model to maintain appearance consistency over long camera trajectories.",
+   "why": "It offers a solution for generating explorable and temporally consistent photorealistic virtual worlds.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "State-space models enable anytime non-line-of-sight radar imaging",
+   "url": "https://arxiv.org/abs/2612.37912",
+   "source": "arXiv cs.CV",
+   "summary": "By leveraging a state-space model to process per-frame radar measurements sequentially, this approach recasts non-line-of-sight imaging as an anytime task that emits surface estimates as data arrives.",
+   "why": "It removes the need for large apertures or long offline optimization in through-obstruction perception.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "NavInOne unifies joint capabilities for sequential multi-object navigation",
+   "url": "https://arxiv.org/abs/2612.37792",
+   "source": "arXiv cs.RO",
+   "summary": "NavInOne is an agentic navigation framework that uses a single multimodal model for action selection, spatial understanding, goal organization, and completion assessment across sequential object searches.",
+   "why": "It improves embodied AI navigation by sharing persistent spatial memory and context across tasks.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "Session Master Kit maintains autonomous LLM loops across sessions",
+   "url": "https://huggingface.co/papers/2612.39690",
+   "source": "HF Daily Papers",
+   "summary": "Session Master Kit is an open-source coordination kit that keeps coding agents running across multiple sessions by using persistent ledgers, handover notes, and a master-worker structure.",
+   "why": "It helps you manage long-lived coding agent workflows without losing context.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "WebsiteBench evaluates AI agents rebuilding websites via browser exploration",
+   "url": "https://huggingface.co/papers/2612.39766",
+   "source": "HF Daily Papers",
+   "summary": "WebsiteBench tests AI agents on rebuilding 70 full-stack websites within 16 hours using browser exploration alone, with frontier model test pass rates ranging from 7.3% to 26.1%.",
+   "why": "It provides a rigorous benchmark for evaluating autonomous web development agents.",
+   "depth": "skim",
+   "hours": 12,
    "covered": 1
   }
  ],
  "business": [
   {
-   "title": "Nvidia invests $70 billion in 2026, deepening AI reliance",
+   "title": "Nvidia invests $70 billion, deepening AI companies' reliance",
    "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
    "source": "CNBC Tech",
-   "summary": "Chip giant Nvidia has launched a $70 billion investment spree in 2026, further cementing its nickname as the central bank of AI and deepening companies' reliance on the chipmaker.",
-   "why": "It shapes the hardware economics and financial backing underlying the entire AI industry.",
+   "summary": "Nvidia plans a $70 billion investment spree in 2026, earning the chip giant the nickname \"central bank of AI\" as it deepens AI companies' reliance on the chipmaker.",
+   "why": "This highlights massive financial consolidation in the hardware ecosystem critical for AI development.",
    "depth": "skim",
-   "hours": 25,
-   "covered": 1
-  },
-  {
-   "title": "AI startups dominated venture funding and exits in 2026",
-   "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
-   "source": "Crunchbase News",
-   "summary": "In 2026, venture funding continues to be dominated by AI startups, following a previous year where AI startups raised more money than all other startups combined during four separate months.",
-   "why": "Understanding funding trends helps gauge capital availability and market health for AI ventures.",
-   "depth": "skim",
-   "hours": 22,
+   "hours": 33,
    "covered": 1
   },
   {
@@ -131,27 +121,47 @@
    "summary": "What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past mont",
    "why": "",
    "depth": "",
-   "hours": 46,
+   "hours": 54,
    "covered": 1
   },
   {
-   "title": "SAP acquires Pigment for $3 billion to boost AI portfolio",
-   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
    "source": "CNBC Tech",
-   "summary": "SAP is opening its wallet to catch up in AI by acquiring Pigment for a price of $3 billion, following tens of billions spent on its cloud portfolio.",
-   "why": "Enterprise software consolidation heavily impacts corporate AI adoption and market strategies.",
-   "depth": "skim",
-   "hours": 41,
-   "covered": 1
-  },
-  {
-   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "source": "CNBC Tech",
-   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "why": "",
    "depth": "",
-   "hours": 13,
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "The night sky is not your server farm",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "source": "The Verge AI",
+   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l",
+   "why": "",
+   "depth": "",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch AI",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "why": "",
+   "depth": "",
+   "hours": 2,
+   "covered": 1
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch AI",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "why": "",
+   "depth": "",
+   "hours": 3,
    "covered": 1
   },
   {
@@ -161,7 +171,7 @@
    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data",
    "why": "",
    "depth": "",
-   "hours": 17,
+   "hours": 25,
    "covered": 1
   },
   {
@@ -171,106 +181,96 @@
    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had ",
    "why": "",
    "depth": "",
-   "hours": 17,
+   "hours": 25,
    "covered": 1
   },
   {
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "source": "TechCrunch AI",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "why": "",
-   "depth": "",
-   "hours": 11,
-   "covered": 1
-  },
-  {
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "source": "TechCrunch AI",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
-   "why": "",
-   "depth": "",
-   "hours": 15,
-   "covered": 1
-  },
-  {
-   "title": "Palo Alto Networks to acquire Terra Security",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "source": "TechCrunch AI",
-   "summary": "Palo Alto Networks announced it will acquire Terra Security to help organizations patch security flaws before AI attackers can exploit them.",
-   "why": "Security acquisitions highlight growing enterprise efforts to defend against AI-driven cyber threats.",
+   "title": "AI startups continue to dominate venture funding in 2026",
+   "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+   "source": "Crunchbase News",
+   "summary": "Venture funding data shows that AI startups dominated funding and exits in 2026, continuing a trend where AI startups frequently raise more money than all other startups combined.",
+   "why": "Understanding venture capital allocation patterns helps track market health and funding opportunities.",
    "depth": "skim",
-   "hours": 15,
+   "hours": 30,
+   "covered": 1
+  },
+  {
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge AI",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
+   "why": "",
+   "depth": "",
+   "hours": 0,
    "covered": 1
   }
  ],
  "models": [
   {
-   "title": "Apple Researchers Present FLiTo for Fast 3D Generation",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "source": "Hugging Face",
-   "summary": "FLiTo is a fast one-step image-to-3D model taking 0.2 seconds on B200 and 3.2 seconds on a MacBook M5 Max. It uses novel distillation losses to generate latent tokens that decode into 3D Gaussians and meshes.",
-   "why": "It offers rapid image-to-3D generation capabilities using advanced surface light field tokenization.",
-   "depth": "read",
-   "hours": 0,
-   "covered": 1,
-   "model": "apple/FLiTo"
-  },
-  {
-   "title": "Mistral Releases NemoChonk-Nano-95B-A7B-Preview Mixture-of-Experts Model",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "source": "Hugging Face",
-   "summary": "Mistral introduces NemoChonk-Nano-95B-A7B-Preview, a mixture-of-experts model featuring 95.2B total parameters and 6.7B active parameters. It delivers frontier performance, a 1M-token context window, multimodal input, and a single GPU footprint.",
-   "why": "It offers high-volume inference capabilities with a low GPU footprint and multimodal support.",
-   "depth": "skim",
+   "summary": "# Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total para",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
-   "title": "Meta Superintelligence Labs Introduces Muse-Glimmer-1.5-30B Causal Model",
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "source": "Hugging Face",
-   "summary": "Meta Superintelligence Labs releases Muse-Glimmer-1.5-30B, a 30-billion-parameter causal language model with a dedicated perception encoder. Designed for agentic workflows and coding, it emphasizes efficient local deployment.",
-   "why": "It provides a dedicated perception encoder and efficient local deployment for agentic and coding workflows.",
-   "depth": "skim",
+   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "meta-models/Muse-Glimmer-1.5-30B"
   },
   {
-   "title": "DeepSeek Launches Upgraded DeepSeek-V4.1-Flash-1214 Coding Agent Model",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "source": "Hugging Face",
-   "summary": "DeepSeek-V4.1-Flash-1214 systematically addresses key limitations from earlier versions. It achieves performance on par with open-source models several times its size, evaluated using the Claude Code harness and OSWorld V2.1 benchmarks.",
-   "why": "It provides upgraded coding-agent performance for technical evaluation tasks.",
-   "depth": "skim",
+   "summary": "# DeepSeek-V4.1-Flash-1214 ## Introduction **DeepSeek-V4.1-Flash-1214** is an upgraded release building on **DeepSeek-V4.1-Flash** and **DeepSeek-V4.1-Flash-1017**, systematically addressing key limitations from earlier ",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
-   "title": "NVIDIA Introduces Nemotron-Labs Cascade-3-30B-A3B Mixture-of-Experts Model",
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "source": "Hugging Face",
-   "summary": "NVIDIA releases Nemotron-Labs Cascade-3, a 30B Mixture-of-Experts model with 3B activated parameters delivering best-in-class agentic coding capabilities. It is trained with Cascade RL and multi-domain on-policy distillation across 1M environments.",
-   "why": "It offers specialized capabilities for agentic coding and software engineering tasks.",
-   "depth": "skim",
+   "summary": "# Nemotron-Labs Cascade-3-30B-A3B Blog · Introduction · Benchmark Results · Quick Start ## Introduction We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that d",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
    "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
-   "title": "Mistral Releases NemoChonk-Flash-422B-A24B-Preview Model for Production",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "title": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
    "source": "Hugging Face",
-   "summary": "Mistral 5 Flash Preview balances frontier intelligence, speed, and cost for production workloads. Its MoE architecture features 422.1B total parameters and 24.1B active parameters, offering strong multi-step tool use and a 1M-token context window.",
-   "why": "It brings high-speed frontier intelligence to production agentic and coding workloads.",
-   "depth": "skim",
+   "summary": "# GLM-5.4 👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform. ## Introduction GLM-5.4 is our first flagship model built on th",
+   "why": "",
+   "depth": "",
    "hours": 0,
    "covered": 1,
-   "model": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+   "model": "zai-org/GLM-5.4"
   }
  ]
 }

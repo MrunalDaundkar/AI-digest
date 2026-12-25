@@ -1,127 +1,127 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T09:40+00:00",
+ "generated": "2026-12-25T18:03+00:00",
  "technical": [
   {
-   "title": "LiZARD introduces probabilistic implicit LiDAR mapping with non-carving priors",
-   "url": "https://arxiv.org/abs/2612.39901",
-   "source": "arXiv cs.CV",
-   "summary": "LiZARD pairs a coarse non-carving unsigned distance field with a continuous local hazard field using a multi-resolution hash grid to achieve robust 3D mapping across structured and unstructured environments.",
-   "why": "It improves autonomous system mapping by accurately capturing both thin structures and solid surfaces without empty-space search bottlenecks.",
-   "depth": "read",
-   "hours": 5,
-   "covered": 1
-  },
-  {
-   "title": "DrGNN improves automotive radar perception using Doppler-routed message passing",
-   "url": "https://arxiv.org/abs/2612.40135",
-   "source": "arXiv cs.RO",
-   "summary": "DrGNN introduces a Doppler-Coherent Router and object-consistent regression to treat relative velocity as a structural cue, addressing the sparse and noisy nature of automotive radar point clouds.",
-   "why": "It enhances radar-based perception for autonomous driving systems operating in adverse visibility.",
-   "depth": "read",
-   "hours": 5,
-   "covered": 1
-  },
-  {
-   "title": "WEDex benchmarks frontier models controlling two bimanual dexterous hands",
-   "url": "https://huggingface.co/papers/2612.40532",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
    "source": "HF Daily Papers",
-   "summary": "WEDex evaluates seven frontier models controlling a bimanual robot with two five-fingered hands across 33 tasks and 4,305 trials, showing that even the best model succeeds in only 45.2% of trials.",
-   "why": "It highlights the current performance ceiling of frontier models in complex real-world robot manipulation.",
-   "depth": "read",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
+   "why": "",
+   "depth": "",
    "hours": 12,
-   "covered": 2
+   "covered": 1
   },
   {
-   "title": "Spatial Coding First Exam evaluates VLM native spatial coding in metric space",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "url": "https://huggingface.co/papers/2612.41229",
+   "source": "HF Daily Papers",
+   "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference co",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "url": "https://huggingface.co/papers/2612.41084",
+   "source": "HF Daily Papers",
+   "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these chall",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
    "url": "https://arxiv.org/abs/2612.39846",
    "source": "arXiv cs.CV",
-   "summary": "This benchmark assesses vision-language models on reconstructing real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, revealing strong performance from GPT-6.3 Astra using uncalibrated RGB images.",
-   "why": "It demonstrates how VLMs can advance metric-space spatial reasoning for autonomous driving and robotics.",
-   "depth": "read",
-   "hours": 5,
+   "summary": "arXiv:2612.39846v1 Announce Type: new Abstract: We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark as",
+   "why": "",
+   "depth": "",
+   "hours": 13,
    "covered": 1
   },
   {
-   "title": "3DGameAgentBench evaluates coding agents on changing 3D game requirements",
-   "url": "https://huggingface.co/papers/2612.41291",
-   "source": "HF Daily Papers",
-   "summary": "3DGameAgentBench tracks 65 browser-based 3D games across 529 user requests to test coding agents on dynamic requirement changes, replaying tests to find when failures occur and whether requested changes persist.",
-   "why": "It provides a robust benchmark for evaluating how coding agents handle evolving multi-turn software requirements.",
-   "depth": "skim",
-   "hours": 12,
+   "title": "LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors",
+   "url": "https://arxiv.org/abs/2612.39901",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.39901v1 Announce Type: new Abstract: Robust 3D mapping across structured and unstructured environments remains a critical bottleneck for autonomous systems, as existing LiDAR representations struggle to balanc",
+   "why": "",
+   "depth": "",
+   "hours": 13,
    "covered": 1
   },
   {
-   "title": "RSI-Galaxy unifies recursive self-improvement for general LLM agents",
-   "url": "https://huggingface.co/papers/2612.41368",
-   "source": "HF Daily Papers",
-   "summary": "RSI-Galaxy introduces a recursive self-improvement framework combining Evolve, Scale, and Internalize stages. It optimizes five selectively activated modules per task and aggregates over 1,000 Model Context Protocol services.",
-   "why": "It offers architectural insights into improving long-horizon LLM agent reliability and tool-use integration.",
-   "depth": "read",
-   "hours": 12,
+   "title": "PlanSight: Grounded Question Answering on Construction Drawing Sets",
+   "url": "https://arxiv.org/abs/2612.39969",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.39969v1 Announce Type: new Abstract: Answering questions about construction drawings often requires reading symbols, labels and connections across several sheets. Most existing benchmarks for multimodal large ",
+   "why": "",
+   "depth": "",
+   "hours": 13,
    "covered": 1
   },
   {
-   "title": "Trustworthy agentic AI framework optimizes aircraft design reliably",
+   "title": "Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft",
    "url": "https://arxiv.org/abs/2612.39850",
    "source": "arXiv cs.RO",
-   "summary": "A new framework bounds agent behavior using narrowly scoped tasks, constrained actions, robust reviews, and reproducible workflows to execute end-to-end multidisciplinary aircraft design optimization from user prompts.",
-   "why": "It showcases how constrained agentic workflows can achieve high reliability in engineering design automation.",
-   "depth": "skim",
-   "hours": 5,
+   "summary": "arXiv:2612.39850v1 Announce Type: new Abstract: This paper proposes a trustworthy agentic AI framework that bounds agent behavior through four principles: narrowly scoped agents for specific design tasks, strictly constr",
+   "why": "",
+   "depth": "",
+   "hours": 13,
    "covered": 1
   },
   {
-   "title": "Open-Ended Capability Expansion leverages general agents for robotics",
+   "title": "Open-Ended Capability Expansion for Robots with General-Purpose Agents",
    "url": "https://arxiv.org/abs/2612.40243",
    "source": "arXiv cs.RO",
-   "summary": "The Open-Ended Capability Expansion paradigm allows general-purpose AI agents to draw on collective developer research to expand what robots can do by accessing algorithms, models, and software.",
-   "why": "It connects open-source AI agent capabilities directly to expanding functional software execution in robotics.",
-   "depth": "skim",
-   "hours": 5,
+   "summary": "arXiv:2612.40243v1 Announce Type: new Abstract: Research on general-purpose robots often focuses on policies that generalize across tasks, environments, and embodiments. Meanwhile, general-purpose AI agents can increasin",
+   "why": "",
+   "depth": "",
+   "hours": 13,
    "covered": 1
   },
   {
-   "title": "Microsoft releases Agensh 1.5 multi-agent coding harness",
+   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
    "source": "MarkTechPost",
-   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness without a lead agent, showing that 16 Claude agents outperformed a single agent on hard ProgramBench tasks at a lower cost.",
-   "why": "It provides a cost-effective multi-agent strategy for scaling complex coding workflows.",
-   "depth": "skim",
-   "hours": 20,
+   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money",
+   "why": "",
+   "depth": "",
+   "hours": 28,
    "covered": 1
   },
   {
-   "title": "Google releases Gemini Helium with 1M context at competitive pricing",
-   "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-   "source": "MarkTechPost",
-   "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model optimized for coding and subagents that retains Hydrogen's $1.50/$7.50 pricing structure.",
-   "why": "It expands options for deploying long-context models in software engineering tasks.",
-   "depth": "skim",
-   "hours": 27,
+   "title": "DrGNN: Doppler-Routed Graph Neural Networks with Consistent Regression for Radar Perception",
+   "url": "https://arxiv.org/abs/2612.40135",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.40135v1 Announce Type: new Abstract: Automotive radar is robust to adverse visibility and directly measures Doppler velocity, but its point clouds are sparse, noisy, and irregular. Existing radar graph neural ",
+   "why": "",
+   "depth": "",
+   "hours": 13,
    "covered": 1
   }
  ],
  "business": [
   {
-   "title": "Nvidia invests $70 billion deepening AI companies' reliance on chipmaker",
+   "title": "Nvidia undertakes $70 billion investment spree in 2026",
    "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
    "source": "CNBC Tech",
-   "summary": "Nvidia's $70 billion investment spree in 2026 has earned the chip giant the nickname of the central bank of AI, deepening the reliance of AI companies.",
-   "why": "It highlights how hardware monopolies are financing and capturing the broader AI industry market.",
+   "summary": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on the chipmaker, earning it the nickname the central bank of AI.",
+   "why": "This massive capital deployment shapes the hardware ecosystem and market dominance that underpins modern AI infrastructure.",
    "depth": "skim",
-   "hours": 49,
+   "hours": 57,
    "covered": 1
   },
   {
-   "title": "AI startups dominated venture funding and exits throughout 2026",
+   "title": "AI startups continue to dominate venture funding in 2026",
    "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
    "source": "Crunchbase News",
-   "summary": "In 2026, AI startups continue to dominate venture funding and exits, following a prior year where AI startups raised more money than all other startups combined for four months.",
-   "why": "Understanding venture capital distribution helps you gauge market opportunities and industry funding trends.",
+   "summary": "Charts show how AI dominated venture funding and exits in 2026, following a prior year where AI startups raised more money than all other startups combined for four months.",
+   "why": "Understanding venture capital trends helps evaluate the market stability and financial health of the broader AI industry.",
    "depth": "skim",
-   "hours": 46,
+   "hours": 54,
    "covered": 1
   },
   {
@@ -131,17 +131,7 @@
    "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
    "why": "",
    "depth": "",
-   "hours": 9,
-   "covered": 1
-  },
-  {
-   "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
-   "url": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
-   "source": "Crunchbase News",
-   "summary": "What if fusion reactors could be manufactured on an assembly line? Or a smartphone could actually encourage kids to spend more time outside? Those are two of the ideas that attracted startup investment over the past mont",
-   "why": "",
-   "depth": "",
-   "hours": 70,
+   "hours": 18,
    "covered": 1
   },
   {
@@ -151,7 +141,7 @@
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "why": "",
    "depth": "",
-   "hours": 17,
+   "hours": 25,
    "covered": 1
   },
   {
@@ -161,7 +151,7 @@
    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l",
    "why": "",
    "depth": "",
-   "hours": 22,
+   "hours": 30,
    "covered": 1
   },
   {
@@ -171,7 +161,17 @@
    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
    "why": "",
    "depth": "",
-   "hours": 11,
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge AI",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
+   "why": "",
+   "depth": "",
+   "hours": 6,
    "covered": 1
   },
   {
@@ -181,7 +181,7 @@
    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
    "why": "",
    "depth": "",
-   "hours": 18,
+   "hours": 26,
    "covered": 1
   },
   {
@@ -191,7 +191,7 @@
    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "why": "",
    "depth": "",
-   "hours": 19,
+   "hours": 27,
    "covered": 1
   },
   {
@@ -201,76 +201,76 @@
    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data",
    "why": "",
    "depth": "",
-   "hours": 41,
+   "hours": 49,
    "covered": 1
   }
  ],
  "models": [
   {
-   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "title": "Apple Researchers Introduce FLiTo for Fast 3D Generation",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "source": "Hugging Face",
+   "summary": "Apple introduced FLiTo, a fast one-step image-to-3D model presented at ICLR 2027. It takes 0.2 seconds on a B200 and 3.2 seconds on an M5 Max Mac, using novel distillation losses to generate LiTo latent tokens decoded into 3D Gaussians and meshes.",
+   "why": "It drastically speeds up image-to-3D generation pipelines while preserving high surface light field quality.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "apple/FLiTo"
+  },
+  {
+   "title": "Meta Releases Muse Glimmer 1.5-30B Causal Language Model",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "source": "Hugging Face",
-   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
-   "why": "",
-   "depth": "",
+   "summary": "Meta Superintelligence Labs released Muse Glimmer 1.5-30B, a 30-billion-parameter causal language model featuring a dedicated perception encoder. It is designed for agentic workflows, coding, and efficient local deployment, building on the architecture of Muse Glimmer 1.0.",
+   "why": "It offers an efficient local dense option for agentic and coding tasks.",
+   "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "meta-models/Muse-Glimmer-1.5-30B"
   },
   {
-   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "title": "Mistral Introduces NemoChonk-Nano-95B-A7B-Preview Mixture-of-Experts Model",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "source": "Hugging Face",
-   "summary": "# Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total para",
-   "why": "",
-   "depth": "",
+   "summary": "Mistral released the NemoChonk-Nano-95B-A7B-Preview, a mixture-of-experts model with 95.2B total and 6.7B active parameters. It features frontier-class intelligence, a 1M-token context window, multimodal input, and tunable reasoning effort, running on a single H100 or H200 GPU.",
+   "why": "It provides high-volume, cost-efficient inference with a large context window and multimodal support.",
+   "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "source": "Hugging Face",
-   "summary": "# DeepSeek-V4.1-Flash-1214 ## Introduction **DeepSeek-V4.1-Flash-1214** is an upgraded release building on **DeepSeek-V4.1-Flash** and **DeepSeek-V4.1-Flash-1017**, systematically addressing key limitations from earlier ",
-   "why": "",
-   "depth": "",
-   "hours": 0,
-   "covered": 1,
-   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-  },
-  {
-   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "title": "NVIDIA Introduces Nemotron-Labs Cascade-3-30B-A3B MoE Model",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "source": "Hugging Face",
-   "summary": "# Nemotron-Labs Cascade-3-30B-A3B Blog · Introduction · Benchmark Results · Quick Start ## Introduction We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that d",
-   "why": "",
-   "depth": "",
+   "summary": "NVIDIA introduced Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts model with 3B activated parameters focused on agentic coding. It was trained using massively scaled environments, Cascade RL, and multi-domain on-policy distillation.",
+   "why": "It brings state-of-the-art agentic coding capabilities in an open MoE architecture.",
+   "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
   },
   {
-   "title": "Qwen/Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "source": "Hugging Face",
-   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
-   "why": "",
-   "depth": "",
-   "hours": 0,
-   "covered": 1,
-   "model": "Qwen/Qwen4-35B-A3B"
-  },
-  {
-   "title": "zai-org/GLM-5.4",
+   "title": "Zai-Org Launches GLM-5.4 Flagship Loop Transformer Model",
    "url": "https://huggingface.co/zai-org/GLM-5.4",
    "source": "Hugging Face",
-   "summary": "# GLM-5.4 👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform. ## Introduction GLM-5.4 is our first flagship model built on th",
-   "why": "",
-   "depth": "",
+   "summary": "Zai-org introduced GLM-5.4, its first flagship model built on the Loop Transformer architecture. It achieves intelligence levels comparable to 2T-3T parameter models and initiates Generalized Coding, using code to solve a wider range of tasks.",
+   "why": "It introduces a novel architecture claiming massive intelligence gains.",
+   "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "zai-org/GLM-5.4"
+  },
+  {
+   "title": "Fermion Research Distills Neutrino-2 Reasoning Model",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "source": "Hugging Face",
+   "summary": "Fermion Research compressed the 26.4-billion-parameter Neutrino-2 reasoning model down to 4.80 GB, achieving a 10.87x size reduction while retaining 98.8% of its accuracy across benchmarks and hitting over 100 tokens per second on a MacBook Air.",
+   "why": "It demonstrates extreme model compression for large reasoning models on consumer hardware.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "FermionResearch/Neutrino-2"
   }
  ]
 }

@@ -1,107 +1,107 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T12:20+00:00",
+ "generated": "2026-12-27T19:17+00:00",
  "technical": [
   {
-   "title": "World2Code Combines Video Diffusion and Inverse Code World Modeling",
+   "title": "World2Code Integrates Video Diffusion and Code World Models",
    "url": "https://huggingface.co/papers/2612.41084",
    "source": "HF Daily Papers",
-   "summary": "World2Code integrates video diffusion models with inverse code world modeling to achieve world controllability and generative flexibility, bypassing the need for detailed geometric proxies in complex dynamics.",
-   "why": "This approach offers advancements in spatial modeling and simulation relevant to autonomous driving and virtual environments.",
-   "depth": "deep",
+   "summary": "World2Code combines coarse-conditioned or freely generated video with inverse code world modeling, utilizing video diffusion for world creation and dynamic events while maintaining causal consistency.",
+   "why": "This approach offers new ways to build controllable virtual environments, highly relevant for spatial and autonomous simulation.",
+   "depth": "read",
    "hours": 12,
    "covered": 1
   },
   {
-   "title": "Microsoft Releases Agensh 1.5 Multi-Agent Coding Harness",
-   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-   "source": "MarkTechPost",
-   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness without a lead agent, showing that 16 Claude agents outperform a single agent on ProgramBench tasks at a lower cost.",
-   "why": "It demonstrates a cost-effective multi-agent architecture pattern for coding tasks.",
-   "depth": "read",
-   "hours": 70,
-   "covered": 1
-  },
-  {
-   "title": "RSIBench Evaluates Agentic Recursive Self-Improvement on Harnesses",
+   "title": "RSIBench Evaluates Agent Ability to Improve Their Own Harnesses",
    "url": "https://huggingface.co/papers/2612.41450",
    "source": "HF Daily Papers",
-   "summary": "RSIBench tests if AI agents can improve their own harnesses using task trajectories while model weights remain fixed, aiming to evaluate generalization and effective harness changes.",
-   "why": "It provides a framework for understanding agentic self-improvement loops that may soon impact software engineering workflows.",
-   "depth": "skim",
+   "summary": "Researchers introduce RSIBench, a new benchmark testing whether language model agents can recursively self-improve by revising their open-source Pi harness using task trajectories while model weights stay fixed.",
+   "why": "This matters because recursive self-improvement loops could soon transform how autonomous agent architectures evolve.",
+   "depth": "read",
    "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Ranking Evaluates Nine AI Code Review Tools",
+   "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+   "source": "MarkTechPost",
+   "summary": "An assessment of nine AI code review tools across two independent tests ranked Cubic first, followed by GitHub Copilot and CodeRabbit, detailing pricing, strengths, and limits.",
+   "why": "It offers practical guidance for engineering teams selecting automated code review assistants.",
+   "depth": "skim",
+   "hours": 13,
    "covered": 1
   },
   {
    "title": "AIRBench Investigates If LLM Reviewers Favor LLM-Rewritten Papers",
    "url": "https://huggingface.co/papers/2612.41229",
    "source": "HF Daily Papers",
-   "summary": "Using 117 pre-ChatGPT accepted papers as human-written baselines, AIRBench introduces neutral and acceptance-maximizing rewrites to test if LLM-based reviewers systematically favor LLM-rewritten manuscripts.",
-   "why": "It highlights potential biases in automated scientific peer review systems that could affect publishing fairness.",
+   "summary": "AIRBench is a matched benchmark built from pre-ChatGPT accepted papers and two LLM rewrites to test whether LLM reviewers exhibit systemic bias toward LLM-rewritten scientific manuscripts over human-written versions.",
+   "why": "It highlights potential peer-review fairness concerns as automated evaluation tools become widespread in research workflows.",
    "depth": "skim",
    "hours": 12,
    "covered": 1
   },
   {
-   "title": "SLAI and AutoKernel Release Orion Mathematical Optimization Solver",
+   "title": "Orion Launched as a New Non-LLM Optimization Software",
    "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
    "source": "MarkTechPost",
-   "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that operates without LLMs, showing early performance leads over two unnamed commercial solvers on linear problems.",
-   "why": "It introduces a non-LLM optimization tool that may interest engineers working on mathematical solvers.",
+   "summary": "SLAI and AutoKernel released Orion, a mathematical optimization solver that avoids LLMs and demonstrates early performance leads over two unnamed commercial solvers primarily on linear problems.",
+   "why": "It showcases alternative algorithmic optimization approaches outside standard deep learning stacks.",
    "depth": "skim",
-   "hours": 7,
+   "hours": 14,
    "covered": 1
   },
   {
-   "title": "CyberTofue Releases Superintelligence 1 Small Reasoning Model",
+   "title": "Superintelligence 1 Released as a Small Reasoning Model",
    "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
    "source": "MarkTechPost",
-   "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens, achieving 18.95% on GSM8K and 79.40% on SciQ.",
-   "why": "It provides a baseline for evaluating the performance efficiency of very small reasoning models.",
+   "summary": "CyberTofue released Superintelligence 1.1.0, a 72.9M-parameter reasoning model pretrained on 20B tokens that achieves 18.95% on GSM8K and 79.40% on SciQ.",
+   "why": "It provides a data point for evaluating the reasoning capabilities of extremely compact models.",
    "depth": "skim",
-   "hours": 2,
+   "hours": 9,
    "covered": 1
   },
   {
-   "title": "Brief Updates on Grok 1.8, Anthropic Collaborations, and Pangram 4.2",
+   "title": "Details Shared on Grok 1.8 and Pangram 4.2",
    "url": "https://tldr.tech/ai/2026-12-25",
    "source": "TLDR AI",
-   "summary": "This short update item mentions details on Grok 1.8, Anthropic bio collaborations, and Pangram 4.2 without providing substantive text.",
-   "why": "It contains no substantial technical details for engineering evaluation.",
+   "summary": "The briefing briefly highlights updates regarding Grok 1.8 details, Anthropic biological collaborations, and Pangram 4.2.",
+   "why": "Keeping track of multi-vendor model releases helps engineers stay informed on industry shifts.",
    "depth": "skim",
-   "hours": 60,
+   "hours": 67,
+   "covered": 1
+  },
+  {
+   "title": "Dedicated Cryptanalysis Safeguards Introduced for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "summary": "No additional details are provided in the source text regarding Gemini's dedicated cryptanalysis safeguards.",
+   "why": "It matters to track safety updates for major deployed foundation models.",
+   "depth": "skim",
+   "hours": 4,
    "covered": 1
   }
  ],
  "business": [
   {
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "source": "TechCrunch AI",
-   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "why": "",
-   "depth": "",
-   "hours": 15,
-   "covered": 1
-  },
-  {
-   "title": "2026 was the year AI pace-quitting became a thing",
+   "title": "AI Researchers Pace-Quit Over Safety Concerns",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
    "source": "TechCrunch AI",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "why": "",
-   "depth": "",
-   "hours": 37,
+   "summary": "AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "why": "Industry talent dynamics and regulation heavily influence the broader AI engineering ecosystem.",
+   "depth": "read",
+   "hours": 44,
    "covered": 1
   },
   {
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "source": "TechCrunch AI",
-   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "source": "CNBC Tech",
+   "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
    "why": "",
    "depth": "",
-   "hours": 18,
+   "hours": 5,
    "covered": 1
   },
   {
@@ -111,7 +111,7 @@
    "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
    "why": "",
    "depth": "",
-   "hours": 1,
+   "hours": 8,
    "covered": 1
   },
   {
@@ -121,27 +121,17 @@
    "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
    "why": "",
    "depth": "",
-   "hours": 2,
+   "hours": 9,
    "covered": 1
   },
   {
-   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
    "source": "CNBC Tech",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
    "why": "",
    "depth": "",
-   "hours": 68,
-   "covered": 1
-  },
-  {
-   "title": "Investor Rick Heitzmann Targets Cybersecurity for 2027 Due to AI",
-   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "source": "CNBC Tech",
-   "summary": "FirstMark Capital founder Rick Heitzmann says he is aggressively investing in cybersecurity companies due to the meteoric rise in AI-driven attacks, making cybersecurity his top play for 2027.",
-   "why": "Growing AI security threats are directly steering venture capital investments toward cybersecurity infrastructure.",
-   "depth": "skim",
-   "hours": 68,
+   "hours": 55,
    "covered": 1
   },
   {
@@ -151,7 +141,7 @@
    "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
    "why": "",
    "depth": "",
-   "hours": 26,
+   "hours": 33,
    "covered": 1
   },
   {
@@ -161,86 +151,106 @@
    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
    "why": "",
    "depth": "",
-   "hours": 48,
+   "hours": 55,
    "covered": 1
   },
   {
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "source": "The Verge AI",
-   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
-   "why": "",
-   "depth": "",
-   "hours": 66,
+   "title": "North Korean Crypto Hacks Powered by AI and Social Engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch AI",
+   "summary": "Before a $6.3 billion hack caused Binance to pause withdrawals for several days this fall, North Korean hackers reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "why": "It highlights evolving security threats in financial infrastructure.",
+   "depth": "skim",
+   "hours": 22,
+   "covered": 1
+  },
+  {
+   "title": "Asia-Pacific Ends 2026 on High Cyber Alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch AI",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China's payment sector and a string of data breaches puts millions of people's personal information at risk across the region.",
+   "why": "It underscores the expanding market impact of AI-driven cyber threats.",
+   "depth": "skim",
+   "hours": 2,
+   "covered": 1
+  },
+  {
+   "title": "UAE Sheikh Gives Up 49 Percent Stake in Crypto Bank",
+   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "source": "CNBC Tech",
+   "summary": "The divestment from the Trump family's proposed crypto bank comes as Democrats prepare to investigate the UAE's investment in World Liberty Financial and subsequent U.S. policy decisions.",
+   "why": "It provides insight into geopolitical and financial intersections involving digital assets.",
+   "depth": "skim",
+   "hours": 67,
    "covered": 1
   }
  ],
  "models": [
   {
-   "title": "Meta Releases Muse-Glimmer-1.5-30B Causal Language Model",
+   "title": "Meta Superintelligence Labs releases Muse-Glimmer-1.5-30B causal language model",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "source": "Hugging Face",
-   "summary": "Muse-Glimmer-1.5-30B is a 30-billion-parameter causal language model featuring a dedicated perception encoder, built for agentic workflows, coding, and efficient local deployment.",
-   "why": "It provides a new option for running perception-enabled models locally.",
+   "summary": "Muse-Glimmer-1.5-30B is a 30-billion-parameter causal language model featuring a dedicated perception encoder. Built on the Muse Glimmer 1.0 architecture, it is designed for efficient local deployment, agentic workflows, and coding.",
+   "why": "It offers a 30B parameter option with a perception encoder for agentic and coding workflows.",
    "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "meta-models/Muse-Glimmer-1.5-30B"
   },
   {
-   "title": "Mistral Releases NemoChonk 95B Preview Multimodal MoE Model",
+   "title": "Zai-org releases GLM-5.4 built on the Loop Transformer architecture",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "source": "Hugging Face",
+   "summary": "GLM-5.4 is a flagship model built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models. It introduces Generalized Coding, where code solves a wider range of tasks, and supports local deployment via vLLM and SGLang.",
+   "why": "It introduces a new Loop Transformer architecture focused on generalized coding capabilities.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "zai-org/GLM-5.4"
+  },
+  {
+   "title": "Mistral releases NemoChonk-Nano-95B-A7B-Preview with 6.7 active parameters",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "source": "Hugging Face",
-   "summary": "Mistral 5 Nano NemoChonk 95B Preview is a mixture-of-experts model matching open-source frontier performance with 95.2B total and 6.7B active parameters, supporting a 1M-token context window and multimodal inputs.",
-   "why": "It offers frontier-class intelligence with a small GPU footprint.",
+   "summary": "NemoChonk-Nano-95B-A7B-Preview matches frontier performance using a mixture-of-experts design with 95.2B total and 6.7B active parameters. It features a 1M-token context window, multimodal text and image inputs, and tunable reasoning effort.",
+   "why": "It delivers frontier-class performance with a small GPU footprint fitting on a single H100 or H200.",
    "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
   },
   {
-   "title": "Nvidia Introduces Nemotron-Labs Cascade-3 Mixture-of-Experts Model",
+   "title": "Qwen updates Qwen4-35B-A3B with improved Multi-Token Prediction module",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "Qwen4-35B-A3B contains model weights and configuration files compatible with Hugging Face Transformers and vLLM. An update to its Multi-Token Prediction module improves generation speed while leaving output quality unaffected.",
+   "why": "Generation speed is improved via an updated Multi-Token Prediction module.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214 addressing earlier limitations",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "Hugging Face",
+   "summary": "DeepSeek-V4.1-Flash-1214 builds on previous versions by systematically addressing key limitations. Across benchmarks, it achieves overall performance on par with open-source models several times its size, evaluated using coding-agent benchmarks like Claude Code.",
+   "why": "It offers upgraded performance comparable to much larger open-source models.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "title": "Nvidia introduces Nemotron-Labs Cascade-3-30B-A3B for agentic coding",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "source": "Hugging Face",
-   "summary": "Nemotron-Labs Cascade-3 is an open 30B Mixture-of-Experts model with 3B activated parameters, trained with Cascade RL and multi-domain on-policy distillation for agentic coding.",
-   "why": "It delivers specialized open models tailored for complex coding agents.",
+   "summary": "Nemotron-Labs Cascade-3 is an open 30B Mixture-of-Experts model with 3B activated parameters delivering best-in-class agentic coding capabilities. It was trained using Cascade RL and multi-domain on-policy distillation across nearly 1M scaled environments.",
+   "why": "It delivers specialized agentic coding capabilities trained on extensive software engineering environments.",
    "depth": "skim",
    "hours": 0,
    "covered": 1,
    "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-  },
-  {
-   "title": "Fermion Research Releases Compressed Neutrino-2 Reasoning Model",
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-   "source": "Hugging Face",
-   "summary": "Neutrino-2 is a 26.4-billion-parameter reasoning model compressed 10.87 times to 4.80 GB, maintaining 98.8% of the official release accuracy across benchmarks.",
-   "why": "It enables high-speed local inference on consumer hardware like MacBooks.",
-   "depth": "skim",
-   "hours": 0,
-   "covered": 1,
-   "model": "FermionResearch/Neutrino-2"
-  },
-  {
-   "title": "Unsloth Releases Optimized GGUF Quants for Muse-Glimmer-1.5",
-   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "source": "Hugging Face",
-   "summary": "Unsloth provides near-lossless UD-Q4_K_XL and NVFP4 GGUF conversions of Meta's Muse-Glimmer-1.5-30B, allowing high token speeds on local hardware.",
-   "why": "It provides practical methods for running large multimodal models locally.",
-   "depth": "skim",
-   "hours": 0,
-   "covered": 1,
-   "model": "unsloth/Muse-Glimmer-1.5-30B-GGUF"
-  },
-  {
-   "title": "Tencent Launches Cost-Effective Hy4.1-flash Multimodal Model",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "source": "Hugging Face",
-   "summary": "Hy4.1 flash features 220B total parameters with 12B active parameters per token, natively accepting text and image inputs with support for extensive context windows.",
-   "why": "It showcases efficient multimodal MoE design for everyday knowledge and development tasks.",
-   "depth": "skim",
-   "hours": 0,
-   "covered": 1,
-   "model": "tencent/Hy4.1-flash"
   }
  ]
 }

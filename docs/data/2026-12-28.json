@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T00:24+00:00",
+ "technical": [
+  {
+   "title": "World2Code combines video diffusion and code for world models",
+   "url": "https://huggingface.co/papers/2612.41084",
+   "source": "HF Daily Papers",
+   "summary": "World2Code integrates video diffusion models with inverse code world modeling, using video for dynamic event generation while maintaining world controllability and generative flexibility.",
+   "why": "This directly relates to advanced simulation and interactive virtual worlds relevant to autonomous driving and computer vision.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "RSIBench measures if AI agents can improve their own harnesses",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "source": "HF Daily Papers",
+   "summary": "Researchers introduced RSIBench to test whether AI agents can recursively improve their own open-source Pi harnesses while keeping model weights fixed, evaluating generalization and specific modifications.",
+   "why": "It explores recursive self-improvement loops that directly impact how agents leverage context, tools, and feedback.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "summary": "",
+   "why": "",
+   "depth": "",
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "Orion is a new non-LLM mathematical optimization solver",
+   "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+   "source": "MarkTechPost",
+   "summary": "Orion is a mathematical optimization solver developed by SLAI and AutoKernel that operates without relying on LLMs, demonstrating a performance lead over commercial solvers on linear problems.",
+   "why": "It highlights alternative optimization approaches outside of standard neural architectures.",
+   "depth": "skim",
+   "hours": 19,
+   "covered": 1
+  },
+  {
+   "title": "Superintelligence 1 is a new 72.9M-parameter reasoning model",
+   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+   "source": "MarkTechPost",
+   "summary": "CyberTofue released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens, achieving 18.95% on GSM8K and 79.40% on SciQ.",
+   "why": "It offers insight into the performance and efficiency tradeoffs of small-scale reasoning models.",
+   "depth": "skim",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "AIRBench investigates whether LLM reviewers favor LLM-rewritten papers",
+   "url": "https://huggingface.co/papers/2612.41229",
+   "source": "HF Daily Papers",
+   "summary": "A new benchmark called AIRBench examines whether LLM reviewers exhibit bias toward LLM-rewritten manuscripts compared to human-written papers, raising important questions about fairness in scientific peer review.",
+   "why": "",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Field guide highlights twelve defining voice AI technologies for 2026",
+   "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "source": "MarkTechPost",
+   "summary": "A comprehensive field guide covers twelve voice AI technologies defining 2026, detailing mechanisms, top tools, and failure points for innovations ranging from full-duplex models to deepfake detection.",
+   "why": "It provides a broad industry overview of modern speech and audio processing architectures.",
+   "depth": "skim",
+   "hours": 3,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Trump warns chip export bill increases risk of Taiwan attack",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch AI",
+   "summary": "President Donald Trump warned congressional Republicans that new chip export controls could make an attack on Taiwan inevitable and lead to World War III.",
+   "why": "Chip export controls directly impact the hardware supply chain and market strategies for AI and automotive industries.",
+   "depth": "skim",
+   "hours": 2,
+   "covered": 1
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch AI",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "why": "",
+   "depth": "",
+   "hours": 27,
+   "covered": 1
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch AI",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "why": "",
+   "depth": "",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "Trump will allow chip export control bill to become law",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "source": "CNBC Tech",
+   "summary": "President Trump stated he will let the chip export-control bill become law without his signature if he neither signs nor vetoes it within 10 days.",
+   "why": "Regulatory shifts in semiconductor trade affect market access and business strategy for hardware manufacturers.",
+   "depth": "skim",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "source": "CNBC Tech",
+   "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+   "why": "",
+   "depth": "",
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "source": "Wired AI",
+   "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "It’s Official. I’m a Widget Guy Now",
+   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "source": "Wired AI",
+   "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+   "why": "",
+   "depth": "",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "source": "CNBC Tech",
+   "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "why": "",
+   "depth": "",
+   "hours": 60,
+   "covered": 1
+  },
+  {
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source": "Wired AI",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "why": "",
+   "depth": "",
+   "hours": 38,
+   "covered": 1
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge AI",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
+   "why": "",
+   "depth": "",
+   "hours": 60,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "NVIDIA introduces Nemotron-Labs Cascade-3 30B MoE coding model",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "source": "Hugging Face",
+   "summary": "Nemotron-Labs Cascade-3 is a 30B Mixture-of-Experts model with 3B activated parameters designed for agentic coding. It was trained using massive scaled environments, Cascade RL, and multi-domain on-policy distillation.",
+   "why": "It delivers specialized open-weights capability for software engineering and terminal tasks.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  },
+  {
+   "title": "Zai releases GLM-5.4 flagship model built on Loop Transformer architecture",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "source": "Hugging Face",
+   "summary": "GLM-5.4 is a new flagship model built on the Loop Transformer architecture, reaching intelligence levels comparable to much larger models. It introduces Generalized Coding, where code solves a wider range of tasks.",
+   "why": "It offers an alternative architecture approach for complex engineering tasks.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "zai-org/GLM-5.4"
+  },
+  {
+   "title": "Meta Superintelligence Labs launches Muse-Glimmer-1.5-30B causal language model",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "source": "Hugging Face",
+   "summary": "Muse-Glimmer-1.5-30B is a 30-billion-parameter causal language model featuring a dedicated perception encoder. It is designed for agentic workflows and coding, emphasizing efficient local deployment under an Apache 2.0 license.",
+   "why": "It provides a new open-weight model option optimized for local agentic tasks.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
+   "title": "MistralAI introduces Mistral 5 Nano NemoChonk 95B preview model",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "Mistral 5 Nano NemoChonk 95B is a mixture-of-experts model featuring 95.2B total parameters and 6.7B active parameters. It supports multimodal inputs, a 1M-token context window, and tunable reasoning effort.",
+   "why": "It combines a large context window with a small active parameter footprint for efficient serving.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Fermion Research compresses Neutrino-2 reasoning model to 4.80 GB",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "source": "Hugging Face",
+   "summary": "Neutrino-2 is a compressed 26.4-billion-parameter reasoning model built on a looped architecture. It retains 98.8% of the official release's accuracy while shrinking down to 4.80 GB for fast local execution.",
+   "why": "Extreme model compression enables rapid local deployment on consumer hardware.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "FermionResearch/Neutrino-2"
+  },
+  {
+   "title": "InclusionAI launches Ling-3.3-flash multimodal mixture-of-experts model",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "source": "Hugging Face",
+   "summary": "Ling-3.3-flash is a native multimodal mixture-of-experts model featuring 560B total parameters and 25B active parameters per token. It supports text, image, and video inputs within a 1M-token context window.",
+   "why": "It expands multimodal capabilities and long-context reasoning for complex scientific tasks.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "inclusionAI/Ling-3.3-flash"
+  }
+ ]
+}

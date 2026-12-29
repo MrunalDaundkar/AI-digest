@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-29T05:15+00:00",
+ "technical": [
+  {
+   "title": "BenchSage automates executable agent benchmark creation from plain-language requests",
+   "url": "https://huggingface.co/papers/2612.40707",
+   "source": "HF Daily Papers",
+   "summary": "BenchSage is an autonomous pipeline that converts plain-language requests into verified agent benchmarks by distilling 1167 papers and repositories into reusable skills, using independent agents to plan and verify tasks.",
+   "why": "It offers an automated way to generate robust evaluation environments for AI agents without manual bottlenecks.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "EgoSandbox benchmarks memory and routine detection for egocentric smart glasses assistants",
+   "url": "https://huggingface.co/papers/2612.32646",
+   "source": "HF Daily Papers",
+   "summary": "EgoSandbox is a scalable framework that composes multi-day egocentric histories from existing data to test if assistants can recognize recurring daily routines and detect deviations as days accumulate.",
+   "why": "It helps AI engineers test memory architectures for multimodal egocentric assistants.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "WEX builds shared identity-aware Model Context Protocol gateway using Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning",
+   "summary": "WEX and AWS built an identity-aware Model Context Protocol gateway on Amazon Bedrock AgentCore, giving 6,500 people and AI agents governed Okta-authenticated access to enterprise systems.",
+   "why": "It demonstrates secure, attributable enterprise integration patterns for human and agent workflows.",
+   "depth": "read",
+   "hours": 11,
+   "covered": 1
+  },
+  {
+   "title": "Best practices outlined for managing foundation model end-of-life on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "source": "AWS Machine Learning",
+   "summary": "This post explains how to build model-lifecycle readiness at design time on Amazon Bedrock, covering model inventories, configuration IDs, evaluation harnesses, and pre-qualified fallbacks to handle deprecations.",
+   "why": "It helps engineering teams architect robust systems resilient to foundation model deprecation cycles.",
+   "depth": "read",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "MinervaE introduces a multilingual Mixture-of-Experts model trained across 24 languages",
+   "url": "https://huggingface.co/papers/2612.27322",
+   "source": "HF Daily Papers",
+   "summary": "MinervaE is an open-source multilingual Mixture-of-Experts language model with 20B parameters, pretrained on 8.3T tokens across 24 European languages using English and Italian as pivot languages.",
+   "why": "It provides valuable open data and training strategies for multilingual LLM development.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Amazon Bedrock introduces managed agents preview for running OpenAI Codex loops",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "source": "AWS Machine Learning",
+   "summary": "Amazon Bedrock Managed Agents for OpenAI runs OpenAI's Codex agent loop as a managed capability, keeping inference and session states on Bedrock while tool execution runs on user-controlled compute.",
+   "why": "It simplifies running stateful, long-running agent loops securely on managed infrastructure.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Tweet roundup covers Grok updates, SSI launch plans, and Opus 5.6 overcaution",
+   "url": "https://tldr.tech/ai/2026-12-28",
+   "source": "TLDR AI",
+   "summary": "A social media summary highlights Elon tweeting Grok secrets, SSI preparing for launch, and Opus 5.6 overcaution issues.",
+   "why": "It provides quick industry gossip regarding major AI labs.",
+   "depth": "skim",
+   "hours": 29,
+   "covered": 1
+  },
+  {
+   "title": "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon models",
+   "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+   "source": "MarkTechPost",
+   "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon models to prevent assisting with breaking widely used cryptography, while allowing post-quantum migration and textbook study.",
+   "why": "It highlights safety guardrail implementations for advanced foundation models.",
+   "depth": "skim",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Dedicated cryptanalysis safeguards introduced for Gemini models",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "summary": "Google DeepMind added dedicated cryptanalysis safeguards to Gemini models to prevent assisting in breaking cryptography.",
+   "why": "It highlights safety policy updates for frontier models.",
+   "depth": "skim",
+   "hours": 38,
+   "covered": 1
+  },
+  {
+   "title": "Orion released as a new mathematical optimization solver independent of LLMs",
+   "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+   "source": "MarkTechPost",
+   "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs, showing performance leads over unnamed commercial solvers primarily on linear problems.",
+   "why": "It introduces a non-LLM optimization tool for mathematical solvers.",
+   "depth": "skim",
+   "hours": 48,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+   "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+   "source": "Crunchbase News",
+   "summary": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded co",
+   "why": "",
+   "depth": "",
+   "hours": 17,
+   "covered": 1
+  },
+  {
+   "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "source": "CNBC Tech",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "why": "",
+   "depth": "",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+   "source": "CNBC Tech",
+   "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
+   "why": "",
+   "depth": "",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Trump allows tougher AI export control bill to become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge AI",
+   "summary": "President Donald Trump stated he will not sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law. Trump called the legislation misguided on Truth Social.",
+   "why": "Export restrictions on advanced chips directly impact hardware supply chains and market dynamics for AI development.",
+   "depth": "skim",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch AI",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "why": "",
+   "depth": "",
+   "hours": 7,
+   "covered": 1
+  },
+  {
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "source": "CNBC Tech",
+   "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+   "why": "",
+   "depth": "",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch AI",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "why": "",
+   "depth": "",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch AI",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "why": "",
+   "depth": "",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge AI",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "source": "The Verge AI",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c",
+   "why": "",
+   "depth": "",
+   "hours": 17,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "GLM-5.4 flagship model launches with a new Loop Transformer architecture",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "source": "Hugging Face",
+   "summary": "GLM-5.4 is a flagship model built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models and marking the start of Generalized Coding.",
+   "why": "It introduces a new Loop Transformer architecture for coding tasks.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "zai-org/GLM-5.4"
+  },
+  {
+   "title": "Muse Glimmer 1.5 30B causal language model released by Meta",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "source": "Hugging Face",
+   "summary": "Muse Glimmer 1.5 is a 30-billion-parameter causal language model featuring a dedicated perception encoder, designed for agentic workflows and coding with an emphasis on efficient local deployment.",
+   "why": "It provides a 30B parameter model optimized for agentic workflows and local deployment.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
+   "title": "Neutrino-2 reasoning model compressed significantly for fast local inference",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "source": "Hugging Face",
+   "summary": "Neutrino-2 is a 26.4-billion-parameter reasoning model compressed 10.87 times down to 4.80 GB by Fermion Research, retaining 98.8% of official accuracy and achieving high token generation speeds on local hardware.",
+   "why": "It enables fast, high-performance reasoning on consumer hardware via extreme compression.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "FermionResearch/Neutrino-2"
+  },
+  {
+   "title": "Mistral 5 Nano NemoChonk preview brings frontier performance to single GPU",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "Mistral 5 Nano Preview is a mixture-of-experts model featuring 95.2B total parameters and 6.7B active parameters, offering multimodal inputs, a 1M-token context window, and tunable reasoning effort.",
+   "why": "It demonstrates efficient mixture-of-experts scaling for single-GPU setups.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Tencent releases cost-effective Hy4.1 flash model with native multimodality",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "source": "Hugging Face",
+   "summary": "Hy4.1 flash features 220B total parameters with just 12B active parameters per token, natively accepting text and image inputs while supporting a large context window and various inference frameworks.",
+   "why": "It provides a cost-effective multimodal architecture option for large-scale deployments.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "tencent/Hy4.1-flash"
+  },
+  {
+   "title": "Ling-3.3-flash multimodal mixture-of-experts model features 1M context window",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "source": "Hugging Face",
+   "summary": "Ling-3.3-flash is a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token, supporting text, image, and video inputs within a 1M-token context window.",
+   "why": "It showcases massive multimodal mixture-of-experts capability improvements on complex problem-solving.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "inclusionAI/Ling-3.3-flash"
+  }
+ ]
+}

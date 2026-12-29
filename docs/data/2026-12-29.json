@@ -1,119 +1,109 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T14:12+00:00",
+ "generated": "2026-12-29T21:39+00:00",
  "technical": [
   {
-   "title": "Multi-frame temporal fusion improves LiDAR and 4D radar adverse-weather detection.",
+   "title": "Reliability-Aware Temporal Multimodal Fusion Improves 3D Object Detection in Adverse Weather",
    "url": "https://arxiv.org/abs/2612.41717",
    "source": "arXiv cs.CV",
-   "summary": "A new framework introduces multi-frame temporal information fusion for LiDAR and 4D radar 3D object detection, mitigating single-frame resolution limits and foreground point loss during adverse weather conditions.",
-   "why": "This improves robust 3D object detection for safe autonomous driving in bad weather.",
+   "summary": "This work introduces the first multi-frame temporal information fusion for LiDAR and 4D Radar 3D object detection, mitigating adverse weather limitations such as foreground point loss and low sensor resolution.",
+   "why": "It directly advances robust perception systems for autonomous driving under difficult weather conditions.",
    "depth": "read",
-   "hours": 9,
+   "hours": 17,
    "covered": 1
   },
   {
-   "title": "New benchmark assesses autonomous coding agents on continuous kernel evolution.",
-   "url": "https://huggingface.co/papers/2612.44332",
-   "source": "HF Daily Papers",
-   "summary": "C2A-Kernel-Bench evaluates autonomous coding agents on migrating CUDA kernels to Huawei's Ascend 910 by optimizing strategies iteratively using hardware feedback under time constraints.",
-   "why": "It offers a testbed for evaluating coding agent performance in cross-architecture kernel migration.",
-   "depth": "skim",
-   "hours": 12,
-   "covered": 1
-  },
-  {
-   "title": "WareVerse constructs physically predictive warehouse digital twins for humanoids.",
+   "title": "WareVerse Framework Builds Physically Predictive Digital Twins for Warehouse Humanoids",
    "url": "https://arxiv.org/abs/2612.41737",
    "source": "arXiv cs.RO",
-   "summary": "WareVerse uses a real2sim2real framework combining LiDAR-anchored bundle adjustment, geometry-grounded 3D Gaussian splatting, and agentic pipelines to build metric geometry and contact physics for warehouse digital twins.",
-   "why": "Accurate contact physics and geometry enable the safe deployment of warehouse humanoids.",
+   "summary": "WareVerse uses a real-to-sim-to-real framework with LiDAR-anchored bundle adjustment and geometry-grounded 3D Gaussian splatting to construct physically predictive digital twins for warehouse humanoids.",
+   "why": "Accurate simulation and digital twins are vital for safely deploying warehouse robots.",
    "depth": "read",
-   "hours": 9,
+   "hours": 17,
    "covered": 1
   },
   {
-   "title": "Narua-0 enables compact, agentic-native navigation for embodied systems.",
+   "title": "HOIDirector Co-Generates 3D Hand Motion and Videos for Human-Object Interaction",
+   "url": "https://huggingface.co/papers/2612.42892",
+   "source": "HF Daily Papers",
+   "summary": "HOIDirector learns a joint representation of videos, 3D hand motion, and 2D trajectories to co-generate motion and videos for dexterous human-object interaction.",
+   "why": "It helps resolve data scarcity in embodied AI and improves action-visual alignment.",
+   "depth": "read",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Narua-0 Agentic-Native Navigation Model Enables Onboard Embodied Deployment",
    "url": "https://arxiv.org/abs/2612.42510",
    "source": "arXiv cs.RO",
-   "summary": "Narua-0 is an agent-native navigation model built inside an embodied harness that plans, observes, and recovers from errors on board without relying on remote cloud models or dense action prediction.",
-   "why": "It provides a compact solution for onboard, closed-loop embodied navigation.",
+   "summary": "Narua-0 is an agentic-native navigation model built inside an embodied harness that plans, observes, and recovers from errors locally without cloud-based frontier models.",
+   "why": "It offers an efficient architecture for running general embodied navigation directly on robotic hardware.",
    "depth": "read",
-   "hours": 9,
+   "hours": 17,
    "covered": 1
   },
   {
-   "title": "3DProgramWorld learns programmatic world models for dense 3D dynamics.",
+   "title": "3DProgramWorld Learns Programmatic World Models for Dense 3D Dynamics",
    "url": "https://arxiv.org/abs/2612.41623",
    "source": "arXiv cs.RO",
-   "summary": "3DProgramWorld uses an LLM to write executable programs mapping 3D observations and robot actions to future point positions, offering a programmatic alternative to implicit neural world models.",
-   "why": "It improves action-conditioned point motion prediction for robot physical interactions.",
+   "summary": "3DProgramWorld uses an LLM to write executable programs mapping 3D observations and robot actions to future point positions, creating dense action-conditioned 3D dynamics world models.",
+   "why": "It advances physical interaction planning for robots using explicit programmatic physics rules.",
    "depth": "read",
-   "hours": 9,
+   "hours": 17,
    "covered": 1
   },
   {
-   "title": "Materialist agent workflow converts baked 3D meshes into editable assets.",
+   "title": "Materialist Agent Workflow Converts Baked 3D Meshes Into Editable Assets",
    "url": "https://arxiv.org/abs/2612.41872",
    "source": "arXiv cs.CV",
-   "summary": "Materialist uses an agent workflow driven by vision-language models to handle segmentation and multi-view geometry, converting baked textures of native 3D assets into editable components.",
-   "why": "It helps automate the pipeline for turning raw 3D generator outputs into functional, locally editable assets.",
-   "depth": "read",
-   "hours": 9,
+   "summary": "Materialist is an agent workflow that automates the separation, segmentation, and multi-view geometry of baked 3D meshes into editable assets with distinct material regions.",
+   "why": "It bridges the gap between native 3D generative models and artist-editable assets.",
+   "depth": "skim",
+   "hours": 17,
    "covered": 1
   },
   {
-   "title": "OmniStream adapts Omni-LLMs for interactive, multi-turn multimodal streaming.",
+   "title": "OmniStream Adapts Omni-Modal LLMs for Interleaved Multimodal Interaction",
    "url": "https://huggingface.co/papers/2612.31986",
    "source": "HF Daily Papers",
-   "summary": "The OmniStream framework pairs a data synthesis pipeline creating OmniStream-Instruct with a post-training strategy to adapt omni-modal large language models for speech-based, temporally interleaved multi-turn interactions.",
-   "why": "It advances models from static multimodal understanding to dynamic conversational interaction.",
+   "summary": "OmniStream combines a data synthesis pipeline and a post-training strategy to adapt omni-modal large language models for temporally interleaved multi-turn speech and vision interactions.",
+   "why": "It bridges the gap between static multimodal understanding and dynamic multimodal conversation.",
    "depth": "skim",
    "hours": 12,
    "covered": 1
   },
   {
-   "title": "AGE framework improves composed image retrieval by aggregating generations.",
+   "title": "AGE Framework Improves Zero-Shot Composed Image Retrieval via Evidence Aggregation",
    "url": "https://arxiv.org/abs/2612.41543",
    "source": "arXiv cs.CV",
-   "summary": "AGE (Aggregating Generations as Evidence) tackles errors in zero-shot composed image retrieval pipelines by addressing stochastic MLLM descriptions and global CLIP similarity ranking flaws.",
-   "why": "It enhances zero-shot retrieval accuracy using reference images and modification text.",
-   "depth": "skim",
-   "hours": 9,
+   "summary": "AGE aggregates multiple MLLM-generated target descriptions as evidence to bypass single-description errors and global CLIP similarity misorderings in zero-shot composed image retrieval.",
+   "why": "It improves fine-grained visual search and cross-modal retrieval accuracy without task-specific training.",
+   "depth": "read",
+   "hours": 17,
    "covered": 1
   },
   {
-   "title": "Sim-to-real distillation helps small language models run autonomous laboratory tasks.",
-   "url": "https://huggingface.co/papers/2612.44020",
+   "title": "SlideTwin Environment Addresses Verification Failures in Pathology Agents",
+   "url": "https://huggingface.co/papers/2612.37636",
    "source": "HF Daily Papers",
-   "summary": "Autonomous laboratory agents require precise instrument configuration over long procedures. Distilling procedural skills from larger teacher models helps small language models handle measurement automation.",
-   "why": "It enables smaller models to reliably manage long-horizon hardware tasks on local laboratory hardware.",
-   "depth": "skim",
+   "summary": "To combat verification failures where LLM judges award higher scores to incorrect negative claims, the SlideTwin environment records every view an agent receives during gigapixel slide searches.",
+   "why": "It provides a robust method to independently audit medical AI agent search thoroughness.",
+   "depth": "read",
    "hours": 12,
    "covered": 1
   },
   {
-   "title": "WEX and AWS build shared identity-aware MCP gateway using Bedrock AgentCore.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-   "source": "AWS Machine Learning",
-   "summary": "WEX and AWS Professional Services implemented an identity-aware Model Context Protocol gateway on Amazon Bedrock AgentCore, giving thousands of people and AI agents secure, Okta-authenticated enterprise tool access.",
-   "why": "It demonstrates secure enterprise governance for multi-agent and human systems.",
+   "title": "Guide Explains How Decision Models Work and Differ From LLMs",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+   "source": "MarkTechPost",
+   "summary": "This guide details how decision models pick from defined answers to return probabilities, comparing their functionality, performance, and limits against standard large language models.",
+   "why": "It clarifies architectural alternatives to LLMs for deterministic classification tasks.",
    "depth": "skim",
-   "hours": 20,
-   "covered": 1
+   "hours": 36,
+   "covered": 2
   }
  ],
  "business": [
-  {
-   "title": "Trump lets tougher AI export control bill become law without signature",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "source": "The Verge AI",
-   "summary": "President Donald Trump will allow an export control bill limiting China's access to advanced AI chips to become law, despite calling the legislation misguided and refusing to sign it.",
-   "why": "Chip export curbs impact global hardware supply chains and market dynamics for AI infrastructure.",
-   "depth": "skim",
-   "hours": 23,
-   "covered": 1
-  },
   {
    "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
    "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
@@ -121,7 +111,7 @@
    "summary": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded co",
    "why": "",
    "depth": "",
-   "hours": 26,
+   "hours": 34,
    "covered": 1
   },
   {
@@ -131,7 +121,17 @@
    "summary": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.",
    "why": "",
    "depth": "",
-   "hours": 2,
+   "hours": 10,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "why": "",
+   "depth": "",
+   "hours": 6,
    "covered": 1
   },
   {
@@ -141,7 +141,7 @@
    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountabil",
    "why": "",
    "depth": "",
-   "hours": 1,
+   "hours": 9,
    "covered": 1
   },
   {
@@ -151,7 +151,27 @@
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "why": "",
    "depth": "",
-   "hours": 18,
+   "hours": 26,
+   "covered": 1
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch AI",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "why": "",
+   "depth": "",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "source": "CNBC Tech",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "why": "",
+   "depth": "",
+   "hours": 5,
    "covered": 1
   },
   {
@@ -161,56 +181,58 @@
    "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
    "why": "",
    "depth": "",
-   "hours": 18,
+   "hours": 26,
    "covered": 1
   },
   {
-   "title": "PlayStation has been training AI on your personal data for months",
-   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch AI",
+   "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "why": "",
+   "depth": "",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
    "source": "The Verge AI",
-   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notificatio",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ",
    "why": "",
    "depth": "",
-   "hours": 0,
-   "covered": 1
-  },
-  {
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "source": "TechCrunch AI",
-   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "why": "",
-   "depth": "",
-   "hours": 16,
-   "covered": 1
-  },
-  {
-   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "source": "CNBC Tech",
-   "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-   "why": "",
-   "depth": "",
-   "hours": 9,
-   "covered": 1
-  },
-  {
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch AI",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "why": "",
-   "depth": "",
-   "hours": 17,
+   "hours": 30,
    "covered": 1
   }
  ],
  "models": [
   {
+   "title": "Mistral 5 Nano NemoChonk 95B Preview Drops With Multimodal Support",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "Mistral 5 Nano Preview features a mixture-of-experts package with 95.2B total parameters, 6.7B active parameters, a 1M-token context window, and multimodal input supporting text and image.",
+   "why": "It offers frontier-class intelligence and a 1M-token context window small enough to run on a single H100 or H200 GPU.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "MAGI-2 Audio-Video Generation Model Drops With 482B Parameters",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "source": "Hugging Face",
+   "summary": "MAGI-2 is a 482B-parameter audio-video generation model with roughly 27B active parameters per token. It generates a video alongside its sound in a single pass from text, images, or reference media.",
+   "why": "It brings unified, single-pass audio-video generation capabilities that are critical for advanced multimodal computer vision pipelines.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "sand-ai/MAGI-2"
+  },
+  {
    "title": "TelegramMessenger/TinyASR",
    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
    "source": "Hugging Face",
-   "summary": "# tinyasr **tinyasr** is a lightweight speech recognition library and collection of quantized INT4 models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny download size (",
+   "summary": "# tinyasr **tinyasr** is a lightweight speech recognition library and collection of quantized INT4 Zipformer models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny downl",
    "why": "",
    "depth": "",
    "hours": 0,
@@ -229,17 +251,6 @@
    "model": "zai-org/GLM-5.4"
   },
   {
-   "title": "meta-models/Muse-Glimmer-1.5-30B",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "source": "Hugging Face",
-   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
-   "why": "",
-   "depth": "",
-   "hours": 0,
-   "covered": 1,
-   "model": "meta-models/Muse-Glimmer-1.5-30B"
-  },
-  {
    "title": "FermionResearch/Neutrino-2",
    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
    "source": "Hugging Face",
@@ -251,26 +262,15 @@
    "model": "FermionResearch/Neutrino-2"
   },
   {
-   "title": "Qwen/Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "source": "Hugging Face",
-   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
+   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
    "why": "",
    "depth": "",
    "hours": 0,
    "covered": 1,
-   "model": "Qwen/Qwen4-35B-A3B"
-  },
-  {
-   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "source": "Hugging Face",
-   "summary": "# Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total para",
-   "why": "",
-   "depth": "",
-   "hours": 0,
-   "covered": 1,
-   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   "model": "meta-models/Muse-Glimmer-1.5-30B"
   }
  ]
 }

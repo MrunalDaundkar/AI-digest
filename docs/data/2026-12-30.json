@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T04:06+00:00",
+ "technical": [
+  {
+   "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection",
+   "url": "https://arxiv.org/abs/2612.41717",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.41717v1 Announce Type: new Abstract: Robust 3D object detection under adverse weather conditions is critical for safe autonomous driving. Weather-robust 4D Radar can effectively mitigate challenges such as the",
+   "why": "",
+   "depth": "",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "Materialist: From Baked Appearance to Editable 3D Assets",
+   "url": "https://arxiv.org/abs/2612.41872",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.41872v1 Announce Type: new Abstract: Native 3D generators produce detailed textured meshes within minutes, but their baked textures lack the material regions artists need for local edits. Turning these meshes ",
+   "why": "",
+   "depth": "",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids",
+   "url": "https://arxiv.org/abs/2612.41737",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.41737v1 Announce Type: new Abstract: Deploying humanoids safely in warehouses requires digital twins with accurate appearance, geometry, and contact physics. However, existing real-to-sim pipelines primarily f",
+   "why": "",
+   "depth": "",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://huggingface.co/papers/2612.44245",
+   "source": "HF Daily Papers",
+   "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously ",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "url": "https://huggingface.co/papers/2612.46746",
+   "source": "HF Daily Papers",
+   "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We sho",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+   "url": "https://huggingface.co/papers/2609.35806",
+   "source": "HF Daily Papers",
+   "summary": "Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework for the Information",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+   "url": "https://arxiv.org/abs/2612.42510",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.42510v1 Announce Type: new Abstract: Agentic navigation offers a clear path toward general embodied navigation. Prior systems, however, still rely either on end-to-end vision-language-action (VLA) models train",
+   "why": "",
+   "depth": "",
+   "hours": 23,
+   "covered": 1
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI Blog",
+   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+   "source": "MarkTechPost",
+   "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. ",
+   "why": "",
+   "depth": "",
+   "hours": 42,
+   "covered": 2
+  },
+  {
+   "title": "AGE: Aggregating Generations as Evidence for Composed Image Retrieval",
+   "url": "https://arxiv.org/abs/2612.41543",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.41543v1 Announce Type: new Abstract: Zero-shot composed image retrieval (ZS-CIR) retrieves a target image from a reference image and modification text without task-specific training. A common training-free pip",
+   "why": "",
+   "depth": "",
+   "hours": 23,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+   "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+   "source": "Crunchbase News",
+   "summary": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded co",
+   "why": "",
+   "depth": "",
+   "hours": 40,
+   "covered": 1
+  },
+  {
+   "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
+   "url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+   "source": "Crunchbase News",
+   "summary": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountabil",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+   "source": "CNBC Tech",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "why": "",
+   "depth": "",
+   "hours": 32,
+   "covered": 1
+  },
+  {
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch AI",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "source": "CNBC Tech",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+   "source": "CNBC Tech",
+   "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
+   "why": "",
+   "depth": "",
+   "hours": 32,
+   "covered": 1
+  },
+  {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch AI",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "why": "",
+   "depth": "",
+   "hours": 4,
+   "covered": 1
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge AI",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes ",
+   "why": "",
+   "depth": "",
+   "hours": 37,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "source": "Hugging Face",
+   "summary": "# tinyasr **tinyasr** is a lightweight speech recognition library and collection of quantized INT4 Zipformer models (with corresponding float32 checkpoints) bringing competitive, multilingual ASR accuracy at a tiny downl",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "TelegramMessenger/TinyASR"
+  },
+  {
+   "title": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "source": "Hugging Face",
+   "summary": "# GLM-5.4 👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform. ## Introduction GLM-5.4 is our first flagship model built on th",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "zai-org/GLM-5.4"
+  },
+  {
+   "title": "FermionResearch/Neutrino-2",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "source": "Hugging Face",
+   "summary": "# Neutrino-2 **Neutrino-2** is a 26.4-billion-parameter reasoning model with a looped architecture, compressed **10.87×** by **Fermion Research** to **4.80 GB**. It keeps **98.8%** of the official release's accuracy acro",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "FermionResearch/Neutrino-2"
+  },
+  {
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "source": "Hugging Face",
+   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "# Qwen4-35B-A3B > [!Note] > This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. > > These artifacts are compatible with Hugging Face Transfor",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "# Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total para",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  }
+ ]
+}

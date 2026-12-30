@@ -1,157 +1,187 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T13:23+00:00",
+ "generated": "2026-12-30T20:58+00:00",
  "technical": [
   {
-   "title": "Video World Models Benchmark Evaluates Scene and Object Consistency",
-   "url": "https://arxiv.org/abs/2612.45474",
-   "source": "arXiv cs.CV",
-   "summary": "Video world models are critical simulators for autonomous driving and robotics, requiring consistent scene generation across novel viewpoints. A new benchmark investigates how effectively current models preserve object identity across familiar and unfamiliar open-world environments.",
-   "why": "Understanding world model consistency helps engineers build more reliable visual simulators for autonomous systems.",
-   "depth": "skim",
-   "hours": 8,
-   "covered": 1
-  },
-  {
-   "title": "Spatial Analysis Reveals Redundancy in LiDAR 3D Object Detection Data",
-   "url": "https://arxiv.org/abs/2612.45651",
-   "source": "arXiv cs.CV",
-   "summary": "A sensitivity analysis of the nuScenes dataset shows that over 90% of points in dense LiDAR point clouds belong to background classes providing zero value to bounding box localization. Evaluating six architectures highlights the impact of spatial context on perception stacks.",
-   "why": "Optimizing spatial context usage can drastically reduce the computational burden of 3D object detection pipelines.",
-   "depth": "read",
-   "hours": 8,
-   "covered": 1
-  },
-  {
-   "title": "SLALOM System Performs Streaming Localization and Long-Term 3D Object Mapping",
-   "url": "https://huggingface.co/papers/2612.42257",
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "url": "https://huggingface.co/papers/2612.45578",
    "source": "HF Daily Papers",
-   "summary": "SLALOM is a streaming RGB-only system that uses a jointly trained multi-view transformer to estimate camera motion, amodal 3D cuboids, and semantic embeddings. It integrates local detections into a persistent object map using an incremental factor graph.",
-   "why": "It advances real-time metric-scale 3D reconstruction and tracking capabilities for vision systems.",
-   "depth": "read",
+   "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot r",
+   "why": "",
+   "depth": "",
    "hours": 12,
-   "covered": 1
-  },
-  {
-   "title": "HyperCLOVA X OMNI Multimodal Model Offers Efficient Web Agent Services",
-   "url": "https://huggingface.co/papers/2612.43893",
-   "source": "HF Daily Papers",
-   "summary": "HyperCLOVA X OMNI is a multimodal model designed to act as an agent on real-world services. Using a mixture-of-experts architecture, it accepts text, images, video, and audio while maintaining low operational costs and high performance on tool-use benchmarks.",
-   "why": "It showcases how efficient multimodal architectures can power cost-effective, real-world web agents.",
-   "depth": "skim",
-   "hours": 12,
-   "covered": 1
-  },
-  {
-   "title": "AI Agents Plan Interactive Real-to-Sim Robotic Manipulation Tasks",
-   "url": "https://arxiv.org/abs/2612.45572",
-   "source": "arXiv cs.RO",
-   "summary": "To overcome occlusions and unidentifiable physical parameters in simulation, researchers explore using frontier AI agents and 3D understanding to plan and execute targeted information-gathering interactions via a robot manipulator.",
-   "why": "Interactive perception helps bridge the reality gap in robotic simulation and computer vision pipelines.",
-   "depth": "skim",
-   "hours": 8,
-   "covered": 1
-  },
-  {
-   "title": "Stereoscopic Imagery Enables 3D Space Sizing for Indoor Drone Flight",
-   "url": "https://arxiv.org/abs/2612.45884",
-   "source": "arXiv cs.RO",
-   "summary": "A lightweight indoor UAV navigation method uses dual webcams for stereoscopic imaging to calculate dense disparity, metric depth, and 3D point clouds without relying on costly LiDAR or GPS signals.",
-   "why": "It offers a cost-effective computer vision alternative for indoor obstacle detection and flight planning.",
-   "depth": "read",
-   "hours": 8,
-   "covered": 1
-  },
-  {
-   "title": "HomeHazard3D Benchmark Evaluates Robot Safety in Reconstructed Households",
-   "url": "https://arxiv.org/abs/2612.46049",
-   "source": "arXiv cs.RO",
-   "summary": "HomeHazard3D is an interactive 3D benchmark featuring reconstructed household environments across six hazard categories, enabling systematic evaluation of risks and reliability for embodied AI models without physical robot testing.",
-   "why": "It provides a safe, scalable way to benchmark the physical reliability of embodied computer vision models.",
-   "depth": "skim",
-   "hours": 8,
-   "covered": 1
-  },
-  {
-   "title": "Cast Optimizes Multi-Agent LLM Serving Through Locality-Aware Co-location",
-   "url": "https://huggingface.co/papers/2612.46239",
-   "source": "HF Daily Papers",
-   "summary": "Cast addresses prefix KV reuse and expert-weight sharing in multi-agent Mixture-of-Experts systems. By using a cost model to jointly predict prefix retention and execution costs, it determines optimal agent co-location for serving instances.",
-   "why": "Efficient multi-agent serving strategies reduce infrastructure overhead and latency for complex AI workloads.",
-   "depth": "read",
-   "hours": 12,
-   "covered": 1
-  },
-  {
-   "title": "Guide Details Functionality, Costs, and Failure Modes of Agent Harnesses",
-   "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
-   "source": "MarkTechPost",
-   "summary": "An agent harness acts as the software layer surrounding an AI model to execute execution loops, provide tools, check actions, and determine termination criteria. A new guide breaks down how these frameworks operate and where they typically break.",
-   "why": "Engineers building agentic systems must understand harness architecture and reliability boundaries.",
-   "depth": "skim",
-   "hours": 2,
    "covered": 2
   },
   {
-   "title": "Reuse Layer Architecture Preserves AI Engineering Artifacts and Pipelines",
-   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-   "source": "AWS Machine Learning",
-   "summary": "The Reuse Layer is a governed catalog architecture designed to ingest, enrich, and surface validated prompts, pipelines, and workflows by intent so that human engineers and AI agents can retain institutional knowledge after team rotations.",
-   "why": "It prevents knowledge loss and improves development velocity when scaling AI engineering teams.",
-   "depth": "read",
-   "hours": 21,
+   "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
+   "url": "https://arxiv.org/abs/2612.45474",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.45474v1 Announce Type: new Abstract: Video world models are increasingly explored as simulators for robotics, autonomous driving, and content creation. In such scenarios, they must generate plausible scene app",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+   "url": "https://arxiv.org/abs/2612.45585",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.45585v1 Announce Type: new Abstract: Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing seg",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "How Much Context Do 3D Object Detectors Need? An Oracle-Based Sensitivity Analysis",
+   "url": "https://arxiv.org/abs/2612.45651",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.45651v1 Announce Type: new Abstract: Modern LiDAR-based 3D object detection operates on increasingly dense point clouds, where background regions dominate the data, imposing a massive, often redundant computat",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+   "url": "https://huggingface.co/papers/2606.31093",
+   "source": "HF Daily Papers",
+   "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by f",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+   "url": "https://huggingface.co/papers/2612.46239",
+   "source": "HF Daily Papers",
+   "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a servi",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+   "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+   "source": "MarkTechPost",
+   "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where i",
+   "why": "",
+   "depth": "",
+   "hours": 10,
+   "covered": 2
+  },
+  {
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "source": "MarkTechPost",
+   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sour",
+   "why": "",
+   "depth": "",
+   "hours": 3,
+   "covered": 1
+  },
+  {
+   "title": "Agentic Interactive Real-to-Sim for Robotic Manipulation",
+   "url": "https://arxiv.org/abs/2612.45572",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.45572v1 Announce Type: new Abstract: Images and video alone often fail to provide enough information to be able to faithfully recover a scene in its entirety, as occlusions hide geometry, and physical paramete",
+   "why": "",
+   "depth": "",
+   "hours": 16,
+   "covered": 1
+  },
+  {
+   "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+   "url": "https://arxiv.org/abs/2612.45884",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.45884v1 Announce Type: new Abstract: Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alte",
+   "why": "",
+   "depth": "",
+   "hours": 16,
    "covered": 1
   }
  ],
  "business": [
   {
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips.",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch",
+   "why": "",
+   "depth": "",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+   "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+   "source": "Crunchbase News",
+   "summary": "Through mid-December, 73 venture-backed private companies worldwide had agreed to be acquired this year at valuations of $1 billion or more, per Crunchbase data.",
+   "why": "",
+   "depth": "",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+   "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+   "source": "Crunchbase News",
+   "summary": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded co",
+   "why": "",
+   "depth": "",
+   "hours": 57,
+   "covered": 1
+  },
+  {
+   "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
+   "url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+   "source": "Crunchbase News",
+   "summary": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.",
+   "why": "",
+   "depth": "",
+   "hours": 33,
+   "covered": 1
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
    "source": "CNBC Tech",
-   "summary": "Oracle could buy custom processors from Broadcom worth up to $15.7 billion and lease them to OpenAI, potentially reducing OpenAI's reliance on Nvidia for inference workloads.",
-   "why": "Diversifying inference hardware away from Nvidia could alter compute pricing and market dynamics for autonomous driving and vision workloads.",
-   "depth": "read",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "why": "",
+   "depth": "",
    "hours": 7,
    "covered": 1
   },
   {
-   "title": "Nvidia-backed neoclouds face a tumultuous 2027 after heavy chipmaker investments.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-   "source": "The Verge AI",
-   "summary": "Neoclouds that buy Nvidia chips and rent compute are facing a tumultuous 2027. The industry was built with significant support from Nvidia, which has invested in companies like CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN.",
-   "why": "Changes in Nvidia's backing could heavily impact the infrastructure supply and compute costs for your deployment.",
-   "depth": "skim",
-   "hours": 0,
-   "covered": 1
-  },
-  {
-   "title": "AI investors predict cheaper intelligence and pricier infrastructure in 2027.",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "source": "TechCrunch AI",
-   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pricing pressure on frontier labs in 2027, which will reshape how AI companies compete and where capital is allocated.",
-   "why": "Shifting infrastructure costs will impact how you budget for large-scale model training and inference.",
-   "depth": "read",
-   "hours": 22,
-   "covered": 1
-  },
-  {
-   "title": "Nvidia invests in over 100 AI startups including labs and robots.",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "source": "TechCrunch AI",
-   "summary": "Over the past few years, Nvidia has leveraged its growing financial fortunes to invest in more than 100 AI startups, spanning AI labs to robotics companies.",
-   "why": "Tracking Nvidia's portfolio reveals which robotics and vision companies are positioned for hardware priority.",
-   "depth": "skim",
-   "hours": 21,
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "why": "",
+   "depth": "",
+   "hours": 29,
    "covered": 1
   },
   {
-   "title": "Democrats prepare big plans for Big Tech and AI regulation in January.",
+   "title": "A guide to Congress’ big plans for Big Tech",
    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
    "source": "The Verge AI",
-   "summary": "Following midterms focused on accountability and affordability—including fears of AI data centers raising energy rates—Democrats are set to put their regulatory plans for Big Tech and AI into action starting January 3rd.",
-   "why": "Upcoming regulations could directly affect data center operations, energy costs, and infrastructure scaling.",
-   "depth": "read",
-   "hours": 24,
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountabil",
+   "why": "",
+   "depth": "",
+   "hours": 32,
+   "covered": 1
+  },
+  {
+   "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+   "source": "CNBC Tech",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "why": "",
+   "depth": "",
+   "hours": 4,
    "covered": 1
   },
   {
@@ -161,47 +191,17 @@
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "why": "",
    "depth": "",
-   "hours": 41,
+   "hours": 49,
    "covered": 1
   },
   {
-   "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-   "source": "CNBC Tech",
-   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "why": "",
-   "depth": "",
-   "hours": 21,
-   "covered": 1
-  },
-  {
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "source": "TechCrunch AI",
-   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "why": "",
-   "depth": "",
-   "hours": 13,
-   "covered": 1
-  },
-  {
-   "title": "The year AI hacked it all",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
    "source": "The Verge AI",
-   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
    "why": "",
    "depth": "",
-   "hours": 1,
-   "covered": 1
-  },
-  {
-   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-   "source": "Wired AI",
-   "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-   "why": "",
-   "depth": "",
-   "hours": 2,
+   "hours": 6,
    "covered": 1
   }
  ],
@@ -218,17 +218,6 @@
    "model": "TelegramMessenger/TinyASR"
   },
   {
-   "title": "zai-org/GLM-5.4",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "source": "Hugging Face",
-   "summary": "# GLM-5.4 👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform. ## Introduction GLM-5.4 is our first flagship model built on th",
-   "why": "",
-   "depth": "",
-   "hours": 0,
-   "covered": 1,
-   "model": "zai-org/GLM-5.4"
-  },
-  {
    "title": "FermionResearch/Neutrino-2",
    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
    "source": "Hugging Face",
@@ -240,15 +229,26 @@
    "model": "FermionResearch/Neutrino-2"
   },
   {
-   "title": "meta-models/Muse-Glimmer-1.5-30B",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "title": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
    "source": "Hugging Face",
-   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
+   "summary": "# GLM-5.4 👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform. ## Introduction GLM-5.4 is our first flagship model built on th",
    "why": "",
    "depth": "",
    "hours": 0,
    "covered": 1,
-   "model": "meta-models/Muse-Glimmer-1.5-30B"
+   "model": "zai-org/GLM-5.4"
+  },
+  {
+   "title": "openbmb/MiniCPM-o-5_5",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "source": "Hugging Face",
+   "summary": "MiniCPM-o 5.5 See, listen, and speak while thinking and acting Try It Live Global / CN · API Guide Global / CN Quick Start · Examples · Model Weights · Evaluation · GitHub · Blog | 中文 MiniCPM-o 5.5 is the world's first *",
+   "why": "",
+   "depth": "",
+   "hours": 0,
+   "covered": 1,
+   "model": "openbmb/MiniCPM-o-5_5"
   },
   {
    "title": "Qwen/Qwen4-35B-A3B",
@@ -262,15 +262,15 @@
    "model": "Qwen/Qwen4-35B-A3B"
   },
   {
-   "title": "openbmb/MiniCPM-o-5_5",
-   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "source": "Hugging Face",
-   "summary": "MiniCPM-o 5.5 See, listen, and speak while thinking and acting Try It Live Global / CN · API Guide Global / CN Quick Start · Examples · Model Weights · Evaluation · GitHub · Blog | 中文 MiniCPM-o 5.5 is the world's first *",
+   "summary": "> **This repository: `Muse-Glimmer-1.5-30B`.** Full-precision BF16 weights. All variants are in the Muse Glimmer 1.5 collection. > **Temporary getting started guide:** Until native Muse Glimmer 1.5 support lands in upstr",
    "why": "",
    "depth": "",
    "hours": 0,
    "covered": 1,
-   "model": "openbmb/MiniCPM-o-5_5"
+   "model": "meta-models/Muse-Glimmer-1.5-30B"
   }
  ]
 }

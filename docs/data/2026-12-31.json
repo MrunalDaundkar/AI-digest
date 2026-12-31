@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T01:29+00:00",
+ "technical": [
+  {
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "url": "https://huggingface.co/papers/2612.45578",
+   "source": "HF Daily Papers",
+   "summary": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot r",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 2
+  },
+  {
+   "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
+   "url": "https://arxiv.org/abs/2612.45474",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.45474v1 Announce Type: new Abstract: Video world models are increasingly explored as simulators for robotics, autonomous driving, and content creation. In such scenarios, they must generate plausible scene app",
+   "why": "",
+   "depth": "",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+   "url": "https://arxiv.org/abs/2612.45585",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.45585v1 Announce Type: new Abstract: Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing seg",
+   "why": "",
+   "depth": "",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "How Much Context Do 3D Object Detectors Need? An Oracle-Based Sensitivity Analysis",
+   "url": "https://arxiv.org/abs/2612.45651",
+   "source": "arXiv cs.CV",
+   "summary": "arXiv:2612.45651v1 Announce Type: new Abstract: Modern LiDAR-based 3D object detection operates on increasingly dense point clouds, where background regions dominate the data, imposing a massive, often redundant computat",
+   "why": "",
+   "depth": "",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+   "url": "https://huggingface.co/papers/2612.41708",
+   "source": "HF Daily Papers",
+   "summary": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a p",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+   "url": "https://huggingface.co/papers/2606.31093",
+   "source": "HF Daily Papers",
+   "summary": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by f",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+   "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+   "source": "MarkTechPost",
+   "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where i",
+   "why": "",
+   "depth": "",
+   "hours": 15,
+   "covered": 2
+  },
+  {
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "source": "MarkTechPost",
+   "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sour",
+   "why": "",
+   "depth": "",
+   "hours": 7,
+   "covered": 1
+  },
+  {
+   "title": "Agentic Interactive Real-to-Sim for Robotic Manipulation",
+   "url": "https://arxiv.org/abs/2612.45572",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.45572v1 Announce Type: new Abstract: Images and video alone often fail to provide enough information to be able to faithfully recover a scene in its entirety, as occlusions hide geometry, and physical paramete",
+   "why": "",
+   "depth": "",
+   "hours": 20,
+   "covered": 1
+  },
+  {
+   "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+   "url": "https://arxiv.org/abs/2612.45884",
+   "source": "arXiv cs.RO",
+   "summary": "arXiv:2612.45884v1 Announce Type: new Abstract: Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alte",
+   "why": "",
+   "depth": "",
+   "hours": 20,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+   "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+   "source": "Crunchbase News",
+   "summary": "Through mid-December, 73 venture-backed private companies worldwide had agreed to be acquired this year at valuations of $1 billion or more, per Crunchbase data.",
+   "why": "",
+   "depth": "",
+   "hours": 13,
+   "covered": 1
+  },
+  {
+   "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+   "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+   "source": "Crunchbase News",
+   "summary": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded co",
+   "why": "",
+   "depth": "",
+   "hours": 61,
+   "covered": 1
+  },
+  {
+   "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
+   "url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+   "source": "Crunchbase News",
+   "summary": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.",
+   "why": "",
+   "depth": "",
+   "hours": 37,
+   "covered": 1
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC Tech",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "why": "",
+   "depth": "",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "why": "",
+   "depth": "",
+   "hours": 33,
+   "covered": 1
+  },
+  {
+   "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+   "source": "CNBC Tech",
+   "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+   "why": "",
+   "depth": "",
+   "hours": 1,
+   "covered": 1
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountabil",
+   "why": "",
+   "depth": "",
+   "hours": 36,
+   "covered": 1
+  },
+  {
+   "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+   "source": "CNBC Tech",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "why": "",
+   "depth": "",
+   "hours": 9,
+   "covered": 1
+  },
+  {
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge AI",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
+   "why": "",
+   "depth": "",
+   "hours": 11,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "MiniCPM-o 5.5 Introduces Native Full-Duplex Omni-Modal Agent Capabilities",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "source": "Hugging Face",
+   "summary": "MiniCPM-o 5.5 is a native full-duplex omni-modal agent model built on a 35B-A3B MoE architecture. It extends real-time interaction to autonomous tool use, continuously processing live video and audio streams while reasoning and acting concurrently.",
+   "why": "Its live video and audio processing capabilities are directly applicable to computer vision and real-time interaction agents.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "openbmb/MiniCPM-o-5_5"
+  },
+  {
+   "title": "MAGI-2 Generates Synchronized Video and Audio from Text and Image Prompts",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "source": "Hugging Face",
+   "summary": "MAGI-2 is a 482B parameter audio-video generation model that produces video alongside its sound in a single pass. It supports text-to-video, image-to-video, and reference-based generation using a diffusion transformer architecture.",
+   "why": "It offers advanced multi-modal generation capabilities combining video and audio streams simultaneously.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "sand-ai/MAGI-2"
+  },
+  {
+   "title": "Ling-3.3-Flash Multimodal MoE Model Expands Context and Reasoning Scores",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "source": "Hugging Face",
+   "summary": "Ling-3.3-flash is a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs within a 1M-token context window, demonstrating strong gains in scientific reasoning.",
+   "why": "Its native video and image support within a massive context window is directly relevant to advanced computer vision applications.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "inclusionAI/Ling-3.3-flash"
+  },
+  {
+   "title": "Tencent Debuts Cost-Effective Hy4.1-Flash with Native Vision Support",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "source": "Hugging Face",
+   "summary": "Hy4.1-flash features 220B total parameters with 12B active parameters per token, utilizing 64B Engram parameters. It natively accepts text and image inputs, supports a context window, and is designed for cost-effective everyday tasks.",
+   "why": "Its native text and image processing provides an efficient option for multimodal application deployment.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "tencent/Hy4.1-flash"
+  },
+  {
+   "title": "Mistral 5 Nano NemoChonk 95B Preview Offers Frontier Performance on a Single GPU",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "NemoChonk 95B-A7B Preview matches frontier open-source performance using a mixture-of-experts design with 6.7B active parameters. It features a 1M-token context window, text and image multimodal inputs, and tunable reasoning effort.",
+   "why": "It delivers high-volume frontier intelligence with a small GPU footprint suitable for single-node deployment.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Qwen4-35B-A3B Model Updated with Enhanced Multi-Token Prediction Module",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "The Qwen4-35B-A3B repository contains post-trained model weights compatible with Hugging Face Transformers and vLLM. An update to its Multi-Token Prediction module improves generation speed without affecting output quality.",
+   "why": "Faster generation speeds improve efficiency for deployed large language model pipelines.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  }
+ ]
+}

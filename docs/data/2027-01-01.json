@@ -1,0 +1,276 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T01:44+00:00",
+ "technical": [
+  {
+   "title": "View-to-Reason framework adds 3D geometric awareness to multimodal models",
+   "url": "https://arxiv.org/abs/2612.47273",
+   "source": "arXiv cs.CV",
+   "summary": "Multimodal models often lack 3D spatial reasoning due to 2D-only training constraints. View-to-Reason uses a two-stage distillation framework to teach models 3D geometry from posed views and transfer it to image-only reasoning.",
+   "why": "It improves spatial understanding and 3D consistency for vision-language models.",
+   "depth": "read",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "RoboMurphy benchmark evaluates robot-use agents under chained physical traps",
+   "url": "https://arxiv.org/abs/2612.47970",
+   "source": "arXiv cs.RO",
+   "summary": "RoboMurphy measures whether vision-language models operating robots can detect hidden physical failures, infer causes, and recover using continuous control across 101 bimanual tabletop tasks.",
+   "why": "It addresses critical failure recovery limitations in vision-language-action robotic manipulation systems.",
+   "depth": "read",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "VividWorld framework automates the generation of explorable 3D worlds",
+   "url": "https://huggingface.co/papers/2612.46643",
+   "source": "HF Daily Papers",
+   "summary": "Generating dynamic worlds requires spatiotemporal consistency, which video models struggle to maintain. Large multimodal models enable agents to automate layout, asset modeling, and animation by operating 3D tools.",
+   "why": "It advances autonomous creation of consistent 3D environments for simulation and computer vision tasks.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "GameCUA evaluates computer-use agents in live video game environments",
+   "url": "https://arxiv.org/abs/2612.47286",
+   "source": "arXiv cs.CV",
+   "summary": "Commercial video games do not wait for agent actions, requiring continuous perception, planning, and control. GameCUA measures agent performance across 15 live commercial games using screenshot input and keyboard-mouse controls.",
+   "why": "It provides a rigorous real-time benchmark for complex, long-horizon computer-use agents.",
+   "depth": "read",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "RG-VLN benchmark tackles underspecified request grounding in vision-language navigation",
+   "url": "https://arxiv.org/abs/2612.47997",
+   "source": "arXiv cs.RO",
+   "summary": "In everyday interactions, users give incomplete navigation cues. RG-VLN formulates Request Grounding VLN with over 6,000 episodes to evaluate target grounding, spatial reasoning, and route planning.",
+   "why": "It helps build embodied navigation agents that can handle ambiguous human instructions.",
+   "depth": "read",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Research analyzes failure modes in source-only bimanual manipulation policies",
+   "url": "https://arxiv.org/abs/2612.47340",
+   "source": "arXiv cs.RO",
+   "summary": "Vision-language-action policies trained solely on clean tabletop demonstrations degrade under unseen textures and clutter due to unresolved issues like zero height-sensitivity gradients and action variance collapse.",
+   "why": "It identifies core limitations in training robust robotic manipulation policies from synthetic or clean data.",
+   "depth": "read",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Survey evaluates the role of scene graphs in the foundation model era",
+   "url": "https://huggingface.co/papers/2612.41457",
+   "source": "HF Daily Papers",
+   "summary": "This survey examines when explicit scene graphs are still worth building for reasoning, acting, and training across images, text, videos, 3D scenes, and 4D sequences.",
+   "why": "It helps engineers decide whether to use explicit scene representations alongside multimodal foundation models.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "Google Cloud open-sources SpannerCG code graph for coding agents",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "source": "MarkTechPost",
+   "summary": "SpannerCG is an open-source code graph that AI coding agents query over MCP instead of searching files directly, claiming up to a 50% reduction in token usage.",
+   "why": "It offers an alternative architecture for optimizing token efficiency in AI software engineering tools.",
+   "depth": "skim",
+   "hours": 31,
+   "covered": 1
+  },
+  {
+   "title": "Latent Space Programming improves MiniMax-H3 performance on Physics-IQ",
+   "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+   "source": "MarkTechPost",
+   "summary": "Researchers introduced Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents, lifting MiniMax-H3 score from 39.8% to 64.9% on Physics-IQ Verified.",
+   "why": "It presents a novel training-free approach to boost reasoning capabilities in generative models.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "SITEdit introduces Space Tokens for fine-grained multi-target image editing",
+   "url": "https://arxiv.org/abs/2612.47205",
+   "source": "arXiv cs.CV",
+   "summary": "SITEdit binds heterogeneous spatial selections to per-target instructions using discrete Space Tokens and a shared encoder, preventing diffusion transformers from spilling edits onto nearby content.",
+   "why": "It improves precision in controllable image generation and interactive visual editing.",
+   "depth": "skim",
+   "hours": 21,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Nvidia Funded Neoclouds Face Tumultuous 2027 Amid Uncertainty",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
+   "summary": "Neoclouds that buy Nvidia chips and rent compute are poised for a tumultuous 2027. The industry was built with support from Nvidia, which has invested in companies such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN.",
+   "why": "It signals potential instability for the compute infrastructure you rely on for training and running models.",
+   "depth": "read",
+   "hours": 37,
+   "covered": 1
+  },
+  {
+   "title": "Oracle Lines Up Up To $15.7 Billion For Custom OpenAI Chips",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC Tech",
+   "summary": "Oracle could buy up to $15.7 billion in custom processors from Broadcom and lease them to OpenAI, reducing OpenAI's reliance on Nvidia for inference, according to a report by The Information.",
+   "why": "This shift in hardware supply chains could alter chip availability and inference costs for engineering teams.",
+   "depth": "read",
+   "hours": 36,
+   "covered": 1
+  },
+  {
+   "title": "Meta Data Center Energy Demands Prompt Major Utility Plans",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source": "The Verge AI",
+   "summary": "Meta's new AI data center in rural Louisiana was expected to consume triple the electricity that New Orleans uses annually. Local utility Entergy intended to build three new gas plants for the $27 billion project.",
+   "why": "Data center power constraints directly impact infrastructure scaling and operational costs for large-scale AI deployment.",
+   "depth": "read",
+   "hours": 14,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia Invests In More Than 100 AI Startups And Robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups, spanning AI labs to robotics, as part of its semiconductor giant strategy.",
+   "why": "Tracking Nvidia's portfolio helps identify key players and technologies backed by the industry's dominant chipmaker.",
+   "depth": "skim",
+   "hours": 58,
+   "covered": 1
+  },
+  {
+   "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Boom",
+   "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+   "source": "Crunchbase News",
+   "summary": "Through mid-December, 73 venture-backed private companies worldwide agreed to be acquired at valuations of $1 billion or more, driven by AI and biotech, according to Crunchbase data.",
+   "why": "It highlights market consolidation trends and exit valuations across the AI sector.",
+   "depth": "skim",
+   "hours": 38,
+   "covered": 1
+  },
+  {
+   "title": "Congress Prepares Big Tech And AI Regulation Plans",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge AI",
+   "summary": "Democrats discussed Big Tech and AI regulation during the 2026 midterm elections, focusing on accountability and affordability connected to AI data centers raising energy rates. They will act starting January 3rd.",
+   "why": "Regulatory changes targeting data center energy consumption and Big Tech could directly impact AI infrastructure costs.",
+   "depth": "read",
+   "hours": 61,
+   "covered": 1
+  },
+  {
+   "title": "AI Generates Strange New Kinds Of Advanced Math",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch AI",
+   "summary": "Artificial intelligence may be coming up with ideas of its own now, including a strange new kind of math that even experts find unusual.",
+   "why": "Novel mathematical capabilities could eventually influence algorithmic design in computer vision and machine learning.",
+   "depth": "skim",
+   "hours": 6,
+   "covered": 1
+  },
+  {
+   "title": "AI Graveyard Highlights Failed Projects And Shut Down Startups",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch AI",
+   "summary": "A running list of projects and startups that didn't make it includes Apple's repeatedly delayed Siri AI and OpenAI's messy super app launch, highlighting projects that shut down or missed expectations.",
+   "why": "Learning from high-profile product failures helps guide realistic engineering and deployment strategies.",
+   "depth": "skim",
+   "hours": 7,
+   "covered": 1
+  },
+  {
+   "title": "Nurse Explains Benefits And Risks Of AI Medical Scribes",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "source": "Wired AI",
+   "summary": "AI will likely be in the room to record and transcribe your next doctor's appointment, and a nurse outlines the benefits, risks, and patient rights regarding AI medical scribes.",
+   "why": "It highlights practical deployment challenges and privacy concerns surrounding real-time audio transcription AI.",
+   "depth": "skim",
+   "hours": 15,
+   "covered": 1
+  },
+  {
+   "title": "AI Agents Threaten Online Privacy In Entirely New Ways",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "source": "Wired AI",
+   "summary": "Asking AI agents to fix your life creates entirely new privacy threats that surpass traditional targeted advertising, according to industry observations.",
+   "why": "Autonomous agents accessing personal data present new architectural and privacy challenges for developers.",
+   "depth": "skim",
+   "hours": 39,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "MiniCPM-o 5.5 Introduces Native Full-Duplex Omni-Modal Agent Capabilities",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "source": "Hugging Face",
+   "summary": "MiniCPM-o 5.5 is a native full-duplex omni-modal agent model built on a 35B-A3B MoE architecture. It extends real-time interaction to autonomous tool use, processing live video and audio streams while concurrently speaking, reasoning, and executing actions.",
+   "why": "It provides advanced real-time multimodal interaction and tool execution for autonomous systems.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "openbmb/MiniCPM-o-5_5"
+  },
+  {
+   "title": "Mistral AI Previews NemoChonk Nano 95B MoE Model",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "Mistral 5 Nano Preview, part of the NemoChonk family, matches frontier performance using a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters. It features a 1M-token context window and multimodal text-image input support.",
+   "why": "It combines frontier-class intelligence with low inference costs and a single-GPU footprint.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Neutrino-2 Delivers Compressed 26.4B Reasoning Model for Laptops",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "source": "Hugging Face",
+   "summary": "Neutrino-2 is a 26.4-billion-parameter reasoning model with a looped architecture, compressed by Fermion Research to 4.80 GB. It retains 98.8% of the official release accuracy across benchmarks and achieves over 100 tokens per second on a 16 GB MacBook Air.",
+   "why": "It demonstrates high-performance local execution of large reasoning models on consumer hardware.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "FermionResearch/Neutrino-2"
+  },
+  {
+   "title": "MAGI-2 Audio-Video Generation Model Released on Hugging Face",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "source": "Hugging Face",
+   "summary": "MAGI-2 is a 482B parameter audio-video generation model with about 27B active parameters per token. It generates videos with synchronized sound in a single pass from text prompts, image prompts, or reference images, videos, and audio.",
+   "why": "It pushes the boundaries of joint multimodal audio-video generation.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "sand-ai/MAGI-2"
+  },
+  {
+   "title": "Ling-3.3-flash Multimodal MoE Model Expands Context Window",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "source": "Hugging Face",
+   "summary": "Ling-3.3-flash is a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window and demonstrates stronger scientific reasoning capabilities.",
+   "why": "It offers massive context handling and enhanced multimodal reasoning for complex tasks.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "inclusionAI/Ling-3.3-flash"
+  },
+  {
+   "title": "GLM-5.4 Flagship Model Built on Loop Transformer Architecture",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "source": "Hugging Face",
+   "summary": "GLM-5.4 is a flagship model built on the Loop Transformer architecture, achieving intelligence levels comparable to 2T-3T parameter models. It marks the start of Generalized Coding, utilizing code as the foundation for solving wider tasks.",
+   "why": "It introduces a novel architecture approach scaling reasoning and coding capabilities.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "zai-org/GLM-5.4"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02T01:45+00:00",
+ "technical": [
+  {
+   "title": "ReconViaGen-Agent enhances open-weight VLMs for editable indoor scene reconstruction",
+   "url": "https://huggingface.co/papers/2612.48539",
+   "source": "HF Daily Papers",
+   "summary": "ReconViaGen-Agent improves open-weight vision-language models for editable indoor scene reconstruction by combining a dedicated 3D model for rigid objects with VLM room structure planning.",
+   "why": "It helps bridge the geometric accuracy gap between open-weight and closed models in 3D scene understanding.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "RoGE benchmarks robot adaptation and decision-making in a changing world",
+   "url": "https://arxiv.org/abs/2612.49708",
+   "source": "arXiv cs.RO",
+   "summary": "RoGE evaluates how robots handle dynamic environments and shifting user instructions by testing whether they can correctly preserve, revise, or abandon actions.",
+   "why": "It provides a systematic way to evaluate autonomous robotic systems under real-world conditions.",
+   "depth": "skim",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "SCGNav coordinates visual navigation for object goal tasks using vision-language models",
+   "url": "https://arxiv.org/abs/2612.49811",
+   "source": "arXiv cs.RO",
+   "summary": "SCGNav frames object goal navigation as a closed-loop grounding problem, utilizing semantic evidence, geometric constraints, and active recheck feedback to guide robot exploration.",
+   "why": "It improves semantic spatial reasoning and navigation efficiency in unseen environments.",
+   "depth": "skim",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Neso-Flash decouples thinking and acting to speed up robot-use agents",
+   "url": "https://arxiv.org/abs/2612.49170",
+   "source": "arXiv cs.RO",
+   "summary": "Neso-Flash integrates a Thinker-Actor paradigm into a single multimodal policy to reduce inference latency, allowing a main thinker agent to spawn subagents for robot manipulation.",
+   "why": "It enables fast action execution while preserving deliberate planning in robotics.",
+   "depth": "skim",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Manina-4B-HD-2.0 delivers native GUI grounding with coordinate GRPO and refinement",
+   "url": "https://arxiv.org/abs/2612.49343",
+   "source": "arXiv cs.CV",
+   "summary": "Manina-4B-HD-2.0 is a 4-billion-parameter VLM built on Qwen using coordinate GRPO and foveated two-pass refinement for pure native GUI grounding without custom spatial readout heads.",
+   "why": "It simplifies multi-platform deployment and maintains stock quantized runtime compatibility.",
+   "depth": "skim",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "Google Cloud open-sources SpannerCG code graph for coding agents",
+   "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+   "source": "MarkTechPost",
+   "summary": "Google Cloud released SpannerCG, an open-source code graph that AI coding agents can query over MCP to reduce token usage by up to 50% compared to file searches.",
+   "why": "It offers an alternative architecture for improving AI coding agent efficiency.",
+   "depth": "skim",
+   "hours": 56,
+   "covered": 1
+  },
+  {
+   "title": "MatDuet generates executable procedural shader programs from text and images",
+   "url": "https://huggingface.co/papers/2612.49288",
+   "source": "HF Daily Papers",
+   "summary": "MatDuet generates procedural material shaders from text or images by leveraging a finetuned video generator as a virtual gonioreflectometer to capture relightings and viewpoints.",
+   "why": "It automates the complex design of procedural materials for computer graphics pipelines.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 2
+  },
+  {
+   "title": "SparkVSR++ improves interactive video super-resolution with adaptive keyframe propagation",
+   "url": "https://arxiv.org/abs/2612.49794",
+   "source": "arXiv cs.CV",
+   "summary": "SparkVSR++ extends video super-resolution across interactivity, automation, and efficiency by combining a flow-warping objective with automated keyframe curation agents.",
+   "why": "It offers better control and perception-distortion trade-offs in diffusion-based video enhancement.",
+   "depth": "skim",
+   "hours": 21,
+   "covered": 1
+  },
+  {
+   "title": "HiBlock learns hierarchical block-size policies for cross-domain generation in diffusion LLMs",
+   "url": "https://huggingface.co/papers/2612.47860",
+   "source": "HF Daily Papers",
+   "summary": "HiBlock addresses the limitation of fixed-size block decoding in diffusion LLMs across multi-domain scenarios by learning adaptive block-size policies without external heuristic rules.",
+   "why": "It enhances the generation flexibility and cross-domain generalization of diffusion large language models.",
+   "depth": "skim",
+   "hours": 12,
+   "covered": 1
+  },
+  {
+   "title": "XLoom achieves ultra-lightweight crack segmentation using a shared transformer",
+   "url": "https://arxiv.org/abs/2612.49219",
+   "source": "arXiv cs.CV",
+   "summary": "XLoom is a 0.1M-parameter crack segmentation model that weaves a single two-block transformer through shared encoders and decoders, reducing parameters by 53.6%.",
+   "why": "It demonstrates high efficiency for structural inspection on resource-constrained edge devices.",
+   "depth": "skim",
+   "hours": 21,
+   "covered": 1
+  }
+ ],
+ "business": [
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for chips",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC Tech",
+   "summary": "Oracle could buy custom processors from Broadcom and lease them to OpenAI, which could reduce OpenAI's reliance on Nvidia for inference.",
+   "why": "Hardware diversification changes the inference chip market dynamics and provider relationships.",
+   "depth": "read",
+   "hours": 60,
+   "covered": 1
+  },
+  {
+   "title": "Nvidia-backed neoclouds face a tumultuous 2027 market shift",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
+   "summary": "Neoclouds purchasing Nvidia chips and renting compute face a tumultuous 2027 after building their industry with heavy support and investments from the chipmaker in companies like CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN.",
+   "why": "It signals potential instability for the compute infrastructure you rely on for training and deployment.",
+   "depth": "skim",
+   "hours": 61,
+   "covered": 1
+  },
+  {
+   "title": "Meta's $27 billion Louisiana data center faces energy power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source": "The Verge AI",
+   "summary": "Meta's $27 billion AI data center project in rural Louisiana was expected to consume triple New Orleans' annual electricity, prompting Entergy to plan three new gas plants.",
+   "why": "Data center power constraints directly impact scaling strategies and infrastructure deployment for large-scale AI.",
+   "depth": "read",
+   "hours": 38,
+   "covered": 1
+  },
+  {
+   "title": "Billion-dollar startup acquisitions surge amid AI and biotech boom",
+   "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+   "source": "Crunchbase News",
+   "summary": "Through mid-December, 73 venture-backed private companies worldwide agreed to be acquired at valuations of $1 billion or more, driven by AI and biotech market trends.",
+   "why": "This reflects the broader consolidation and financial momentum in the AI startup ecosystem.",
+   "depth": "skim",
+   "hours": 62,
+   "covered": 1
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch AI",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "why": "",
+   "depth": "",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "New York's RAISE Act regulates major AI labs starting Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "source": "CNBC Tech",
+   "summary": "The RAISE Act safety law went into effect, subjecting major AI labs including OpenAI, Anthropic, Google, and Meta to stricter safety incident reporting requirements.",
+   "why": "Regulatory compliance mandates new operational constraints for major foundation model developers.",
+   "depth": "skim",
+   "hours": 8,
+   "covered": 1
+  },
+  {
+   "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+   "source": "CNBC Tech",
+   "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+   "why": "",
+   "depth": "",
+   "hours": 46,
+   "covered": 1
+  },
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge AI",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where",
+   "why": "",
+   "depth": "",
+   "hours": 5,
+   "covered": 1
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch AI",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "why": "",
+   "depth": "",
+   "hours": 30,
+   "covered": 1
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch AI",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "why": "",
+   "depth": "",
+   "hours": 31,
+   "covered": 1
+  }
+ ],
+ "models": [
+  {
+   "title": "MiniCPM-o 5.5 Introduces Native Full-Duplex Omni-Modal Agent Capabilities",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "source": "Hugging Face",
+   "summary": "MiniCPM-o 5.5 is a native full-duplex omni-modal agent model built on a 35B-A3B MoE architecture that continuously processes live video and audio streams.",
+   "why": "It advances real-time multimodal interaction and autonomous tool execution.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "openbmb/MiniCPM-o-5_5"
+  },
+  {
+   "title": "MAGI-2 Generates Video and Sound Together in One Pass",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "source": "Hugging Face",
+   "summary": "MAGI-2 is a 482B parameter audio-video generation diffusion transformer model that generates synchronized video and sound in a single pass from text, image, or multimodal prompts.",
+   "why": "It provides advanced multi-modal generation capabilities for audio and video workflows.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "sand-ai/MAGI-2"
+  },
+  {
+   "title": "Mistral 5 Nano NemoChonk Combines Frontier Performance with Long Context",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face",
+   "summary": "Mistral 5 Nano NemoChonk is a 95.2B MoE model with 6.7B active parameters, supporting a 1M-token context window, multimodal inputs, and tunable reasoning effort.",
+   "why": "It offers frontier-class intelligence with a small GPU inference footprint.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
+   "title": "Qwen4-35B-A3B Updates Multi-Token Prediction Module for Faster Generation",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "The Qwen4-35B-A3B repository provides post-trained model weights compatible with Hugging Face Transformers and vLLM, updated with a revised Multi-Token Prediction module to improve generation speed.",
+   "why": "It offers an optimized base for scalable LLM inference.",
+   "depth": "skim",
+   "hours": 0,
+   "covered": 1,
+   "model": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "title": "Neutrino-2 Compressed Reasoning Model Achieves High Speed on Edge Hardware",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "source": "Hugging Face",
+   "summary": "Neutrino-2 is a 26.4B-parameter reasoning model compressed by Fermion Research to 4.80 GB, retaining 98.8% accuracy while running at over 100 tokens per second on a fanless MacBook Air.",
+   "why": "It demonstrates efficient local execution of reasoning models on consumer hardware.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "FermionResearch/Neutrino-2"
+  },
+  {
+   "title": "Unsloth Releases Dynamic v3.5 GGUFs for Qwen4-35B-A3B",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "source": "Hugging Face",
+   "summary": "Unsloth introduced Dynamic v3.5 GGUF quants for Qwen4-35B-A3B, featuring built-in Multi-Token Prediction and SSD offloading support to reduce VRAM usage.",
+   "why": "It allows high-performance running of large models on consumer GPUs and desktops.",
+   "depth": "read",
+   "hours": 0,
+   "covered": 1,
+   "model": "unsloth/Qwen4-35B-A3B-GGUF"
+  }
+ ]
+}
